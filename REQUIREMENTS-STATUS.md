@@ -48,7 +48,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 5.1 | M | 3 | done | Offer-first hero with pacer; large photo removed per Grant — review/phase-3 |
 | 5.2 | M | 3 | done | Removed at Grant's request (6 Nov 2026) |
 | 5.3 | M | 3 | done | Removed at Grant's request (6 Nov 2026) |
-| 5.4 | M | 3 | done | Heading 'Your four pillars of wellness' (Grant, 11 Nov); columns: solid slab + one fine step top and bottom; centred text; rows aligned (measured); photos same size |
+| 5.4 | M | 3 | done | Heading 'Your four pillars of wellness' (Grant, 11 Nov); columns: solid slab + one fine step top and bottom; centred text; rows aligned (measured); drawn symbols instead of photos, same size (Grant, 4 Dec; 8.5) |
 | 5.5 | M | 3 | done | Left-to-right timeline, vertical stepper on mobile, inclusions, price line |
 | 5.6 | M | 3 | done | About teaser: portrait beside the bio, body scan widget under the portrait (mobile: photo → bio → widget) |
 | 5.7 | S | 5 | done | Voice folded into the pacer and body scan (10.4) |
@@ -76,6 +76,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 8.2 | M | 3 | done | Warm tonal placeholders with one short line, correct ratio — `Photo.astro` |
 | 8.3 | M | 3 | done | Alt text en/es in `photos.json` |
 | 8.4 | M | 3 | done | `HeroPhoto.astro` kept for any wide photo added back; hero photo removed per Grant |
+| 8.5 | M | 6 | done | `PillarSymbol.astro`; `**Symbol:**` in both home.md files; checked light/dark, 390/1440 (`review/phase-6/pillar-symbols-*.png`) |
 | 9.1 | M | 4 | done | Pacer 4 s / 6 s, ambient loop (D-11 Nov), Listen/Stop, labelled 'Breathing for relaxation' (24 Nov) |
 | 9.2 | M | 4 | done | Listen (or tap) starts the guided minute and becomes Stop; count, completion message, keyboard, aria-live — tested EN/ES |
 | 9.3 | S | 4 | done | Calm and Sleep practices link to the pacer and body scan (**Try:** in content); scroll, start, focus — tested |
@@ -129,7 +130,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 117, later 2, partial 3
+Totals: done 118, later 2, partial 3
 
 ## Phase 0 log — fixes applied
 

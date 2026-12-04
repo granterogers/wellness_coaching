@@ -150,6 +150,13 @@
   .col-base::after { bottom: 3px; }
   .pillar { text-align: center; }
   .pillar-media { margin-bottom: var(--s3); }
+  /* Pillar symbols (8.5): drawn like the breathing widget */
+  .pillar-symbol { display: block; width: min(100%, 200px); aspect-ratio: 1; margin: 0 auto; overflow: visible; }
+  .ps-glow { fill: var(--warm); opacity: .26; }
+  .ps-line { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .ps-line.ps-mass { fill: var(--warm); fill-opacity: .26; }
+  .ps-fill, .ps-dot { fill: var(--warm); stroke: var(--accent); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .ps-fill { fill-opacity: .8; }
   .pillar-n { color: var(--accent); margin: 0 0 4px; align-self: end; }
   .pillar-name { font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 1.4rem + 1vw, 2.25rem); line-height: 1.05; margin: 0 0 var(--s2); letter-spacing: -.01em; hyphens: auto; overflow-wrap: anywhere; }
   .pillar-desc { margin: 0 0 var(--s2); font-size: 1rem; }

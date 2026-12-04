@@ -30,23 +30,27 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 **Intro:** You won't work on all four at once. We start where it matters most for you, and add the rest when the basics hold.
 
 ### Sleep
+**Symbol:** moon
 **Try:** bodyscan
 **Description:** For a mind that won't switch off at night.
 **Example practice:** A guided Yoga Nidra for the nights your mind keeps running.
 **Why:** It gives a busy mind something to follow instead of something to fight.
 
 ### Strength
+**Symbol:** stones
 **Description:** Mobility and strength for a body that sits all day and wants to keep performing as it gets older.
 **Example practice:** Ten minutes on the floor before your first coffee.
 **Why:** A little every day tends to do more for stiff hips and backs than one long session a week.
 
 ### Calm
+**Symbol:** wave
 **Try:** pacer
 **Description:** Breathwork and meditation you can use anywhere: before a meeting, in traffic, at 3am.
 **Example practice:** Four seconds in, six out, for one minute.
 **Why:** Longer exhales tend to shift the body toward rest.
 
 ### Energy
+**Symbol:** sun
 **Description:** Energy, confidence in your body and sexual wellbeing, talked about privately and plainly.
 **Example practice:** Pelvic-floor awareness built into your movement routine.
 **Why:** It's the same body you train everywhere else. Anything clinical goes to a doctor.

@@ -32,6 +32,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ### Sueño
 **ID:** sleep
+**Symbol:** moon
 **Try:** bodyscan
 **Description:** Para una mente que no desconecta por la noche.
 **Example practice:** Un Yoga Nidra guiado para las noches en que tu cabeza no para.
@@ -39,12 +40,14 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ### Fuerza
 **ID:** strength
+**Symbol:** stones
 **Description:** Movilidad y fuerza para un cuerpo que pasa el día sentado y quiere seguir rindiendo con los años.
 **Example practice:** Diez minutos en el suelo antes del primer café.
 **Why:** Un poco cada día suele hacer más por unas caderas y una espalda rígidas que una sesión larga a la semana.
 
 ### Calma
 **ID:** calm
+**Symbol:** wave
 **Try:** pacer
 **Description:** Respiración y meditación que puedes usar en cualquier sitio: antes de una reunión, en un atasco, a las tres de la mañana.
 **Example practice:** Cuatro segundos para inhalar, seis para exhalar, durante un minuto.
@@ -52,6 +55,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ### Energía
 **ID:** energy
+**Symbol:** sun
 **Description:** Energía, confianza en tu cuerpo y bienestar sexual, tratados en privado y con claridad.
 **Example practice:** Conciencia del suelo pélvico integrada en tu rutina de movimiento.
 **Why:** Es el mismo cuerpo que entrenas en todo lo demás. Lo clínico, al médico.

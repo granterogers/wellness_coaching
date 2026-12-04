@@ -29,6 +29,7 @@ General direction (all slots): natural light, real places, slightly warm colour 
 
 Notes
 - Not used on the current homepage (Grant, 6 Nov 2026): P01/P02 (hero photo removed) and P13 (Recognition section removed). The slots stay, so a photo can be added back later.
+- Pillars use drawn symbols instead of photos (Grant, 4 Dec 2026: enough photos of Grant already), so P07, P08, P10 and P11 are not shown. A pillar shows its photo again if its `**Symbol:**` line is removed; any new pillar photo should show Grant helping a client (written consent), not Grant alone.
 - Pillar slots follow the pillar IDs in content. If a pillar is renamed, added or removed, its slot is renamed, added or removed with it, and the brief is updated here.
-- Minimum set before sharing the preview: P01/P02, P03, one of P07–P12, P06, one of P16–P18.
+- Minimum set before sharing the preview: P01/P02, P03, P06, one of P16–P18.
 - Textures (P16–P18) may be AI-generated or from a free library; photos of Grant must be real (see `design-system.md`).

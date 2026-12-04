@@ -36,7 +36,8 @@ The pillars are the `###` items under `## Pillars` in both `home.md` files. The 
 - **Change a pillar:** edit its `**Description:**`, `**Example practice:**` and `**Why:**` lines.
 - **Add a pillar:** copy a whole `###` block (from `###` down to its `**Why:**` line), paste it where you want it in the list, and change the words. In the Spanish file, add the same block with an `**ID:**` line matching the English name in lower case (e.g. `**ID:** focus`).
 - **Remove a pillar:** delete its whole block in both files.
-- **Its photo:** in `content/shared/photos.json`, the photo with `"pillar": "sleep"` (and so on) belongs to that pillar. For a new pillar, set `"pillar"` on one of the unused slots (P09 or P12) to the new ID.
+- **Its symbol:** the `**Symbol:**` line picks the drawing above the pillar: `moon`, `stones`, `wave`, `sun` or `orbit`. Use the same word in the Spanish file.
+- **A photo instead:** delete the `**Symbol:**` line (both files) and the pillar shows its photo slot: in `content/shared/photos.json`, the slot with `"pillar": "sleep"` (and so on). For a new pillar, set `"pillar"` on one of the unused slots (P09 or P12) to the new ID.
 - **Link to a widget:** a `**Try:** pacer` or `**Try:** bodyscan` line turns the example practice into a link that starts that widget (Calm and Sleep have one now).
 
 ## Photos
@@ -48,10 +49,6 @@ Until a photo exists, the site shows a labelled placeholder in its place. The si
 | P03 | `about-portrait` | Home About section and About page |
 | P04 | `about-profile-bw` | About page |
 | P06 | `work-call` | Home Programme section |
-| P07 | `pillar-breathe` | Calm pillar |
-| P08 | `pillar-move` | Strength pillar |
-| P10 | `pillar-restore` | Sleep pillar |
-| P11 | `pillar-vitality` | Energy pillar |
 | P16 | `texture-water` | Background of the "Start with a conversation" section |
 
 What each one should show (framing, light, mood): `knowledge/photo-slots.md`.
