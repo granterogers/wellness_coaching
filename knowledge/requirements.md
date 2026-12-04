@@ -115,7 +115,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 8.2 | **Descriptive placeholders**: each empty slot shows a soft, warm tonal panel in the palette with one short line saying what the photo will be (e.g. "Photo to come — Grant by a window, morning light"); the full brief stays in `photo-slots.md` and in the image's alt text. Correct aspect ratio so swapping in the real photo causes no layout change. Never stock, never grey boxes, no grid textures | M |
 | 8.3 | Alt text in both languages from content files | M |
 | 8.4 | Art direction: any photo used at different shapes on phone and desktop gets its own crop (the hero photo was removed, so this applies if a wide photo is added back) | M |
-| 8.5 | Pillar symbols instead of photos (Grant, 4 Dec 2026): one drawn mark per pillar, set inside the same square tinted panel the photo placeholder used so the layout is unchanged (Grant, 4 Dec), in the breathing widget's style (accent line, soft warm glow, one warm shape), chosen in content with `**Symbol:**` (moon, stones, wave, sun, orbit); decorative (hidden from screen readers); without the line the pillar shows its photo slot | M |
+| 8.5 | Pillar symbols instead of photos (Grant, 4 Dec 2026): one drawn mark per pillar, set inside the same square tinted panel the photo placeholder used so the layout is unchanged (Grant, 4 Dec), in the breathing widget's colours (accent lines, warm fill); clean and symmetrical, all on one grid at the same size and line weight (Grant, 4 Dec), chosen in content with `**Symbol:**` (moon, stones, wave, sun, orbit); decorative (hidden from screen readers); without the line the pillar shows its photo slot | M |
 
 ## 9. Motion and signature interactions
 
