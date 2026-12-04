@@ -151,7 +151,8 @@
   .pillar { text-align: center; }
   .pillar-media { margin-bottom: var(--s3); }
   /* Pillar symbols (8.5): drawn like the breathing widget */
-  .pillar-symbol { display: block; width: min(100%, 200px); aspect-ratio: 1; margin: 0 auto; overflow: visible; }
+  .pillar-symbol-panel { display: grid; place-items: center; }
+  .pillar-symbol { display: block; width: 62%; aspect-ratio: 1; overflow: visible; }
   .ps-glow { fill: var(--warm); opacity: .26; }
   .ps-line { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
   .ps-line.ps-mass { fill: var(--warm); fill-opacity: .26; }

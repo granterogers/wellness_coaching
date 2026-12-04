@@ -50,7 +50,7 @@ const faqLd = {
             <li class:list={['pillar', { 'row-start': i % cols === 0, 'row-end': (i + 1) % cols === 0 || i === n - 1 }]} id={`pillar-${p.id}`}>
               <span class="col-capital" aria-hidden="true"></span><span class="col-base" aria-hidden="true"></span>
               <div class="pillar-media">{p.symbol
-                ? <PillarSymbol name={p.symbol} />
+                ? <PillarSymbol name={p.symbol} tint={tints[i % 6]} />
                 : <Photo slot={`pillar:${p.id}`} lang={lang} tint={tints[i % 6]} sizes="(min-width: 1024px) 16vw, 78vw" />}</div>
               <p class="mono pillar-n">{String(i + 1).padStart(2, '0')}</p>
               <h3 class="pillar-name">{p.name}</h3>

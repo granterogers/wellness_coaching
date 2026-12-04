@@ -1,9 +1,10 @@
 ---
 // Pillar symbol (5.4, 8.5): a drawn mark instead of a photo, in the breathing widget's style (accent line, warm glow,
 // one warm shape). Chosen per pillar with "**Symbol:**" in content/<lang>/home.md; decorative, as the name sits below.
-interface Props { name: 'moon' | 'stones' | 'wave' | 'sun' | 'orbit' }
-const { name } = Astro.props;
+interface Props { name: 'moon' | 'stones' | 'wave' | 'sun' | 'orbit'; tint?: string }
+const { name, tint = 't1' } = Astro.props;
 ---
+<figure class="photo" style={`--ratio:1/1;--tint:var(--${tint})`}><div class="placeholder pillar-symbol-panel">
 <svg class="pillar-symbol" viewBox="-100 -100 200 200" aria-hidden="true" focusable="false">
   {name === 'moon' && <circle class="ps-glow" cx="-4" cy="4" r="56" />}
   {name === 'moon' && <path class="ps-fill" d="M-3.5 -43.9 A44 44 0 1 0 40 18.3 A38 38 0 0 1 -3.5 -43.9 Z" transform="translate(-4 4)" />}
@@ -30,3 +31,4 @@ const { name } = Astro.props;
     <g transform="rotate(-28)"><circle class="ps-dot" cx="76" cy="0" r="7" /></g>
   </>}
 </svg>
+</div></figure>
