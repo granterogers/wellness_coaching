@@ -38,6 +38,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 2.10 | `DEPLOY.md` explains enabling Pages ("Settings → Pages → Source: GitHub Actions"), and the later move to Cloudflare Pages + custom domain as a config change | M |
 | 2.11 | Everything runs in the cloud: built with Claude Code on the web and deployed by GitHub Actions — Grant installs nothing. Scripts: `npm run build`, `npm run check` (types + content schemas + internal link check + placeholder check per 15.6; link and placeholder checks are small in-repo scripts, not extra dependencies), `npm run shots` (screenshots) | M |
 | 2.12 | No backend, no database, no cookies, no tracking during the preview | M |
+| 2.13 | Own domain (Grant, 7 Dec 2026): the site is served at `https://grantrogerswellness.com` (and `www.`, redirected) from GitHub Pages with HTTPS enforced; `site` = the domain, `base` = `/`; the old `granterogers.github.io/wellness_coaching/` address redirects to it. DNS at GoDaddy; steps in `DEPLOY.md` | M |
 
 ## 3. Content architecture
 
@@ -63,7 +64,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 4.5 | Book (booking embed or fallback per 11.2) | M |
 | 4.6 | Privacy (UK GDPR) and Terms — template text clearly marked "draft, not legal advice"; English only (UK rules, brief.md), linked from the Spanish footer as "(en inglés)" | M |
 | 4.7 | Designed 404 with a short breathing prompt | M |
-| 4.8 | Root `/wellness_coaching/` sends visitors to `/en/` (static redirect); never auto-redirects to Spanish. No "Ver en español" banner (removed at Grant's request, 6 Nov 2026): the flags in the header do the job | M |
+| 4.8 | Root `/` sends visitors to `/en/` (static redirect); never auto-redirects to Spanish. No "Ver en español" banner (removed at Grant's request, 6 Nov 2026): the flags in the header do the job | M |
 
 ## 5. Home page sections (order as in the approved copy)
 

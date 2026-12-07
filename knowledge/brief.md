@@ -25,7 +25,7 @@ A credibility and portfolio website for Grant Rogers' personalised 1:1 wellness 
 | Sharing the preview | Only after the minimum viable photo set is in |
 | Signature interaction | Breath pacer (see `design-system.md`) |
 | Voice | A short audio clip of Grant's voice is a planned feature |
-| Hosting (now) | Free preview on GitHub Pages: `granterogers.github.io/wellness_coaching`. No domain, email or payments until Grant is satisfied with the site |
+| Hosting (now) | GitHub Pages on Grant's domain `grantrogerswellness.com` (bought at GoDaddy, Dec 2026). No email or payments until Grant is satisfied with the site |
 | Hosting (launch) | Cloudflare Pages + own domain |
 | Tax / legal | Grant is UK tax resident. UK rules only (UK GDPR, UK consumer law). No Spanish legal pages |
 | Contact on the site | WhatsApp and Calendly booking only; no email address shown (Grant, 10 Nov 2026) |

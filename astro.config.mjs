@@ -3,10 +3,10 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-// Preview on GitHub Pages (requirement 2.9). Moving to Cloudflare Pages + a domain later only changes `site` and `base` (see DEPLOY.md).
+// GitHub Pages on Grant's domain (requirements 2.9, 2.13). Every link, the sitemap and share images follow `site` and `base`.
 export default defineConfig({
-  site: 'https://granterogers.github.io',
-  base: '/wellness_coaching',
+  site: 'https://grantrogerswellness.com',
+  base: '/',
   trailingSlash: 'always',
   output: 'static',
   i18n: {

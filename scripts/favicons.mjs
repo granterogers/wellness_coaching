@@ -8,7 +8,7 @@ for (const [n, s, pad] of [['favicon-32.png', 32, 4], ['icon-192.png', 192, 8], 
 copyFileSync('assets/brand/icon.svg', 'public/brand/icon.svg');
 copyFileSync('assets/brand/icon-180.png', 'public/brand/icon-180.png');
 writeFileSync('public/manifest.webmanifest', JSON.stringify({
-  name: 'Grant Rogers', short_name: 'Grant Rogers', start_url: '/wellness_coaching/en/', display: 'browser',
+  name: 'Grant Rogers', short_name: 'Grant Rogers', start_url: '/en/', display: 'browser',
   background_color: '#ECEDE4', theme_color: '#3F5F4A',
   icons: [{ src: 'brand/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'brand/icon-512.png', sizes: '512x512', type: 'image/png' }],
 }, null, 1));

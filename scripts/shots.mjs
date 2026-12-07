@@ -14,7 +14,7 @@ try {
     // Reduced motion so full-page captures show every section in its final state (entrances wait for scrolling)
     const ctx = await browser.newContext({ viewport: { width: w, height: w < 500 ? 844 : 900 }, colorScheme: scheme, reducedMotion: 'reduce' });
     const page = await ctx.newPage();
-    await page.goto(`http://localhost:4329/wellness_coaching/${path}`, { waitUntil: 'networkidle' });
+    await page.goto(`http://localhost:4329/${path}`, { waitUntil: 'networkidle' });
     await page.waitForTimeout(1200);
     const name = `${out}/${path.replace(/\//g, '') || 'root'}-${w}-${scheme}`;
     await page.screenshot({ path: `${name}.png`, fullPage: true });

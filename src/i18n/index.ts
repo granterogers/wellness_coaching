@@ -11,5 +11,5 @@ export function t(lang: Lang, key: keyof typeof en, vars: Record<string, string 
   return s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
 }
 
-/** Link inside the site, respecting the /wellness_coaching/ base (requirement 2.9). */
+/** Link inside the site, respecting Astro's base (requirement 2.9). */
 export const url = (path = '') => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;

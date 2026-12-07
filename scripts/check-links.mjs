@@ -1,7 +1,7 @@
 // Internal link check over the built site (requirement 2.11, 15.6). No dependencies.
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-const BASE = '/wellness_coaching';
+const BASE = ''; // site root (astro.config.mjs base '/')
 const files = [];
 const walk = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') && files.push(p); });
 walk('dist');

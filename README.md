@@ -2,7 +2,7 @@
 
 The website for Grant Rogers' 1:1 wellness coaching, plus the knowledge base its words come from.
 
-**Live preview:** https://granterogers.github.io/wellness_coaching/ (not indexed by search engines yet).
+**Live preview:** https://grantrogerswellness.com/ (not indexed by search engines yet).
 
 ## How it works, in plain terms
 
