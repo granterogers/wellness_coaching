@@ -55,7 +55,7 @@ const site = defineCollection({
     publications: z.object({ count: z.number(), journals: z.array(text), url: z.url() }),
     flags: z.object({
       freePractice: z.boolean(), voiceClip: z.boolean(), testimonials: z.boolean(),
-      spanish: z.boolean(), contactForm: z.boolean(), indexing: z.boolean(),
+      spanish: z.boolean(), contactForm: z.boolean(), indexing: z.boolean(), comingSoon: z.boolean().default(false),
     }),
   }),
 });

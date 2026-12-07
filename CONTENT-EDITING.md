@@ -96,6 +96,7 @@ All in `content/shared/site.json`. Use `true` or `false` exactly, with no quotes
 | `testimonials` | Shows the client stories section. |
 | `contactForm` | Shows the contact form on the Book page. |
 | `spanish` | Shows the flags and the links to the Spanish pages. |
+| `comingSoon` | `true`: visitors see only the "Coming soon" page; the full site is at https://grantrogerswellness.com/preview/en/ for you to check. `false`: the full site goes live. |
 | `indexing` | Lets Google find the site. Leave `false` until launch (`LAUNCH-CHECKLIST.md`). |
 | `freePractice`, `voiceClip` | Reserved for later features; no effect yet. |
 

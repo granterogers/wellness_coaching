@@ -5,6 +5,7 @@
 - Live at **https://grantrogerswellness.com/** (English at `/en/`, Spanish at `/es/`, prototypes at `/design/`), hosted free on GitHub Pages. The old address, granterogers.github.io/wellness_coaching/, forwards to it.
 - Every change pushed to the `main` branch is checked and published automatically by GitHub Actions (`.github/workflows/pages.yml`). It takes 2–3 minutes. You can watch it under the repo's **Actions** tab.
 - Each publish runs `npm run check` first: type checks, content rules (approved copy, valid settings), every internal link, and every placeholder listed in `PLACEHOLDERS.md`. A failure stops the publish, and the previous version stays live.
+- While the `comingSoon` flag in `content/shared/site.json` is `true`, every address shows only the "Coming soon" page, and the full site is at the unlisted **https://grantrogerswellness.com/preview/en/** (`scripts/coming-soon.mjs`). Set it to `false` to publish the full site.
 - While the `indexing` flag in `content/shared/site.json` is `false`, every page tells search engines not to index it, and robots.txt blocks them.
 
 ## How the domain is set up (done 7 Dec 2026)

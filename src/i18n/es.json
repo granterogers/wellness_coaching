@@ -93,5 +93,6 @@
  "form.ok": "Gracias, se ha enviado. Te responderé por email.",
  "form.error": "No se ha podido enviar. Inténtalo de nuevo o escríbeme por WhatsApp.",
  "form.invalid": "Rellena los tres campos, con un email válido.",
- "pacer.label": "Respiración para relajarte"
+ "pacer.label": "Respiración para relajarte",
+ "soon.heading": "Próximamente"
 }

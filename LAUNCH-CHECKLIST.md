@@ -21,14 +21,15 @@ Everything here points at a file you can edit on github.com (`CONTENT-EDITING.md
 - [ ] Check whether you need to register with the ICO (data protection fee).
 - [ ] If you add Calendly, a form or analytics, update the privacy notice first.
 
-## 4. Domain (optional, recommended)
-- [ ] Buy the domain, then follow `DEPLOY.md` → "Moving to Cloudflare Pages and your own domain".
+## 4. Domain
+- [x] grantrogerswellness.com is live on GitHub Pages (`DEPLOY.md`). Tick **Enforce HTTPS** in Settings → Pages once it's available.
 
 ## 5. Analytics (optional)
 - [ ] None is installed, which is why there's no cookie banner. If you want numbers, choose a cookie-free service (e.g. Cloudflare Web Analytics or Plausible), add it to the privacy notice, and ask Claude to add the snippet.
 
 ## 6. Go live
 - [ ] Final check on a real iPhone (Safari) and in Firefox: open each page, switch language and theme, press Listen, open an FAQ, book a test call. Note anything odd in `REQUIREMENTS-STATUS.md` (15.5).
+- [ ] Set `"comingSoon": false` in `content/shared/site.json`: the full site replaces the "Coming soon" page.
 - [ ] Set `"indexing": true` in `content/shared/site.json`. Search engines can then index every page, and the sitemap is announced.
-- [ ] On your own domain, add the site to Google Search Console and submit `/sitemap-index.xml`. (On the GitHub preview address, search engines only read the per-page tags; robots.txt and the sitemap need a domain root.)
+- [ ] Add grantrogerswellness.com to Google Search Console and submit `/sitemap-index.xml`.
 - [ ] Share the link: the share images are ready for every page in both languages.

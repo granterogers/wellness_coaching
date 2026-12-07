@@ -93,5 +93,6 @@
  "form.ok": "Thanks, it's sent. I'll reply by email.",
  "form.error": "That didn't send. Please try again, or message me on WhatsApp.",
  "form.invalid": "Please fill in all three fields, with a valid email.",
- "pacer.label": "Breathing for relaxation"
+ "pacer.label": "Breathing for relaxation",
+ "soon.heading": "Coming soon"
 }

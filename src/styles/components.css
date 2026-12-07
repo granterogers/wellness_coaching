@@ -371,6 +371,11 @@
   .nf-es { margin-top: var(--s8); padding-top: var(--s4); border-top: 1px solid var(--rule); max-width: 32em; }
   .nf-es .h3 { margin: 0 0 var(--s1); }
   .nf-pacer { margin-top: var(--s6); }
+  /* Coming-soon page (2.14): the 404 layout, with the brand above the heading */
+  .soon { min-height: 100svh; display: flex; align-items: center; }
+  .soon-brand { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 var(--s6); }
+  .soon-es { color: var(--muted); margin-top: var(--s1); }
+  @media (min-width: 1024px) { .soon-text { grid-column: 1 / 7; } }
   @media (min-width: 1024px) { .nf-text { grid-column: 1 / 7; } .nf-pacer { grid-column: 8 / -1; margin: 0; align-self: center; } }
   /* Legal (4.6) */
   .legal-draft { display: inline-block; margin: 0 0 var(--s3); padding: 8px 14px; border: 1px solid var(--rule-strong); border-radius: 999px; color: var(--ink); background: var(--alt); }

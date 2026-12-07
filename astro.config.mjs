@@ -2,11 +2,15 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { readFileSync } from 'node:fs';
+
+// Coming-soon mode (2.14): the domain shows only a holding page; the full site is built under /preview/.
+const { comingSoon } = JSON.parse(readFileSync('./content/shared/site.json', 'utf8')).flags;
 
 // GitHub Pages on Grant's domain (requirements 2.9, 2.13). Every link, the sitemap and share images follow `site` and `base`.
 export default defineConfig({
   site: 'https://grantrogerswellness.com',
-  base: '/',
+  base: comingSoon ? '/preview' : '/',
   trailingSlash: 'always',
   output: 'static',
   i18n: {

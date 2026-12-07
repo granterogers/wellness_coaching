@@ -39,6 +39,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 2.11 | Everything runs in the cloud: built with Claude Code on the web and deployed by GitHub Actions — Grant installs nothing. Scripts: `npm run build`, `npm run check` (types + content schemas + internal link check + placeholder check per 15.6; link and placeholder checks are small in-repo scripts, not extra dependencies), `npm run shots` (screenshots) | M |
 | 2.12 | No backend, no database, no cookies, no tracking during the preview | M |
 | 2.13 | Own domain (Grant, 7 Dec 2026): the site is served at `https://grantrogerswellness.com` (and `www.`, redirected) from GitHub Pages with HTTPS enforced; `site` = the domain, `base` = `/`; the old `granterogers.github.io/wellness_coaching/` address redirects to it. DNS at GoDaddy; steps in `DEPLOY.md` | M |
+| 2.14 | **Coming-soon mode** (Grant, 7 Dec 2026): while flag `comingSoon` is on, every address on the domain shows only a holding page in the site's style (icon + wordmark, "Coming soon" / "Próximamente", the share tagline in both languages, the breathing widget; no header, footer or links to other pages; not indexed). The full site is built at the unlisted `/preview/` for Grant to check. Turning the flag off publishes the full site at the root | M |
 
 ## 3. Content architecture
 

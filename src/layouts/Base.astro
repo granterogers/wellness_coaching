@@ -11,8 +11,10 @@ import fSans from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-lati
 
 // notFound: the 404 page has no canonical, no alternates and no structured data
 // enOnly: pages that exist in English only (legal); the language switch then goes to the Spanish home page
-interface Props { lang: Lang; title: string; description: string; path?: string; draftTranslation?: boolean; notFound?: boolean; enOnly?: boolean }
-const { lang, title, description, path = '', draftTranslation = false, notFound = false, enOnly = false } = Astro.props;
+// bare: the coming-soon page (2.14): no header, footer or links to the rest of the site
+interface Props { lang: Lang; title: string; description: string; path?: string; draftTranslation?: boolean; notFound?: boolean; enOnly?: boolean; bare?: boolean }
+const { lang, title, description, path = '', draftTranslation = false, enOnly = false, bare = false } = Astro.props;
+const notFound = Astro.props.notFound || bare;
 const navPath = enOnly ? '' : path;
 const site = await siteData();
 const canonical = new URL(url(`${lang}/${path}`), Astro.site).href;
@@ -73,10 +75,10 @@ const ld = path === '' && !notFound && {
   <slot name="head" />
 </head>
 <body>
-  <Header lang={lang} path={navPath} />
+  {!bare && <Header lang={lang} path={navPath} />}
   {draftTranslation && <p class="wrap review-note mono" lang="es">{t('es', 'es.review')}</p>}
   <slot />
-  <Footer lang={lang} path={navPath} />
+  {!bare && <Footer lang={lang} path={navPath} />}
   <slot name="after" />
   <script>import '../scripts/site.ts';</script>
   <script>import '../scripts/motion.ts';</script>
