@@ -79,7 +79,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 5.6 | About teaser: Grant's portrait (P03) beside the bio, with the body scan widget (9.13) underneath the portrait (Grant, 10 Nov 2026); short story, fact list on hairlines, link to 4.3 | M |
 | 5.7 | Voice: Grant's voice lives inside the breath pacer and the body scan (10.4), not in a separate section (Grant, 10 Nov 2026) | S |
 | 5.8 | Proof: up to three first-name stories (before / what we did / now) + single quotes elsewhere; looks right with 1–2; hidden while `testimonials` is off | S |
-| 5.9 | Free practice email capture, flag `freePractice` | L |
+| 5.9 | Free practice email capture, flag `freePractice`: a free guided Yoga Nidra in exchange for an email address (Grant, 7 Dec 2026: wanted, around launch). Double opt-in through an email service; listed in the privacy notice | S |
 | 5.10 | FAQ: accessible accordion + FAQPage structured data; questions from approved copy | M |
 | 5.11 | Final CTA in a dark "night" section: booking + email + WhatsApp | M |
 | 5.12 | Footer: nav, language switch, contact, scope disclaimer line, legal links, year, full logo per 7.3 | M |

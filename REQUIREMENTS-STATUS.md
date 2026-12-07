@@ -55,7 +55,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 5.6 | M | 3 | done | About teaser: portrait beside the bio, body scan widget under the portrait (mobile: photo → bio → widget) |
 | 5.7 | S | 5 | done | Voice folded into the pacer and body scan (10.4) |
 | 5.8 | S | 5 | done | Stories from home.md ### items (Before / What we did / Now, or Quote); hidden while testimonials is off or none exist; tested with 1 and 2 at 390/1440 |
-| 5.9 | L | 5 | later | Not active in the preview |
+| 5.9 | S | 5 | later | Wanted around launch (Grant, 7 Dec): needs the recording, an email service and a privacy notice line (LAUNCH-CHECKLIST.md §3) |
 | 5.10 | M | 3 | done | Native `<details>` accordion + FAQPage JSON-LD |
 | 5.11 | M | 3 | done | Night section with P16, orbit, booking + email + WhatsApp |
 | 5.12 | M | 2 | done | Footer.astro: disclaimer, nav, EN/ES, Privacy and Terms (Spanish footer marks them 'en inglés') |
