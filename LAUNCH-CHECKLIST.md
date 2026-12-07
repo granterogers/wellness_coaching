@@ -15,7 +15,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 
 ### Booking and contact
 - [ ] **Calendly:** a free 30-minute video call event with your time zone and morning and evening slots (the FAQ promises these). Put the link in `bookingUrl` in `content/shared/site.json`, then book a test call from your phone.
-- [ ] **Contact form (wanted, Grant 7 Dec):** create a free form at Formspree (formspree.io), send Claude its link (it goes in `formEndpoint`), and Claude switches the form on, adds Formspree to the privacy notice and sends a test message.
+- [ ] **Contact form (wanted, Grant 7 Dec):** the form is built (name, email, message). It needs a free service to deliver messages to your inbox without showing your email address: enter your email at web3forms.com, and send Claude the access key they email you. Claude then switches the form on, adds the service to the privacy notice and sends a test message.
 
 ### Legal
 - [ ] **No legal entity yet (Grant, 7 Dec).** Decide how you'll trade (for example as a sole trader under your own name, or a company), as the Privacy and Terms pages need the trading name and address.
