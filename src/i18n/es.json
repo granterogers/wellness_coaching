@@ -87,12 +87,14 @@
  "form.heading": "O envía un mensaje",
  "form.name": "Tu nombre",
  "form.email": "Tu email",
+ "form.subject": "Asunto (opcional)",
  "form.message": "Mensaje",
  "form.send": "Enviar",
  "form.sending": "Enviando…",
  "form.ok": "Gracias, se ha enviado. Te responderé por email.",
  "form.error": "No se ha podido enviar. Inténtalo de nuevo o escríbeme por WhatsApp.",
- "form.invalid": "Rellena los tres campos, con un email válido.",
+ "form.invalid": "Rellena tu nombre, email y mensaje, con un email válido.",
  "pacer.label": "Respiración para relajarte",
- "soon.heading": "Próximamente"
+ "soon.heading": "Próximamente",
+ "form.defaultSubject": "Mensaje desde grantrogerswellness.com"
 }

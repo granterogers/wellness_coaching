@@ -87,12 +87,14 @@
  "form.heading": "Or send a message",
  "form.name": "Your name",
  "form.email": "Your email",
+ "form.subject": "Subject (optional)",
  "form.message": "Message",
  "form.send": "Send",
  "form.sending": "Sending…",
  "form.ok": "Thanks, it's sent. I'll reply by email.",
  "form.error": "That didn't send. Please try again, or message me on WhatsApp.",
- "form.invalid": "Please fill in all three fields, with a valid email.",
+ "form.invalid": "Please fill in your name, email and message, with a valid email.",
  "pacer.label": "Breathing for relaxation",
- "soon.heading": "Coming soon"
+ "soon.heading": "Coming soon",
+ "form.defaultSubject": "Message from grantrogerswellness.com"
 }

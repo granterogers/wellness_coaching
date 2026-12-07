@@ -153,7 +153,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 11.1 | All contact details come from `site.json`; nothing hard-coded. **No email address on the site** (Grant, 10 Nov 2026): contact is WhatsApp and the Calendly booking; email appears only if an address is put back in `site.json`, and is then assembled with JavaScript so bots can't harvest it | M |
 | 11.2 | Booking with **Calendly** (Grant, 10 Nov 2026). Every "Book a conversation" leads to the Book page. While `bookingUrl` in `site.json` is empty, the page shows a clearly marked placeholder where the calendar will sit, plus the honest fallback ("Booking opens soon — message me on WhatsApp"). Once set, the Calendly calendar loads in the page only after the visitor clicks "Show available times" (no Calendly cookies before that), with a plain link as well | M |
 | 11.3 | WhatsApp click-to-chat (`wa.me`) with prefilled localised message; hidden while the number is empty | M |
-| 11.4 | Contact form built with honeypot and localised success/error states, but hidden while `contactForm` is off; never fakes a successful submission | S |
+| 11.4 | Contact form (name, email, optional subject, message) with honeypot and localised success/error states; never fakes a successful submission. On since 7 Dec 2026 (Grant): sent through Web3Forms to Grant's inbox, his address never shown; listed in the privacy notice | S |
 | 11.5 | No third-party embeds that set cookies during the preview | M |
 
 ## 12. Languages

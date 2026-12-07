@@ -50,6 +50,7 @@ const site = defineCollection({
     bookingUrl: z.union([z.literal(''), z.url()]),
     // Where the contact form posts (11.4), e.g. a Formspree form URL; the form shows only with this set and contactForm on
     formEndpoint: z.union([z.literal(''), z.url()]).default(''),
+    formAccessKey: z.string().default(''), // Web3Forms access key: public by design, it only lets the form send to Grant
     social: z.object({ instagram: z.url(), linkedin: z.url(), researchgate: z.url() }),
     credentials: z.array(text),
     publications: z.object({ count: z.number(), journals: z.array(text), url: z.url() }),

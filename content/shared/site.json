@@ -3,7 +3,8 @@
   "email": "",
   "whatsapp": "34603834206",
   "bookingUrl": "",
-  "formEndpoint": "",
+  "formEndpoint": "https://api.web3forms.com/submit",
+  "formAccessKey": "97b9648a-1f71-45d3-af20-2ba5cc5d3e19",
   "social": {
     "instagram": "https://instagram.com/grantrogerswellness",
     "linkedin": "https://linkedin.com/in/grant-rogers-wellness",
@@ -33,7 +34,7 @@
     "voiceClip": true,
     "testimonials": false,
     "spanish": true,
-    "contactForm": false,
+    "contactForm": true,
     "indexing": false,
     "comingSoon": true
   }

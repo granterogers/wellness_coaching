@@ -99,7 +99,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 11.1 | M | 3 | done | No email on the site (Grant); contact = WhatsApp + Calendly; email support kept but off (`site.json` email empty) |
 | 11.2 | M | 3 | done | All CTAs → /book/; marked Calendly placeholder + email/WhatsApp fallback while `bookingUrl` is empty; Calendly loads only after a click — `src/pages/[lang]/book.astro` |
 | 11.3 | M | 3 | done | wa.me link with localised message; hidden if number empty |
-| 11.4 | S | 5 | done | ContactForm.astro: shows only with contactForm on and formEndpoint set; honeypot; EN/ES states; success only on a 2xx reply — tested ok/error/invalid/bot |
+| 11.4 | S | 5 | done | ContactForm.astro on the Book page via Web3Forms (`formEndpoint`, `formAccessKey`); optional subject; honeypot; EN/ES states; success only when the service confirms; privacy notice updated |
 | 11.5 | M | 5 | done | Measured: no third-party requests and 0 cookies on all 11 pages; Calendly loads only on click |
 | 12.1 | M | 1 | done | `/en/` and `/es/` routes — `src/pages/[lang]/` |
 | 12.2 | M | 2 | done | Flags; switching keeps the same section and relative position (tested: 0.28→0.28, 0.58→0.58) — `src/scripts/site.ts` |

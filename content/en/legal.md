@@ -6,8 +6,8 @@ updated: 2026-11-11
 
 <!--
 Privacy notice and terms (requirement 4.6). TEMPLATE TEXT, NOT LEGAL ADVICE: have it reviewed before launch.
-Written from how the site actually works on 11 Nov 2026 (no cookies, no analytics, no contact form, Calendly
-loads only when a visitor clicks). UK rules only (knowledge/brief.md). If the site changes, update this file.
+Written from how the site actually works on 11 Nov 2026 (no cookies, no analytics, a contact form through
+Web3Forms since 7 Dec 2026, Calendly loads only when a visitor clicks). UK rules only (knowledge/brief.md). If the site changes, update this file.
 Change "status: draft" to "status: approved" once reviewed; the draft banner then disappears.
 -->
 
@@ -25,7 +25,7 @@ To ask anything about your data, message me on WhatsApp using the link at the bo
 
 ## What this site collects
 
-- **Nothing through forms.** There is no contact form and no newsletter sign-up.
+- **The contact form.** If you send a message with the form on the Book page, it collects your name, email address, subject and message, and Web3Forms, a form service, passes them to me by email. I use them only to reply to you. See Web3Forms' privacy policy for how they handle it. There is no newsletter sign-up.
 - **No cookies, no analytics and no advertising trackers.**
 - **Your choices, on your own device.** If you switch between light and dark, the choice is saved in your browser's storage so the next page matches. When you switch language, your position on the page is kept for that one move. Neither is sent to me or anyone else.
 - **Server logs.** The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address to run and protect the service; see GitHub's privacy statement.
