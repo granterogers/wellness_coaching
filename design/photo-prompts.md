@@ -39,7 +39,7 @@ exact look. Ask for each photo in the shape above, plus an uncropped original; f
 
 ## The remaining three (ChatGPT)
 
-The portrait (P03) and the black-and-white profile (P04) are made (Grant, 8 Dec 2026). Upload 5–10 photos of yourself
+P03, P04, P06 and P16 are on the site as AI placeholders (8 Dec 2026). The prompt below is kept for reference; active photos are next (below). Upload 5–10 photos of yourself
 to a new chat first (face straight on, side profile, one or two full-length; good light, no sunglasses), then paste
 the prompt below. Name each download exactly as given and upload it to `src/assets/photos/` (`CONTENT-EDITING.md` →
 Photos). Replace them with real photos before launch (`LAUNCH-CHECKLIST.md`).
@@ -63,4 +63,31 @@ Make the images one at a time, in this order. After each one, tell me its file n
    coast or mountain. Bright natural light; energetic and capable. Nothing sexual or suggestive.
 3. texture-water (wide): no people. A calm water surface at dusk, low contrast and little detail, so text can sit on
    top of it.
+```
+
+## Six active photos (ChatGPT)
+
+Wanted by Grant (8 Dec 2026); where they go on the site is still to decide. Same set-up as above: upload your photos
+first, then paste this.
+
+```
+I need 6 more placeholder photos of me for my coaching website, each showing a different physical activity. The photos
+I've uploaded are only a reference for my face, hair, build, skin tone and age: keep my likeness as close to them as you can.
+
+Every image should look like a real documentary photograph: natural light, real outdoor places on the Mediterranean or
+Atlantic coast, a slightly warm colour grade, candid and unposed, as if a friend took it. Plain sports clothes or
+swimwear in dark ink, stone or olive tones, no logos. Natural hands, feet and anatomy, realistic technique.
+No text, watermarks, borders, filters or studio backdrops. Nothing sexual or suggestive.
+
+Make them one at a time, all square, in this order. After each one, tell me its file name, then wait for me to say
+"next" (or ask for changes) before making the next.
+
+1. active-freedive: me freediving in clear blue sea, a few metres down, gliding along a rocky reef with a mask and
+   long fins, sunlight rays in the water.
+2. active-mobility: me in a deep squat or hip-opening stretch on a wooden terrace by the sea, early morning light,
+   strong and relaxed.
+3. active-trail: me running along a coastal cliff path, mid-stride, sea below, bright late-afternoon light.
+4. active-climb: me scrambling up warm volcanic or limestone rocks by the shore, hands on the rock, focused.
+5. active-strength: me carrying a heavy smooth stone or kettlebell on a beach, upright posture, calm effort.
+6. active-yoga: me in a flowing standing yoga posture on a beach at sunrise, arms extended, steady and balanced.
 ```
