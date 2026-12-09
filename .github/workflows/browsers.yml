@@ -1,0 +1,37 @@
+# Cross-browser check of the live site (requirement 15.5): Chrome, Firefox and Safari's engine (WebKit), desktop and
+# phone size. Runs after each publish, or by hand from the Actions tab ("Run workflow"). Screenshots are attached.
+name: Cross-browser check
+
+on:
+  workflow_run:
+    workflows: [Deploy preview to GitHub Pages]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browsers:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Give the new version a minute to reach every server
+        if: github.event_name == 'workflow_run'
+        run: sleep 60
+      - name: Check the live site
+        run: node scripts/browsers.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-report
+          path: browser-report
+          retention-days: 14

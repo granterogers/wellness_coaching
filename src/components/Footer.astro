@@ -11,6 +11,10 @@ const home = url(`${lang}/`);
 const pages = import.meta.glob('../pages/*/*.astro'); // not '[lang]': brackets are a glob character class
 const has = (p: string) => Object.keys(pages).some((k) => k.endsWith(`/${p}.astro`));
 const year = new Date().getFullYear();
+// Social profiles shown in the footer (3.4); ResearchGate is linked from the About page instead
+const socials = (['facebook', 'linkedin', 'instagram'] as const)
+  .map((k) => [k, site.social[k]] as const).filter(([, u]) => !!u)
+  .map(([k, u]) => ({ name: { facebook: 'Facebook', linkedin: 'LinkedIn', instagram: 'Instagram' }[k], url: u! }));
 ---
 <footer class="site-footer">
   <div class="wrap grid">
@@ -28,6 +32,7 @@ const year = new Date().getFullYear();
       {has('privacy') && <><a href={url('en/privacy/')} hreflang={lang === 'en' ? undefined : 'en'}>{t(lang, 'footer.privacy')}</a> · </>}
       {has('terms') && <><a href={url('en/terms/')} hreflang={lang === 'en' ? undefined : 'en'}>{t(lang, 'footer.terms')}</a> · </>}
       © {year} {site.name}
+      {socials.map((s) => <> · <a href={s.url} rel="me">{s.name}<span aria-hidden="true"> ↗</span></a></>)}
     </p>
   </div>
 </footer>

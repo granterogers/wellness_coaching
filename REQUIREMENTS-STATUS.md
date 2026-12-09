@@ -124,7 +124,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 15.2 | M | 6 | done | LCP 0.9–1.2 s, CLS 0 (mobile emulation) |
 | 15.3 | M | 6 | done | Home JS ≈ 55 KB gzipped |
 | 15.4 | M | 6 | done | No horizontal scroll at 360/390/768/1024/1440/1920 on all 11 pages |
-| 15.5 | S | 6 | partial | Chromium desktop + phone emulation tested; Firefox/WebKit not available here — real iPhone + Firefox check is in LAUNCH-CHECKLIST.md for Grant |
+| 15.5 | S | 6 | done | `scripts/browsers.mjs` + `.github/workflows/browsers.yml`: live site in Chromium, Firefox and WebKit (desktop, 390px, iPhone 13) after every publish: loads, no script errors, no sideways scroll, widgets, Listen, theme, FAQ, language switch, form validation; screenshots as an artifact |
 | 15.6 | M | 6 | done | npm run check passes (types, content schemas, links, placeholders); CI runs it before every publish |
 | 16.1 | M | 1 | done | `README.md` |
 | 16.2 | M | 6 | done | DEPLOY.md (preview, checks, Cloudflare + domain move) |
@@ -133,7 +133,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 121, later 2, partial 3
+Totals: done 122, later 2, partial 2
 
 ## Phase 0 log — fixes applied
 

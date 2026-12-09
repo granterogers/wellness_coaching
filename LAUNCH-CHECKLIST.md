@@ -27,8 +27,8 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [x] Umami Cloud (free, EU region) is on since 9 Dec. Your dashboard: https://cloud.umami.is/analytics/eu/websites/025a0314-5153-43c8-89d9-b18d1ec755a3
 
 ### Final checks
-- [ ] Tick **Enforce HTTPS** in GitHub → Settings → Pages once GitHub allows it.
-- [ ] Check the preview on a real iPhone (Safari) and in Firefox: open each page, switch language and theme, press Listen, open an FAQ, book a test call. Note anything odd in `REQUIREMENTS-STATUS.md` (15.5).
+- [x] HTTPS enforced (9 Dec).
+- [x] Cross-browser check: GitHub tests the live site in Chrome, Firefox and Safari's engine (desktop, phone size and iPhone) after every publish (`.github/workflows/browsers.yml`; results and screenshots in the Actions tab). A quick look on your own iPhone before launch is still worthwhile.
 
 ## 2. Launch day
 - [ ] Set `"comingSoon": false` in `content/shared/site.json`: the full site replaces the "Coming soon" page.
@@ -38,7 +38,9 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 
 ## 3. Next, around launch
 - [ ] **Free practice download (wanted, Grant 7 Dec; requirement 5.9):** "claim your free guided Yoga Nidra" in exchange for an email address, to start a mailing list. Needs: the recording; a free email service (for example MailerLite) that sends it automatically and asks people to confirm; a postal address to show in the emails (email services require one); and a line in the privacy notice. Claude then builds the sign-up on the site behind the `freePractice` switch.
-- [ ] **One look across your wellness profiles (Grant, 7 Dec):** WhatsApp Business, Facebook and LinkedIn. Use the same photo, colours, wording and offer as the site, with a link to grantrogerswellness.com. Claude can draft the profile texts from the approved site copy and make banner images in the site's style. Send Claude the Facebook page link so it can go in the footer, and confirm the Instagram link in `content/shared/site.json` (currently in the footer) is yours.
+- [ ] **One look across your wellness profiles (Grant, 7 Dec):** WhatsApp Business, Facebook and LinkedIn. Use the same photo, colours, wording and offer as the site, with a link to grantrogerswellness.com. Claude can draft the profile texts from the approved site copy and make banner images in the site's style. Facebook, LinkedIn and Instagram are linked in the site's footer (Facebook added 9 Dec); confirm the Instagram link (instagram.com/grantrogerswellness) is yours.
+
+- [ ] **Google Maps listing (Grant, 9 Dec):** a free Google Business Profile (google.com/business), so you show up on Maps and in local searches. Google only lists businesses that meet clients in person, at an address or in an area you travel to; a purely online service isn't eligible. If you see clients in person (for example private sessions or classes in Ibiza), list it as a service-area business, which hides your home address. Google then verifies it (often by a video of the business, or a code). Add the website link and the same photo and wording as the site.
 
 ## 4. Not for now
 - **Evidence notes page** (requirement 4.4): the reasons and sources behind the practices.
