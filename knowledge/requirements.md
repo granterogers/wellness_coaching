@@ -37,9 +37,10 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 2.9 | GitHub Actions workflow builds and deploys to GitHub Pages (first at `granterogers.github.io/wellness_coaching`, now on Grant's domain, 2.13); Astro `site` and `base` set so every link and asset works. Deploys from `main`; Claude merges the working branch into `main` at each stop point (Grant, Phase 0). The three design prototypes stay published at `/design/prototype-a.html` (and `-b`, `-c`) after the build, for comparison | M |
 | 2.10 | `DEPLOY.md` explains enabling Pages ("Settings → Pages → Source: GitHub Actions"), and how the custom domain is set up (GoDaddy DNS, Pages custom domain, `site`/`base`) | M |
 | 2.11 | Everything runs in the cloud: built with Claude Code on the web and deployed by GitHub Actions — Grant installs nothing. Scripts: `npm run build`, `npm run check` (types + content schemas + internal link check + placeholder check per 15.6; link and placeholder checks are small in-repo scripts, not extra dependencies), `npm run shots` (screenshots) | M |
-| 2.12 | No backend, no database, no cookies, no tracking during the preview | M |
+| 2.12 | No backend, no database, no cookies; no tracking beyond the cookie-free visitor stats in 2.15 | M |
 | 2.13 | Own domain (Grant, 7 Dec 2026): the site is served at `https://grantrogerswellness.com` (and `www.`, redirected) from GitHub Pages with HTTPS enforced; `site` = the domain, `base` = `/`; the old `granterogers.github.io/wellness_coaching/` address redirects to it. DNS at GoDaddy; steps in `DEPLOY.md` | M |
 | 2.14 | **Coming-soon mode** (Grant, 7 Dec 2026): while flag `comingSoon` is on, every address on the domain shows only a holding page in the site's style (icon + wordmark, "Coming soon" / "Próximamente", the share tagline in both languages, the breathing widget; no header, footer or links to other pages; not indexed). The full site is built at the unlisted `/preview/` for Grant to check. Turning the flag off publishes the full site at the root | M |
+| 2.15 | **Visitor stats** (Grant, 9 Dec 2026): Umami Cloud, no cookies and no stored IP addresses, so no cookie banner. Records pages, where visitors come from, country and city (map), device, browser and language; every link or button clicked (its label only, never typed text or the WhatsApp message); each page section seen (2 s on screen) and the time spent on it; contact form sent. Seen only by Grant in his Umami account. On when `analyticsId` in `site.json` is set; counts only on grantrogerswellness.com. Listed in the privacy notice | S |
 
 ## 3. Content architecture
 
@@ -154,7 +155,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 11.2 | Booking with **Calendly** (Grant, 10 Nov 2026). Every "Book a conversation" leads to the Book page. While `bookingUrl` in `site.json` is empty, the page shows a clearly marked placeholder where the calendar will sit, plus the honest fallback ("Booking opens soon — message me on WhatsApp"). Once set, the Calendly calendar loads in the page only after the visitor clicks "Show available times" (no Calendly cookies before that), with a plain link as well | M |
 | 11.3 | WhatsApp click-to-chat (`wa.me`) with prefilled localised message; hidden while the number is empty | M |
 | 11.4 | Contact form (name, email, optional subject, message) with honeypot and localised success/error states; never fakes a successful submission. On since 7 Dec 2026 (Grant): sent through Web3Forms to Grant's inbox, his address never shown; listed in the privacy notice | S |
-| 11.5 | No third-party embeds that set cookies during the preview | M |
+| 11.5 | No third-party embeds that set cookies | M |
 
 ## 12. Languages
 

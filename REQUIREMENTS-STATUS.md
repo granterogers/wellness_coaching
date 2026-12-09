@@ -31,6 +31,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 2.12 | M | 1 | done | No backend, cookies or tracking; theme choice in localStorage only |
 | 2.13 | M | 6 | done | DNS at GoDaddy (4 A records + www CNAME); Pages custom domain set; `site` = domain, `base` = `/`; checked live (DEPLOY.md) |
 | 2.14 | M | 6 | done | `comingSoon` flag; `src/pages/index.astro` (bare Base); `scripts/coming-soon.mjs` moves the full build to /preview/ and serves the holding page at / and as 404; `review/phase-soon/` |
+| 2.15 | S | 6 | partial | `src/scripts/stats.ts` + Umami script in `Base.astro`; tested with a stand-in (clicks with section, seen, time per section, coming-soon page). Waiting for Grant's Umami website ID (`analyticsId`) |
 | 3.1 | M | 3 | done | Copy read word for word from `content/<lang>/home.md` — `src/lib/copy.ts` |
 | 3.2 | M | 1 | done | `src/content.config.ts` (schemas fail the build; en copy must be approved) |
 | 3.3 | M | 3 | done | Pillars only from content (now four); grid uses n columns ≤6 or rows of 4; photo slots follow pillar IDs (`photos.json`) |
@@ -132,7 +133,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 120, later 2, partial 3
+Totals: done 120, later 2, partial 4
 
 ## Phase 0 log — fixes applied
 

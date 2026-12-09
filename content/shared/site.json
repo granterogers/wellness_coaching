@@ -4,6 +4,7 @@
   "whatsapp": "34603834206",
   "bookingUrl": "",
   "formEndpoint": "https://api.web3forms.com/submit",
+  "analyticsId": "",
   "formAccessKey": "97b9648a-1f71-45d3-af20-2ba5cc5d3e19",
   "social": {
     "instagram": "https://instagram.com/grantrogerswellness",

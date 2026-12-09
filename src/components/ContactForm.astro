@@ -38,6 +38,7 @@ const on = site.flags.contactForm && !!site.formEndpoint;
         const j = await r.json().catch(() => ({}));
         if (!r.ok || j.success === false) throw new Error(String(r.status));
         form.reset(); status.textContent = status.dataset.ok!;
+        (window as unknown as { umami?: { track: (n: string) => void } }).umami?.track('contact form sent');
       } catch { status.textContent = status.dataset.err!; }
     });
   });

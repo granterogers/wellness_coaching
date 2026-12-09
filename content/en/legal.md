@@ -6,7 +6,7 @@ updated: 2026-11-11
 
 <!--
 Privacy notice and terms (requirement 4.6). TEMPLATE TEXT, NOT LEGAL ADVICE: have it reviewed before launch.
-Written from how the site actually works on 11 Nov 2026 (no cookies, no analytics, a contact form through
+Written from how the site actually works on 11 Nov 2026 (no cookies, cookie-free Umami visitor stats since 9 Dec 2026, a contact form through
 Web3Forms since 7 Dec 2026, Calendly loads only when a visitor clicks). UK rules only (knowledge/brief.md). If the site changes, update this file.
 Change "status: draft" to "status: approved" once reviewed; the draft banner then disappears.
 -->
@@ -26,7 +26,8 @@ To ask anything about your data, message me on WhatsApp using the link at the bo
 ## What this site collects
 
 - **The contact form.** If you send a message with the form on the Book page, it collects your name, email address, subject and message, and Web3Forms, a form service, passes them to me by email. I use them only to reply to you. See Web3Forms' privacy policy for how they handle it. There is no newsletter sign-up.
-- **No cookies, no analytics and no advertising trackers.**
+- **No cookies and no advertising trackers.**
+- **Visitor statistics.** I use Umami, a statistics service that sets no cookies and doesn't store your IP address. It records which pages you visit, which links and buttons you click, which parts of a page you look at and for how long, the website you came from, your country and city (worked out from your IP address, which isn't kept), and your device, browser and language. It never records anything you type. I use it only to see what's useful on the site, and it can't tell me who you are.
 - **Your choices, on your own device.** If you switch between light and dark, the choice is saved in your browser's storage so the next page matches. When you switch language, your position on the page is kept for that one move. Neither is sent to me or anyone else.
 - **Server logs.** The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address to run and protect the service; see GitHub's privacy statement.
 

@@ -72,6 +72,7 @@ const ld = path === '' && !notFound && {
   <script is:inline>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
   <script is:inline>(function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('motion');setTimeout(function(){if(!window.__motion)d.classList.remove('motion')},3000)})(document.documentElement)</script>
   {ld && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+  {site.analyticsId && <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={site.analyticsId} data-domains="grantrogerswellness.com"></script>}
   <slot name="head" />
 </head>
 <body>
@@ -82,5 +83,6 @@ const ld = path === '' && !notFound && {
   <slot name="after" />
   <script>import '../scripts/site.ts';</script>
   <script>import '../scripts/motion.ts';</script>
+  <script>import '../scripts/stats.ts';</script>
 </body>
 </html>

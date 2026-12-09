@@ -92,6 +92,7 @@ All in `content/shared/site.json`. Use `true` or `false` exactly, with no quotes
 | `"bookingUrl"` | Your Calendly link, in quotes (e.g. `"https://calendly.com/…"`). The Book page then shows your calendar. |
 | `"whatsapp"` | Your WhatsApp number, digits only with the country code (`"34603834206"`). |
 | `"email"` | Leave as `""` to keep your email address off the site. |
+| `"analyticsId"` | Your Umami website ID: switches on the visitor stats. Empty switches them off. |
 | `"formEndpoint"`, `"formAccessKey"` | Where the contact form sends messages: Web3Forms, which emails them to you. Manage it at web3forms.com. |
 | `testimonials` | Shows the client stories section. |
 | `contactForm` | Shows the contact form on the Book page. |

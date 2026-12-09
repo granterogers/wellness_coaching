@@ -23,6 +23,9 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [ ] Have Privacy and Terms (`content/en/legal.md`) reviewed: legal details, retention, payment and cancellation (including the 14-day cancellation right), liability and governing law. Then set `status: approved`.
 - [ ] Anything new that collects data (Calendly, the form, email sign-ups) goes into the privacy notice before it goes live.
 
+### Visitor stats (wanted, Grant 9 Dec)
+- [ ] Create a free account at umami.is (Umami Cloud), add the website `grantrogerswellness.com`, and send Claude its **Website ID**. Stats then appear in your Umami dashboard: map, pages, sources, devices, clicks, sections seen and time spent. No cookies, so no banner; the privacy notice already describes it.
+
 ### Final checks
 - [ ] Tick **Enforce HTTPS** in GitHub → Settings → Pages once GitHub allows it.
 - [ ] Check the preview on a real iPhone (Safari) and in Firefox: open each page, switch language and theme, press Listen, open an FAQ, book a test call. Note anything odd in `REQUIREMENTS-STATUS.md` (15.5).
@@ -38,5 +41,4 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [ ] **One look across your wellness profiles (Grant, 7 Dec):** WhatsApp Business, Facebook and LinkedIn. Use the same photo, colours, wording and offer as the site, with a link to grantrogerswellness.com. Claude can draft the profile texts from the approved site copy and make banner images in the site's style. Send Claude the Facebook page link so it can go in the footer, and confirm the Instagram link in `content/shared/site.json` (currently in the footer) is yours.
 
 ## 4. Not for now
-- **Visitor statistics:** none, so there's no cookie banner (Grant, 7 Dec). Cookie-free services exist if you change your mind.
 - **Evidence notes page** (requirement 4.4): the reasons and sources behind the practices.

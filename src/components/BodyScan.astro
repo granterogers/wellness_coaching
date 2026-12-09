@@ -59,14 +59,14 @@ const svg = `
 ---
 <figure class="scan" data-scan data-strings={JSON.stringify(S)} id="restore-scan">
   <p class="mono widget-label">{t(lang, 'scan.label')}</p>
-  <button type="button" class="scan-btn" aria-describedby={`scan-hint-${lang}`} aria-label={t(lang, 'scan.region')} data-scan-start>
+  <button type="button" class="scan-btn" aria-describedby={`scan-hint-${lang}`} aria-label={t(lang, 'scan.region')} data-scan-start data-track="Body scan widget">
     <svg viewBox="-30 -12 260 464" aria-hidden="true" focusable="false" set:html={svg} />
   </button>
   <p class="scan-zone-label" aria-hidden="true"><span data-scan-name>{names['r-hand']}</span><span class="mono" data-scan-count></span></p>
   <figcaption>
     <p class="scan-hint" id={`scan-hint-${lang}`}>{t(lang, 'scan.hint')}</p>
     <p class="scan-meta"><span class="mono">{t(lang, 'scan.timing')}</span>
-      <button type="button" class="link-btn mono listen-btn" data-listen>{S.listen}</button>
+      <button type="button" class="link-btn mono listen-btn" data-listen data-track="Listen (body scan)">{S.listen}</button>
       {!audio && <span class="mono voice-soon" data-voice-soon hidden>{S.toCome}</span>}</p>
     {transcript && <details class="transcript"><summary class="mono">{t(lang, 'voice.transcript')}</summary>{transcript.map((l) => <p>{l}</p>)}</details>}
   </figcaption>

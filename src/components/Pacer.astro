@@ -14,7 +14,7 @@ const transcript = transcriptFor('pacer', lang);
 ---
 <figure class="pacer" data-pacer data-strings={JSON.stringify(s)}>
   <p class="mono widget-label">{t(lang, 'pacer.label')}</p>
-  <button class="pacer-btn" type="button" aria-describedby={`pacer-hint-${lang}`} data-pacer-start>
+  <button class="pacer-btn" type="button" aria-describedby={`pacer-hint-${lang}`} data-pacer-start data-track="Breathing widget">
     <svg viewBox="-200 -200 400 400" aria-hidden="true" focusable="false">
       <g transform="rotate(-28)"><ellipse class="pacer-orbit" rx="186" ry="76" /></g>
       <g class="pacer-ring"><circle class="pacer-glow" r="118" /><circle class="pacer-circle" r="118" /></g>
@@ -25,7 +25,7 @@ const transcript = transcriptFor('pacer', lang);
   <figcaption>
     <p class="pacer-hint" id={`pacer-hint-${lang}`} data-pacer-hint>{hint}</p>
     <p class="pacer-meta"><span class="mono">{t(lang, 'pacer.timing')}</span>
-      <button type="button" class="link-btn mono listen-btn" data-listen>{s.listen}</button>
+      <button type="button" class="link-btn mono listen-btn" data-listen data-track="Listen (breathing)">{s.listen}</button>
       {!audio && <span class="mono voice-soon" data-voice-soon hidden>{s.toCome}</span>}</p>
     {transcript && <details class="transcript"><summary class="mono">{t(lang, 'voice.transcript')}</summary>{transcript.map((l) => <p>{l}</p>)}</details>}
   </figcaption>

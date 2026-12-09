@@ -18,7 +18,7 @@ const nav = [
     <nav class="nav" aria-label={t(lang, 'nav.main')}>
       {nav.map(([k, id]) => <a class="draw" href={`${home}#${id}`}>{t(lang, k)}</a>)}
     </nav>
-    <button type="button" class="theme-btn" data-theme-toggle aria-label={t(lang, 'theme.toDarkLabel')}
+    <button type="button" class="theme-btn" data-theme-toggle data-track="Light/dark switch" aria-label={t(lang, 'theme.toDarkLabel')}
       data-l-dark={t(lang, 'theme.toDark')} data-l-light={t(lang, 'theme.toLight')}
       data-a-dark={t(lang, 'theme.toDarkLabel')} data-a-light={t(lang, 'theme.toLightLabel')}>
       <svg class="ti ti-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
