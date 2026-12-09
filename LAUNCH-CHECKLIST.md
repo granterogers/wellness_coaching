@@ -24,7 +24,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [ ] Anything new that collects data (Calendly, the form, email sign-ups) goes into the privacy notice before it goes live.
 
 ### Visitor stats (wanted, Grant 9 Dec)
-- [ ] Create a free account at umami.is (Umami Cloud), add the website `grantrogerswellness.com`, and send Claude its **Website ID**. Stats then appear in your Umami dashboard: map, pages, sources, devices, clicks, sections seen and time spent. No cookies, so no banner; the privacy notice already describes it.
+- [x] Umami Cloud (free, EU region) is on since 9 Dec. Your dashboard: https://cloud.umami.is/analytics/eu/websites/025a0314-5153-43c8-89d9-b18d1ec755a3
 
 ### Final checks
 - [ ] Tick **Enforce HTTPS** in GitHub → Settings → Pages once GitHub allows it.
