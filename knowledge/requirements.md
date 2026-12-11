@@ -181,6 +181,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 13.6 | One `h1` per page; semantic landmarks | M |
 | 13.7 | Sexual wellbeing never in hero, page titles, meta descriptions or share images | M |
 | 13.8 | **Preview is not indexed**: while flag `indexing` is off, every page (design prototypes included) has `noindex, nofollow` and robots.txt disallows all, from the very first deploy. Flipping the flag at launch restores indexing | M |
+| 13.9 | Link the Google Maps listing (Grant, 11 Dec 2026): in the footer next to the social links, and in the structured data (`hasMap`, `sameAs` on ProfessionalService) so search engines tie the listing to the site | S |
 
 ## 14. Accessibility
 

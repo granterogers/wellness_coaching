@@ -117,6 +117,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 13.6 | M | 5 | done | Measured: one h1, one main, header, footer and navs on every page |
 | 13.7 | M | 5 | done | Checked: no sexual wellbeing in titles, descriptions or share images (share images use headings only) |
 | 13.8 | M | 1 | done | noindex meta while `indexing` false (`src/layouts/Base.astro`); `src/pages/robots.txt.ts` |
+| 13.9 | S | 5 | done | `site.json` `social.googleMaps`; `Footer.astro`; `Base.astro` ProfessionalService `hasMap`/`sameAs` |
 | 14.1 | M | 6 | done | Contrast computed for every text pair, light and dark: all AA (review/phase-6/NOTES.md); Lighthouse a11y 100 |
 | 14.2 | M | 6 | done | Skip link, visible focus on every stop, full Tab order measured; Enter on FAQ and pacer; fixed hidden-until-revealed content |
 | 14.3 | M | 6 | done | All controls ≥44px at 390px on 11 pages (flags and skip link fixed) |
@@ -135,7 +136,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 124, later 2, partial 2
+Totals: done 125, later 2, partial 2
 
 ## Phase 0 log — fixes applied
 

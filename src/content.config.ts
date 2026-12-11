@@ -52,7 +52,7 @@ const site = defineCollection({
     formEndpoint: z.union([z.literal(''), z.url()]).default(''),
     analyticsId: z.string().default(''), // Umami website ID (2.15); empty = no visitor stats
     formAccessKey: z.string().default(''), // Web3Forms access key: public by design, it only lets the form send to Grant
-    social: z.object({ facebook: z.url().optional(), instagram: z.url().optional(), linkedin: z.url().optional(), researchgate: z.url() }),
+    social: z.object({ facebook: z.url().optional(), instagram: z.url().optional(), linkedin: z.url().optional(), researchgate: z.url(), googleMaps: z.url().optional() }),
     credentials: z.array(text),
     publications: z.object({ count: z.number(), journals: z.array(text), url: z.url() }),
     flags: z.object({

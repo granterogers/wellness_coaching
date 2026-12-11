@@ -11,10 +11,10 @@ const home = url(`${lang}/`);
 const pages = import.meta.glob('../pages/*/*.astro'); // not '[lang]': brackets are a glob character class
 const has = (p: string) => Object.keys(pages).some((k) => k.endsWith(`/${p}.astro`));
 const year = new Date().getFullYear();
-// Social profiles shown in the footer (3.4); ResearchGate is linked from the About page instead
-const socials = (['facebook', 'linkedin', 'instagram'] as const)
+// Social profiles and the Google Maps listing shown in the footer (3.4, 13.9); ResearchGate is linked from the About page instead
+const socials = (['facebook', 'linkedin', 'instagram', 'googleMaps'] as const)
   .map((k) => [k, site.social[k]] as const).filter(([, u]) => !!u)
-  .map(([k, u]) => ({ name: { facebook: 'Facebook', linkedin: 'LinkedIn', instagram: 'Instagram' }[k], url: u! }));
+  .map(([k, u]) => ({ name: { facebook: 'Facebook', linkedin: 'LinkedIn', instagram: 'Instagram', googleMaps: 'Google Maps' }[k], url: u! }));
 ---
 <footer class="site-footer">
   <div class="wrap grid">
