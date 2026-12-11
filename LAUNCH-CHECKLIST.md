@@ -9,7 +9,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ## 1. Needed before launch
 
 ### Content you supply
-- [ ] **Photos (five):** the portrait (P03) first, then P04, P06, P16 and the active photo P19. `CONTENT-EDITING.md` → Photos. Swap any AI mock-ups for real photos before launch; visitors will take them as real.
+- [ ] **Photos (five to replace):** the portrait (P03) first, then P04, P06, P16 and the active photo P19 (the science photo P20 is already real). `CONTENT-EDITING.md` → Photos. Swap any AI mock-ups for real photos before launch; visitors will take them as real.
 - [ ] **Voice:** approve the scripts in `content/en/practices.md`, then record and upload `pacer-en.mp3` and `bodyscan-en.mp3` (Spanish optional).
 - [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`.
 

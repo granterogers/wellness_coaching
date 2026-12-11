@@ -293,6 +293,8 @@
   .about-nb .facts { margin-top: 0; }
   /* Active photo (8.6): one square under the story */
   .about-active { margin-top: var(--s6); max-width: 420px; }
+  /* Science photo (8.7): real field photo beside the Lab notebook list */
+  .about-science { margin-top: var(--s6); max-width: 420px; }
   .taught { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
   .taught li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
   .logo-about { width: 120px; margin-top: var(--s6); }
@@ -302,6 +304,8 @@
     .about-page-text { grid-column: 1 / 8; }
     .about-page-photos { grid-column: 9 / -1; grid-template-columns: 1fr; margin: 0; }
     .about-nb-h { grid-column: 1 / 5; } .about-nb { grid-column: 6 / -1; }
+    .about-nb-h:has(~ .about-science) { grid-row: 1; } .about-nb:has(~ .about-science) { grid-row: 1 / span 2; }
+    .about-science { grid-column: 1 / 5; grid-row: 2; align-self: start; max-width: 360px; }
   }
 }
 

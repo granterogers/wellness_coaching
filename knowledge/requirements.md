@@ -120,6 +120,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 8.4 | Art direction: any photo used at different shapes on phone and desktop gets its own crop (the hero photo was removed, so this applies if a wide photo is added back) | M |
 | 8.5 | Pillar symbols instead of photos (Grant, 4 Dec 2026): one drawn mark per pillar, set inside the same square tinted panel the photo placeholder used so the layout is unchanged (Grant, 4 Dec), in the breathing widget's colours (accent lines, warm fill); clean and symmetrical, all on one grid at the same size and line weight (Grant, 4 Dec), chosen in content with `**Symbol:**` (moon, stones, wave, sun, orbit); decorative (hidden from screen readers); without the line the pillar shows its photo slot | M |
 | 8.6 | One active photo on the About page (Grant, 11 Dec 2026): P19 `active-mobility` (deep squat on a terrace), square, under the story | S |
+| 8.7 | A real photo from Grant's science work on the About page (Grant, 11 Dec 2026): P20 `science-field` (on a research boat holding an underwater camera), square, beside the Lab notebook list | S |
 
 ## 9. Motion and signature interactions
 

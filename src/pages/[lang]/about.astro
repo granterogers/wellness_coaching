@@ -31,6 +31,7 @@ const story = p.section('Story'), notebook = p.section('Lab notebook'), taught =
         <ul class="facts">{notebook?.list.map((f) => <li set:html={inline(f)} />)}</ul>
         <a class="more draw" href={site.publications.url} rel="noopener">{notebook?.labels['Publications link']} ↗</a>
       </div>
+      <div class="about-science"><Photo slot="P20" lang={lang} tint="t4" sizes="(min-width: 1024px) 360px, 100vw" /></div>
     </div></section>
     <section class="section"><div class="wrap grid">
       <h2 class="h2 about-nb-h">{taught?.title}</h2>
