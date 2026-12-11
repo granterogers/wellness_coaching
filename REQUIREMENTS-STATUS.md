@@ -80,6 +80,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 8.3 | M | 3 | done | Alt text en/es in `photos.json` |
 | 8.4 | M | 3 | done | `HeroPhoto.astro` kept for any wide photo added back; hero photo removed per Grant |
 | 8.5 | M | 6 | done | `PillarSymbol.astro`; `**Symbol:**` in both home.md files; checked light/dark, 390/1440 (`review/phase-6/pillar-symbols-*.png`) |
+| 8.6 | S | 6 | done | `about.astro` `.about-active`, slot P19 in `photos.json`; AI placeholder from Grant |
 | 9.1 | M | 4 | done | Pacer 4 s / 6 s, ambient loop (D-11 Nov), Listen/Stop, labelled 'Breathing for relaxation' (24 Nov) |
 | 9.2 | M | 4 | done | Listen (or tap) starts the guided minute and becomes Stop; count, completion message, keyboard, aria-live — tested EN/ES |
 | 9.3 | S | 4 | done | Calm and Sleep practices link to the pacer and body scan (**Try:** in content); scroll, start, focus — tested |
@@ -133,7 +134,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 122, later 2, partial 2
+Totals: done 123, later 2, partial 2
 
 ## Phase 0 log — fixes applied
 

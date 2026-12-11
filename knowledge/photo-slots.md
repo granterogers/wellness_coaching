@@ -26,6 +26,7 @@ General direction (all slots): natural light, real places, slightly warm colour 
 | P16 | `texture-water.jpg` | Final CTA background (night section) | No people | Full-bleed, **horizontal 16:9**, must work darkened | Calm water surface at dusk | Quiet; text sits on top, so low contrast and detail |
 | P17 | `texture-light.jpg` | Section divider / 404 page | No people | **Horizontal 3:2** | Morning light through linen or a window onto a wall | Gentle, abstract |
 | P18 | `texture-stone.jpg` | Programme or Approach background detail | No people | Macro, **square 1:1** | Stone, sand or bark | Grounded, natural |
+| P19 | `active-mobility.jpg` | About page, under the story | Grant, solo | Deep squat or hip opener, full body; **square 1:1** | Wooden terrace, warm morning light | Strong and relaxed |
 
 Notes
 - Not used on the current homepage (Grant, 6 Nov 2026): P01/P02 (hero photo removed) and P13 (Recognition section removed). The slots stay, so a photo can be added back later.

@@ -18,6 +18,7 @@ const story = p.section('Story'), notebook = p.section('Lab notebook'), taught =
       <div class="about-page-text">
         <h1 class="display">{p.labels['Heading']}</h1>
         <div class="prose" style="margin-top:32px">{story?.paras.map((t) => <p>{t}</p>)}</div>
+        <div class="about-active"><Photo slot="P19" lang={lang} tint="t2" sizes="(min-width: 1024px) 420px, 100vw" /></div>
       </div>
       <div class="about-page-photos">
         <Photo slot="P03" lang={lang} tint="t5" sizes="(min-width: 1024px) 30vw, 100vw" eager />

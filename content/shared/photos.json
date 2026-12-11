@@ -254,5 +254,19 @@
    "es": "Piedra, arena o corteza, de cerca"
   },
   "brief": "No people · Macro, square 1:1 · Stone, sand or bark · Grounded, natural"
+ },
+ {
+  "id": "P19",
+  "file": "active-mobility",
+  "ratio": "1/1",
+  "short": {
+   "en": "Grant in a deep squat on a wooden terrace by an olive tree",
+   "es": "Grant en sentadilla profunda en una terraza de madera junto a un olivo"
+  },
+  "alt": {
+   "en": "Grant in a deep squat on a wooden terrace by an olive tree",
+   "es": "Grant en sentadilla profunda en una terraza de madera junto a un olivo"
+  },
+  "brief": "Grant, solo · square 1:1 · Deep squat or hip opener on a wooden terrace, morning light; strong and relaxed"
  }
 ]

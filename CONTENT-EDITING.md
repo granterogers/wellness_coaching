@@ -49,6 +49,7 @@ Until a photo exists, the site shows a labelled placeholder in its place. The si
 | P03 | `about-portrait` | Home About section and About page |
 | P04 | `about-profile-bw` | About page |
 | P06 | `work-call` | Home Programme section |
+| P19 | `active-mobility` | About page, under the story |
 | P16 | `texture-water` | Background of the "Start with a conversation" section |
 
 What each one should show (framing, light, mood): `knowledge/photo-slots.md`.

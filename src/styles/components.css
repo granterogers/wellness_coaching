@@ -291,6 +291,8 @@
   .page-head .display { font-size: clamp(2.75rem, 2rem + 3vw, 4.75rem); }
   .about-page-photos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); margin-top: var(--s6); }
   .about-nb .facts { margin-top: 0; }
+  /* Active photo (8.6): one square under the story */
+  .about-active { margin-top: var(--s6); max-width: 420px; }
   .taught { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
   .taught li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
   .logo-about { width: 120px; margin-top: var(--s6); }
