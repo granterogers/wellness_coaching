@@ -50,5 +50,4 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [ ] **Tracking tags on your social links** (audit item 11), e.g. `?utm_source=instagram`, when the profiles are updated.
 
 ## 4. Not for now
-- **Logo refinement** (audit item 28).
 - **Evidence notes page** (requirement 4.4): the reasons and sources behind the practices.

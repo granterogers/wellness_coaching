@@ -8,6 +8,6 @@
 | `icon.svg` | Simplified mark (snake + orbit) for favicon and anything under ~64px; adapts to light/dark mode |
 | `icon-180.png` | Apple touch icon |
 | `logo-*-2048.png` | Transparent PNGs for social media, documents, WhatsApp |
-| `logo-original.png` | Source file as supplied |
+| `logo-source.svg` | Source file as supplied (Grant, 15 Dec 2026: the redrawn logo with a simple, gender-neutral figure) |
 
-The SVGs were auto-traced from the original PNG. The full logo is detailed and should not be shown smaller than ~64px; use `icon.svg` below that. The icon is an interim design pending the human design review.
+The logo files are made from `logo-source.svg` (15 Dec 2026; the first logo, traced from a PNG, is in git history). The full logo is detailed and should not be shown smaller than ~64px; use `icon.svg` below that. The icon is an interim design pending the human design review.

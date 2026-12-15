@@ -109,7 +109,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 |---|---|---|
 | 7.1 | Header and favicon: `assets/brand/icon.svg` + Newsreader wordmark "Grant Rogers" | M |
 | 7.2 | Apple touch icon: `assets/brand/icon-180.png`; full favicon set generated from `icon.svg` | M |
-| 7.3 | Full figurative logo (`logo-currentcolor.svg`) only in the footer and on the About page (4.3); never in the hero or the home About teaser; never under 64px | M |
+| 7.3 | Full figurative logo (`logo-currentcolor.svg`) only in the footer and on the About page (4.3); never in the hero or the home About teaser; never under 64px. Redrawn by Grant, 15 Dec 2026 (audit item 28): same atom orbits, seated figure and snake, with a simple gender-neutral figure | M |
 | 7.4 | Logo files referenced from one place, so a refined logo is a file swap | M |
 
 ## 8. Imagery

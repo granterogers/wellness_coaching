@@ -286,7 +286,7 @@
   /* Footer (5.12) */
   .site-footer { padding: var(--s8) 0 120px; border-top: 1px solid var(--rule); }
   .site-footer .grid { row-gap: var(--s3); align-items: start; }
-  .logo-full { display: block; width: 96px; aspect-ratio: 1600 / 1444; background: var(--accent); -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
+  .logo-full { display: block; width: 96px; aspect-ratio: 1886 / 1853; background: var(--accent); -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
   .foot-disclaimer { margin: 0; max-width: 34em; font-family: var(--serif); font-style: italic; font-size: 1.125rem; }
   .foot-nav { display: flex; flex-wrap: wrap; gap: 0 var(--s3); }
   .foot-nav a { padding: 10px 0; }
