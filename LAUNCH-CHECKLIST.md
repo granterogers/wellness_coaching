@@ -9,7 +9,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ## 1. Needed before launch
 
 ### Content you supply
-- [ ] **Photos (five to replace):** the portrait (P03) first, then P04, P06, P16 and the active photo P19 (the science photo P20 is already real). `CONTENT-EDITING.md` → Photos. Swap any AI mock-ups for real photos before launch; visitors will take them as real.
+- [x] **Photos:** use the current ones for launch (Grant, 15 Dec 2026). P03, P04, P06, P16 and P19 are AI images; P20 (science) is real. Real photos can replace them later; `CONTENT-EDITING.md` → Photos.
 - [ ] **Voice:** approve the scripts in `content/en/practices.md`, then record and upload `pacer-en.mp3` and `bodyscan-en.mp3` (Spanish optional).
 - [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`.
 
@@ -18,7 +18,8 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [x] **Contact form:** on the Book page; messages arrive in your inbox through Web3Forms (set up 7 Dec), and the privacy notice mentions it.
 
 ### Legal
-- [ ] **No legal entity yet (Grant, 7 Dec).** Decide how you'll trade (for example as a sole trader under your own name, or a company), as the Privacy and Terms pages need the trading name and address.
+- [x] **Trading as a sole trader (Grant, 15 Dec 2026)** under his own name. Register as self-employed with HMRC if not already.
+- [ ] A postal address for the Privacy and Terms pages (a virtual office or PO box keeps the home address private).
 - [ ] Check whether you need to pay the ICO data protection fee.
 - [ ] Have Privacy and Terms (`content/en/legal.md`) reviewed: legal details, retention, payment and cancellation (including the 14-day cancellation right), liability and governing law. Then set `status: approved`.
 - [ ] Anything new that collects data (Calendly, the form, email sign-ups) goes into the privacy notice before it goes live.
