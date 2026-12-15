@@ -13,7 +13,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [ ] **Answer one FAQ yourself:** "I've never done yoga, and I'm not flexible."
 - [x] **Photos:** use the current ones for launch (Grant, 15 Dec 2026). P03, P04, P06, P16 and P19 are AI images; P20 (science) is real. Real photos can replace them later; `CONTENT-EDITING.md` → Photos.
 - [ ] **Voice:** approve the scripts in `content/en/practices.md`, then record and upload `pacer-en.mp3` and `bodyscan-en.mp3` (Spanish optional).
-- [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`.
+- [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`. Grant has two people in mind and is thinking of a third (15 Dec; names kept out of this public repo until they agree). Each name links to their LinkedIn profile, so ask for the profile link and their OK to show it.
 
 ### Booking and contact
 - [ ] **Calendly:** (once it's in, Claude adds a "booking made" event to the visitor stats, audit item 11) a free 30-minute video call event with your time zone and morning and evening slots (the FAQ promises these). Put the link in `bookingUrl` in `content/shared/site.json`, then book a test call from your phone.

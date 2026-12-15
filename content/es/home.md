@@ -16,7 +16,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 **Headline:** Ya sabes qué hacer. *Hagamos que dure.*
 
-**Subhead:** Para personas ocupadas y capaces cuyo sueño, energía o cuerpo se han resentido mientras el trabajo lo ocupaba todo. Coaching privado 1:1 online, durante tres a seis meses: la rutina más pequeña que sobrevive a tu semana más complicada, con el porqué de cada práctica.
+**Subhead:** Coaching privado 1:1 online, durante tres a seis meses: la rutina más pequeña que sobrevive a tu semana más complicada, con el porqué de cada práctica.
 
 **Primary button:** Reserva una conversación
 
@@ -73,16 +73,19 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ## How I work
 
-**Heading:** Cómo trabajo
+**Heading:** Cómo trabajo contigo
 
-### Te diré lo sólida que es la evidencia.
-Para cada práctica: bien respaldada, plausible o simplemente experiencia.
+### Lo que necesitas
+Empezamos por tus objetivos, tu semana y lo que se ha interpuesto otras veces.
 
-### Empieza más pequeño de lo que crees.
-La primera rutina es la que sobrevive a tu peor semana. A veces son cinco minutos.
+### Prácticas con evidencia detrás
+Respiración, movimiento, meditación y descanso, elegidos para ti, con el porqué de cada uno.
 
-### El objetivo es que no me necesites.
-Te vas con una práctica que puedes seguir por tu cuenta.
+### Seguimiento regular
+Alguien a quien rendir cuentas, y ayuda cuando una semana se tuerce.
+
+### Avances hacia tu objetivo
+Acordamos qué medir, lo mantenemos sencillo y ajustamos sobre la marcha.
 
 ## Programme
 
@@ -108,15 +111,15 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
 ## About
 
-**Heading:** De la ciencia a la práctica
+**Heading:** Con quién vas a trabajar
 
-**Body:** La ciencia me enseñó a preguntar qué está realmente respaldado. Enseñar me enseñó lo que la gente de verdad hace. Durante más de quince años trabajé en ciencia, SIG (cartografía y datos espaciales) y formación técnica: dos másteres, siete artículos revisados por pares y años analizando el movimiento humano a gran escala con datos de satélite y de móviles. Al mismo tiempo me formé como profesor de Kundalini yoga e instructor de SOMA Breathwork, y enseño desde 2020: sesiones privadas, retiros y clases en Ibiza, Gran Canaria y online.
+**Body:** Pasé más de quince años en la ciencia y la formación técnica, y enseño yoga, respiración y meditación desde 2020. Por eso siempre te diré qué dice la investigación sobre cada práctica, y lo que hagas será lo bastante pequeño para que quepa en tu semana.
 
 **Facts:**
-- Dos másteres, Heriot-Watt University
-- Coautor de 7 artículos revisados por pares
+- Máster en Física Computacional, Heriot-Watt University
+- Máster en Biodiversidad Marina y Biotecnología, Heriot-Watt University
+- Coautor de 7 artículos revisados por pares ↗
 - Profesor de Kundalini yoga y de SOMA Breathwork
-- Apneísta CMAS 3 estrellas (entrenamiento de apnea profunda)
 
 **Link:** Más sobre mí
 
@@ -124,7 +127,7 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
 **Heading:** En sus palabras
 
-[[PLACEHOLDER: up to three client stories — first name only, with written permission. Section stays hidden until the testimonials flag is switched on.]]
+[[PLACEHOLDER: up to three client stories — first name only, optional **LinkedIn:** profile link, with written permission. Section stays hidden until the testimonials flag is switched on.]]
 
 ## FAQ
 
@@ -138,6 +141,9 @@ Por ahí empezamos. La primera rutina es la más pequeña que sobrevive a tu sem
 
 ### El yoga y la respiración me generan dudas.
 Bien. No tienes que creer en nada. Cada práctica viene con su razonamiento, y te diré qué partes están bien respaldadas, cuáles son plausibles y cuáles son simplemente experiencia.
+
+### Nunca he hecho yoga y no soy flexible.
+No pasa nada. El yoga significa muchas cosas, y gran parte no requiere ninguna flexibilidad. Lo que usamos puede ser tan sencillo como mover cada articulación en su rango, dentro de lo que puedas hacer ese día, y nunca hasta el dolor.
 
 ### Ya sé lo que debería hacer.
 Casi todo el mundo lo sabe. El trabajo está en hacerlo con constancia, en tu semana real, y en ajustarlo cuando esa semana cambia.

@@ -30,7 +30,7 @@ const home = defineCollection({
         price: text,
       }),
       about: z.object({ heading: text, body: text, facts: z.array(text).min(1), link: text }),
-      proof: z.object({ heading: text, items: z.array(z.object({ name: text, before: z.string(), did: z.string(), now: z.string(), quote: z.string() })).max(3) }),
+      proof: z.object({ heading: text, items: z.array(z.object({ name: text, before: z.string(), did: z.string(), now: z.string(), quote: z.string(), linkedin: z.union([z.literal(''), z.url()]) })).max(3) }),
       faq: z.object({ heading: text, items: z.array(z.object({ q: text, a: text })).min(1) }),
       finalCta: z.object({ heading: text, body: z.string(), steps: z.array(z.object({ name: text, text })), primary: text, email: text, whatsapp: text })
         .refine((f) => f.body || f.steps.length, 'Final CTA needs a Body or steps'),

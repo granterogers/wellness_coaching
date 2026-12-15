@@ -53,7 +53,7 @@ Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I w
 | 5.3 | M | 3 | done | Removed at Grant's request (6 Nov 2026) |
 | 5.4 | M | 3 | done | Heading 'Four places we might start' (15 Dec; was 'Your four pillars of wellness', 11 Nov); columns: solid slab + one fine step top and bottom; centred text; rows aligned (measured); drawn symbols instead of photos, same size (Grant, 4 Dec; 8.5) |
 | 5.5 | M | 3 | done | Left-to-right timeline, vertical stepper on mobile, inclusions, price line |
-| 5.6 | M | 3 | done | About teaser: portrait beside the bio, body scan widget under the portrait (mobile: photo → bio → widget) |
+| 5.6 | M | 3 | done | About teaser: portrait beside a short bio and four facts (both MSc titles; papers link to ResearchGate); the body scan moved to "How I work with you" (15 Dec) |
 | 5.7 | S | 5 | done | Voice folded into the pacer and body scan (10.4) |
 | 5.8 | S | 5 | done | Stories from home.md ### items (Before / What we did / Now, or Quote); hidden while testimonials is off or none exist; tested with 1 and 2 at 390/1440 |
 | 5.9 | S | 5 | later | Wanted around launch (Grant, 7 Dec): needs the recording, an email service and a privacy notice line (LAUNCH-CHECKLIST.md §3) |
@@ -62,7 +62,7 @@ Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I w
 | 5.12 | M | 2 | done | Footer.astro: disclaimer, nav, EN/ES, Privacy and Terms (Spanish footer marks them 'en inglés') |
 | 5.13 | M | 3 | done | `[data-mobile-cta]`, tested: hidden over hero and final CTA |
 | 5.14 | M | 2 | done | `src/components/Header.astro`; condenses on scroll; CTA from 768px; Menu button below 1024px (`[data-menu]` in `site.ts`); nav and booking links go to the pages (15 Dec) |
-| 5.15 | M | 3 | done | `#how` in `index.astro`, `## How I work` in home.md EN/ES (15 Dec, wording on the preview for Grant's yes) |
+| 5.15 | M | 3 | done | `#how` in `index.astro` with the body scan; `## How I work` in home.md EN/ES (15 Dec, revised with Grant's notes; wording on the preview for his yes) |
 | 5.16 | M | 3 | done | `Steps.astro`; Final CTA list in home.md; `## What happens next` in pages.md (Book); placeholder box removed (15 Dec) |
 | 6.1 | M | 2 | done | Matches prototype D — review/phase-3 |
 | 6.2 | S | 2 | done | Prototypes A–D published at /design/ (`scripts/copy-prototypes.mjs`) |

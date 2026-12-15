@@ -232,7 +232,8 @@
   .how-notes li { padding: var(--s3) 0; border-bottom: 1px solid var(--rule); }
   .how-n { color: var(--accent); margin: 0 0 4px; }
   .how-notes p:last-child { margin: 0; max-width: 34em; }
-  @media (min-width: 1024px) { .how-h { grid-column: 1 / 5; } .how-notes { grid-column: 6 / -1; } }
+  .how-widget { margin-top: var(--s8); }
+  @media (min-width: 1024px) { .how-text { grid-column: 1 / 7; } .how-widget { grid-column: 8 / -1; align-self: center; margin: 0; } }
 
   /* The path to starting (5.16): Final CTA and Book page */
   .steps { list-style: none; margin: var(--s4) 0 0; padding: 0; border-top: 1px solid var(--rule); max-width: 34em; }
@@ -248,8 +249,7 @@
   .facts li { padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: .9375rem; }
   .more { display: inline-block; margin-top: var(--s4); font-weight: 600; }
   @media (min-width: 768px) { .facts { grid-template-columns: 1fr 1fr; } }
-  .about-widget { margin-top: var(--s6); }
-  @media (min-width: 1024px) { .about-photo { grid-column: 1 / 5; grid-row: 1; margin: 0; } .about-text { grid-column: 6 / -1; grid-row: 1 / span 2; } .about-widget { grid-column: 1 / 5; grid-row: 2; } }
+  @media (min-width: 1024px) { .about-photo { grid-column: 1 / 5; grid-row: 1; margin: 0; } .about-text { grid-column: 6 / -1; grid-row: 1; } }
 
   /* FAQ (5.10): native disclosure, keyboard-accessible without script */
   .faq-list { margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }

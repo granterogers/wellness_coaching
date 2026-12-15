@@ -3,12 +3,12 @@ status: approved
 language: en
 round: 3
 updated: 2026-12-15
-pending_approval: 2026-12-15 website audit changes (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps), on the preview for Grant's yes
+pending_approval: 2026-12-15 website audit changes, revised with Grant's notes the same day (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps), on the preview for Grant's yes
 ---
 
 <!--
 How to edit: change any words below directly. Keep the ## and ### headings and the bold labels
-(**Headline:** etc.) so the build can find each piece. **Try:** (pacer or bodyscan) turns a pillar's example practice into a link that starts that widget. Text in *asterisks* is set in italic.
+(**Headline:** etc.) so the build can find each piece. **Try:** (pacer or bodyscan) turns a pillar's example practice into a link that starts that widget. Text in *asterisks* is set in italic. A fact ending in ↗ links to the publications page (ResearchGate).
 When you're happy, change "status: draft" to "status: approved" at the top.
 -->
 
@@ -16,7 +16,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 **Headline:** You know what to do. *Let's make it stick.*
 
-**Subhead:** For busy, capable people whose sleep, energy or body has slipped while work took over. Private 1:1 coaching online, over three to six months: the smallest routine that survives your busiest week, with the reasoning behind every practice.
+**Subhead:** Private 1:1 coaching online, over three to six months: the smallest routine that survives your busiest week, with the reasoning behind every practice.
 
 **Primary button:** Book a conversation
 
@@ -69,16 +69,19 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 ## How I work
 
-**Heading:** How I work
+**Heading:** How I work with you
 
-### I'll tell you how good the evidence is.
-For every practice: well supported, plausible, or simply experience.
+### What you need
+We start with your goals, your week, and what's got in the way before.
 
-### Start smaller than you think.
-The first routine is the one that survives your worst week. Sometimes that's five minutes.
+### Practices with evidence behind them
+Breathwork, movement, meditation and rest, chosen for you, with the reason for each one.
 
-### The aim is that you won't need me.
-You leave with a practice you can run on your own.
+### Regular check-ins
+Someone to answer to, and help when a week goes wrong.
+
+### Progress towards your goal
+We agree what to measure, keep it simple, and adjust as you go.
 
 ## Programme
 
@@ -104,15 +107,15 @@ A routine you own, with plans for travel and busy periods.
 
 ## About
 
-**Heading:** Scientist turned practitioner
+**Heading:** Who you'll be working with
 
-**Body:** The science taught me to ask what's actually supported. Teaching taught me what people will actually do. For more than fifteen years I worked in science, GIS (mapping and spatial data) and technical training: two master's degrees, seven peer-reviewed papers, and years analysing large-scale human movement from satellite and mobile data. Alongside it, I trained as a Kundalini yoga teacher and a SOMA Breathwork instructor, and I've taught since 2020: private sessions, retreats and classes in Ibiza, Gran Canaria and online.
+**Body:** I spent more than fifteen years in science and technical training, and I've taught yoga, breathwork and meditation since 2020. So I'll always tell you what the research says about a practice, and keep what you do small enough to fit your week.
 
 **Facts:**
-- Two MSc degrees, Heriot-Watt University
-- Co-author of 7 peer-reviewed papers
+- MSc Computational Physics, Heriot-Watt University
+- MSc Marine Biodiversity & Biotechnology, Heriot-Watt University
+- Co-author of 7 peer-reviewed papers ↗
 - Kundalini yoga and SOMA Breathwork teacher
-- CMAS 3-star freediver (deep breath-hold training)
 
 **Link:** More about me
 
@@ -120,7 +123,7 @@ A routine you own, with plans for travel and busy periods.
 
 **Heading:** In their words
 
-[[PLACEHOLDER: up to three client stories — first name only, before / what we did / now — with written permission. Section stays hidden until the testimonials flag is switched on.]]
+[[PLACEHOLDER: up to three client stories — first name only, optional **LinkedIn:** profile link, before / what we did / now — with written permission. Section stays hidden until the testimonials flag is switched on.]]
 
 ## FAQ
 
@@ -134,6 +137,9 @@ That's where we start. The first routine is the smallest one that survives your 
 
 ### I'm sceptical of yoga and breathwork.
 Good. You don't need to believe anything. Every practice comes with its reasoning, and I'll tell you which parts are well supported, which are plausible, and which are simply experience.
+
+### I've never done yoga, and I'm not flexible.
+That's fine. Yoga means many different things, and a lot of it needs no flexibility at all. What we use can be as simple as moving each joint through its range, within what you can do that day, and never into pain.
 
 ### I already know what I should be doing.
 Most people do. The work is in doing it consistently, in your actual week, and adjusting when that week changes.

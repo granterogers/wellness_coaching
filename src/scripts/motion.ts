@@ -73,7 +73,7 @@ if (reduce.matches) {
 
   // About: facts are a list, so they come in as one, quickly; the body scan fades up last
   $('.facts').forEach((f) => when(f, () => gsap.from(f.children, { opacity: 0, duration: 0.6, ease: 'power1.out', stagger: 0.05 })));
-  $('.about-widget').forEach((w) => when(w, () => gsap.from(w, { opacity: 0, y: 24, duration: 1.4, ease: EASE })));
+  $('.how-widget').forEach((w) => when(w, () => gsap.from(w, { opacity: 0, y: 24, duration: 1.4, ease: EASE })));
 
   // FAQ: questions fade in quickly; nothing slides
   const faq = $('.faq-item');

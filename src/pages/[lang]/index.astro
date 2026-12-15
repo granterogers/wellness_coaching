@@ -78,12 +78,15 @@ const faqLd = {
     {c.howIWork && (
     <section class="section how" id="how" aria-labelledby="h-how">
       <div class="wrap grid">
-        <h2 class="h2 how-h" id="h-how">{c.howIWork.heading}</h2>
-        <ol class="how-notes">
-          {c.howIWork.items.map((x, i) => (
-            <li><p class="mono how-n">{String(i + 1).padStart(2, '0')}</p><h3 class="h3">{x.title}</h3><p>{x.text}</p></li>
-          ))}
-        </ol>
+        <div class="how-text">
+          <h2 class="h2" id="h-how">{c.howIWork.heading}</h2>
+          <ol class="how-notes">
+            {c.howIWork.items.map((x, i) => (
+              <li><p class="mono how-n">{String(i + 1).padStart(2, '0')}</p><h3 class="h3">{x.title}</h3><p>{x.text}</p></li>
+            ))}
+          </ol>
+        </div>
+        <div class="how-widget"><BodyScan lang={lang} /></div>
       </div>
     </section>)}
 
@@ -108,10 +111,12 @@ const faqLd = {
         <div class="about-text">
           <h2 class="h2" id="h-about">{c.about.heading}</h2>
           <p class="about-body">{c.about.body}</p>
-          <ul class="facts">{c.about.facts.map((f) => <li>{f}</li>)}</ul>
+          {/* A fact ending in ↗ links to the publications page (ResearchGate) */}
+          <ul class="facts">{c.about.facts.map((f) => <li>{f.endsWith('↗')
+            ? <a class="draw" href={site.publications.url} rel="noopener">{f.slice(0, -1).trim()}<span aria-hidden="true"> ↗</span></a>
+            : f}</li>)}</ul>
           <a class="more draw" href={url(`${lang}/about/`)}>{c.about.link} →</a>
         </div>
-        <div class="about-widget"><BodyScan lang={lang} /></div>
       </div>
     </section>
 
@@ -128,7 +133,9 @@ const faqLd = {
                 <div><dt class="mono">{t(lang, 'proof.did')}</dt><dd>{s.did}</dd></div>
                 <div><dt class="mono">{t(lang, 'proof.now')}</dt><dd>{s.now}</dd></div>
               </dl>}
-              <p class="story-name">— {s.name}</p>
+              <p class="story-name">— {s.linkedin
+                ? <a class="draw" href={s.linkedin} rel="noopener">{s.name}<span class="sr-only"> (LinkedIn)</span><span aria-hidden="true"> ↗</span></a>
+                : s.name}</p>
             </li>
           ))}
         </ul>

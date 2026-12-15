@@ -151,8 +151,9 @@ export function loadHome(lang: string) {
       facts: S('About').list, link: S('About').labels['Link'],
     },
     // Client stories (5.8): "### First name" with **Before:**, **What we did:**, **Now:** lines; an optional **Quote:**
+    // and an optional **LinkedIn:** profile link (Grant, 15 Dec 2026)
     proof: { heading: S('Proof').labels['Heading'], items: S('Proof').items.map((i) => ({
-      name: i.title, before: i.labels['Before'] ?? '', did: i.labels['What we did'] ?? '', now: i.labels['Now'] ?? '', quote: i.labels['Quote'] ?? '',
+      name: i.title, before: i.labels['Before'] ?? '', did: i.labels['What we did'] ?? '', now: i.labels['Now'] ?? '', quote: i.labels['Quote'] ?? '', linkedin: i.labels['LinkedIn'] ?? '',
     })).filter((i) => i.before || i.quote) },
     faq: { heading: S('FAQ').labels['Heading'], items: S('FAQ').items.map((i) => ({ q: i.title, a: i.text })) },
     finalCta: {
