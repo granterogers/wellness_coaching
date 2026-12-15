@@ -61,11 +61,26 @@ for (const [name, , type, opts] of setups) {
           await scan.scrollIntoViewIfNeeded(); await scan.click(); await page.waitForTimeout(700);
           ok(name, label, 'body scan starts', await page.evaluate(() => !!document.querySelector('.scan.guided')));
         }
+        const pause = page.locator('.pacer [data-pause]').first();
+        await pause.scrollIntoViewIfNeeded(); await pause.click(); await page.waitForTimeout(200);
+        ok(name, label, 'Pause the breathing circle', (await pause.getAttribute('aria-pressed')) === 'true');
+        await pause.click();
+        // Below 1024px the nav is behind the Menu button; below 768px the light/dark switch is inside it (5.14)
+        const menuBtn = page.locator('[data-menu-btn]');
+        if (await menuBtn.isVisible()) {
+          await page.evaluate(() => scrollTo(0, 0));
+          await menuBtn.click(); await page.waitForTimeout(300);
+          ok(name, label, 'menu opens', await page.locator('#site-menu a').first().isVisible());
+          await page.keyboard.press('Escape'); await page.waitForTimeout(200);
+          ok(name, label, 'menu closes with Esc', !(await page.locator('#site-menu a').first().isVisible()));
+        }
         const before = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-        const theme = page.locator('.theme-btn');
+        let theme = page.locator('.header-row > .theme-btn');
+        if (!(await theme.isVisible()) && await menuBtn.isVisible()) { await menuBtn.click(); await page.waitForTimeout(300); theme = page.locator('.menu-theme'); }
         if (await theme.isVisible()) {
           await theme.click(); await page.waitForTimeout(400);
           ok(name, label, 'light/dark switch', before !== await page.evaluate(() => getComputedStyle(document.body).backgroundColor));
+          if (await page.locator('#site-menu').isVisible()) { await page.keyboard.press('Escape'); await page.waitForTimeout(200); }
         }
         const q = page.locator('#faq summary').first();
         await q.scrollIntoViewIfNeeded(); await q.click(); await page.waitForTimeout(400);

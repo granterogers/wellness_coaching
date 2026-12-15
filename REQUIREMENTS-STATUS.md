@@ -125,7 +125,7 @@ Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I w
 | 14.3 | M | 6 | done | All controls ≥44px at 390px on 11 pages (flags and skip link fixed) |
 | 14.4 | M | 4 | done | Reduced motion: content visible immediately, pacer opacity only — tested |
 | 14.5 | M | 6 | done | Measured: every control named; decorative SVGs aria-hidden |
-| 15.1 | M | 6 | done | Lighthouse mobile 100/100/100/100 on home EN/ES, About, Programme, Book, Privacy (indexing on, local build); 15 Dec: home EN performance 97/100/100 over three runs (median 100), after the widgets stopped writing text every frame and the body scan waits until it's on screen |
+| 15.1 | M | 6 | done | Lighthouse mobile 100/100/100/100 on home EN/ES, About, Programme, Book, Privacy (indexing on, local build); 15 Dec: home EN performance 97/100/100 over three runs (median 100) locally, and 95/98/97 on the live site (median 97), after the widgets stopped writing text every frame and the body scan waits until it's on screen |
 | 15.2 | M | 6 | done | LCP 0.9–1.2 s, CLS 0 (mobile emulation) |
 | 15.3 | M | 6 | done | Home JS ≈ 55 KB gzipped |
 | 15.4 | M | 6 | done | No horizontal scroll at 360/390/768/1024/1440/1920 on all 11 pages |
