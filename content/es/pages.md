@@ -24,35 +24,35 @@ Spanish draft (Spain, "tú"), translated from the approved English. Same rules a
 
 **Heading:** Cómo funciona el programa
 
-**Intro:** Un único programa, online, durante tres a seis meses. No hay dos iguales, porque se construyen alrededor de tus objetivos, tu cuerpo, tu agenda y lo que de verdad vas a hacer.
+**Intro:** Un único programa, online, durante tres a seis meses, planificado según tus objetivos, tu cuerpo y tu agenda.
 
 ## Para quién es
 
-Personas capaces y analíticas, a menudo con trabajos exigentes en tecnología, ciencia, ingeniería o finanzas, hombres y mujeres por igual. Sabes lo que deberías hacer. Aun así, se han ido colando el mal sueño, el estrés, la rigidez de estar sentado, la pérdida de forma o cambios en cómo sientes tu cuerpo, y los planes que has probado no han sobrevivido a la vida real. Desconfías del humo, y la práctica corporal te interesa cuando el razonamiento está claro.
+Personas con trabajos exigentes, a menudo en tecnología, ciencia, ingeniería o finanzas, hombres y mujeres por igual. Seguramente sabes lo que deberías hacer, pero el mal sueño, el estrés, la rigidez de pasar tantas horas sentado o la pérdida de forma se han convertido en un problema, y los planes que has probado no han durado. No tienes que creer en nada: te explicaré por qué está cada práctica.
 
 ## Las cuatro fases
 
 ### Fase 01 / Punto de partida
-Empezamos por donde estás, no por donde un plan dice que deberías estar: tus objetivos, tu agenda y tus limitaciones, el sueño, el estrés, tus hábitos actuales y cualquier cosa que deba ver antes un médico.
+Empezamos por donde estás ahora: tus objetivos, tu agenda y tus limitaciones, el sueño, el estrés, tus hábitos actuales y cualquier cosa que deba ver antes un médico.
 
 ### Fase 02 / Estabilizar
 Primero, el sueño y la desconexión por la noche; después, una práctica diaria corta y movimiento básico. Empieza con poco, a veces cinco minutos al día.
 
 ### Fase 03 / Ganar capacidad
-Cuando lo básico se sostiene, añadimos fuerza, forma física, movilidad y una práctica más profunda. Solo ahora el trabajo se vuelve más exigente, y solo hasta donde tu semana lo permite.
+Cuando lo básico está en marcha, añadimos fuerza, forma física, movilidad y una práctica más profunda, al ritmo que te vaya bien.
 
 ### Fase 04 / Integrar
-Terminas con una rutina propia y un plan para los viajes, las enfermedades, las épocas de más trabajo y las semanas en que todo sale mal.
+Terminas con una rutina que puedes mantener por tu cuenta y un plan para los viajes, las enfermedades y las épocas de más trabajo.
 
 La duración de cada fase depende de ti. Hay quien necesita más tiempo en Estabilizar; otras personas avanzan rápido.
 
 ## Cómo funciona semana a semana
 
-Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo. Escríbeme por ahí siempre que lo necesites: una duda, una mala semana, algo que funciona mejor de lo esperado.
+Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo. Escríbeme por ahí siempre que lo necesites.
 
 ## Qué incluye
 
-- Rutinas personalizadas, escritas para tu semana
+- Rutinas personalizadas
 - Vídeos cortos de demostración de cada práctica
 - Grabaciones guiadas y música
 - Planes de práctica para cada fase
@@ -74,17 +74,17 @@ Si algo de lo que me cuentas necesita un profesional sanitario, te lo diré, y n
 
 **Page title:** Sobre mí — Grant Rogers
 
-**Meta description:** Coaching de alguien formado para preguntar qué está realmente respaldado: dos másteres, siete artículos revisados por pares y enseñando respiración, yoga y meditación desde 2020.
+**Meta description:** Grant Rogers: dos másteres, siete artículos revisados por pares, y enseño yoga, respiración y meditación desde 2020.
 
-**Heading:** De la ciencia a la práctica
+**Heading:** Hola, soy Grant
 
 ## Story
 
 Durante más de quince años trabajé en ciencia, SIG (cartografía y datos espaciales) y formación técnica. Estudié física computacional y, después, biodiversidad marina y biotecnología, ambas en la Heriot-Watt University. Soy coautor de siete artículos revisados por pares, analicé el movimiento humano a gran escala con datos de satélite y de móviles en la Universidad de Southampton, e impartí más de cuarenta talleres técnicos para clientes internacionales.
 
-Al mismo tiempo, me formé como profesor de Kundalini yoga con el i-Sky Institute y como instructor de SOMA Breathwork en Ibiza, y me convertí en apneísta CMAS 3 estrellas, algo que te enseña mucho sobre la respiración. Enseño desde 2020: sesiones privadas uno a uno, clases de grupo, retiros, festivales y cursos online.
+Al mismo tiempo, me formé como profesor de Kundalini yoga con el i-Sky Institute y como instructor de SOMA Breathwork en Ibiza, y me convertí en apneísta CMAS 3 estrellas (entrenamiento de apnea profunda). Enseño desde 2020: sesiones privadas uno a uno, clases de grupo, retiros, festivales y cursos online.
 
-La ciencia me enseñó a preguntar qué está realmente respaldado. Enseñar me enseñó lo que la gente de verdad hace. El coaching está entre las dos cosas.
+En el coaching uso las dos cosas. Cuando te proponga una práctica, te diré qué dice la investigación sobre ella, y el plan será algo que puedas encajar en tu semana.
 
 ## Lab notebook
 

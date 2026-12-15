@@ -24,35 +24,35 @@ Page titles and descriptions are what shows in browser tabs and search results.
 
 **Heading:** How the programme works
 
-**Intro:** One flagship programme, delivered online over three to six months. No two run the same way, because they're built around your goals, your body, your schedule and what you'll actually do.
+**Intro:** One programme, online, over three to six months, planned around your goals, your body and your schedule.
 
 ## Who it's for
 
-Capable, analytical people, often in demanding jobs in technology, science, engineering or finance, men and women alike. You know what you should be doing. Sleep, stress, stiffness from sitting, lost fitness or changes in how your body feels have crept in anyway, and the plans you've tried haven't survived real life. You're sceptical of hype, and open to body-based practice when the reasoning is clear.
+People with demanding jobs, often in technology, science, engineering or finance, men and women alike. You probably know what you should be doing, but poor sleep, stress, stiffness from sitting or lost fitness have become a problem, and the plans you've tried haven't lasted. You don't need to believe in anything: I'll explain why each practice is there.
 
 ## The four phases
 
 ### Phase 01 / Baseline
-We start with where you are, not where a plan says you should be: your goals, your schedule and constraints, sleep, stress, current habits, and anything that should go to a doctor first.
+We start with where you are now: your goals, your schedule and constraints, sleep, stress, current habits, and anything that should go to a doctor first.
 
 ### Phase 02 / Stabilise
 Sleep and evening wind-down first, then a short daily practice and basic movement. It starts small, sometimes five minutes a day.
 
 ### Phase 03 / Build capacity
-Once the basics hold, we add strength, fitness, mobility and deeper practice. Only now does the work get harder, and only as far as your week allows.
+Once the basics are in place, we add strength, fitness, mobility and deeper practice, at a pace that suits you.
 
 ### Phase 04 / Integrate
-You leave with a routine you own, and a plan for travel, illness, busy periods and the weeks when everything goes wrong.
+You finish with a routine you can keep up on your own, and a plan for travel, illness and busy periods.
 
 Phase lengths depend on you. Some people need longer in Stabilise; some move through quickly.
 
 ## How it works week to week
 
-We meet one to one by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions we stay in touch through a bespoke app, which keeps you accountable and on track. Message me there whenever you need to: a question, a bad week, something that's working better than expected.
+We meet one to one by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions we stay in touch through a bespoke app, which keeps you accountable and on track. Message me there whenever you need to.
 
 ## What's included
 
-- Personalised routines, written for your week
+- Personalised routines
 - Short video demonstrations of each practice
 - Guided recordings and music
 - Practice plans for each phase
@@ -74,17 +74,17 @@ If something you tell me needs a clinician, I'll say so, and our work will sit a
 
 **Page title:** About — Grant Rogers
 
-**Meta description:** Coaching from someone trained to ask what's actually supported: two MSc degrees and seven peer-reviewed papers, and teaching breathwork, yoga and meditation since 2020.
+**Meta description:** Grant Rogers: two MSc degrees, seven peer-reviewed papers, and teaching yoga, breathwork and meditation since 2020.
 
-**Heading:** Scientist turned practitioner
+**Heading:** Hi, I'm Grant
 
 ## Story
 
 For more than fifteen years I worked in science, GIS (mapping and spatial data) and technical training. I studied computational physics, then marine biodiversity and biotechnology, both at Heriot-Watt University. I co-authored seven peer-reviewed papers, analysed large-scale human movement from satellite and mobile data at the University of Southampton, and taught technical skills in more than forty workshops for international clients.
 
-Alongside that, I trained as a Kundalini yoga teacher with the i-Sky Institute and as a SOMA Breathwork instructor in Ibiza, and became a CMAS 3-star freediver, which teaches you a great deal about breath. I've taught since 2020: private one-to-one sessions, group classes, retreats, festivals and online courses.
+Alongside that, I trained as a Kundalini yoga teacher with the i-Sky Institute and as a SOMA Breathwork instructor in Ibiza, and became a CMAS 3-star freediver (deep breath-hold training). I've taught since 2020: private one-to-one sessions, group classes, retreats, festivals and online courses.
 
-The science taught me to ask what's actually supported. Teaching taught me what people will actually do. The coaching sits between the two.
+I bring both to the coaching. When I suggest a practice, I'll tell you what the research says about it, and we'll keep the plan to something you can fit into your week.
 
 ## Lab notebook
 

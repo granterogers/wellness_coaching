@@ -97,7 +97,7 @@ Sleep and evening wind-down, a short daily practice and basic movement.
 Strength, fitness, mobility and deeper practice, once the basics hold.
 
 ### Phase 04 / Integrate
-A routine you own, with plans for travel and busy periods.
+A routine you can keep up on your own, with plans for travel and busy periods.
 
 **Included:** Personalised routines · Short video demonstrations · Guided recordings and music · Practice plans · A bespoke app to stay in touch between sessions
 

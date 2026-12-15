@@ -101,7 +101,7 @@ Sueño y desconexión por la noche, una práctica diaria corta y movimiento bás
 Fuerza, forma física, movilidad y una práctica más profunda, cuando lo básico ya se sostiene.
 
 ### Fase 04 / Integrar
-Una rutina propia, con planes para los viajes y las épocas de más trabajo.
+Una rutina que puedes mantener por tu cuenta, con planes para los viajes y las épocas de más trabajo.
 
 **Included:** Rutinas personalizadas · Vídeos cortos de demostración · Grabaciones guiadas y música · Planes de práctica · Una app a medida para seguir en contacto entre sesiones
 
