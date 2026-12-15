@@ -36,7 +36,7 @@ Personas capaces y analíticas, a menudo con trabajos exigentes en tecnología, 
 Empezamos por donde estás, no por donde un plan dice que deberías estar: tus objetivos, tu agenda y tus limitaciones, el sueño, el estrés, tus hábitos actuales y cualquier cosa que deba ver antes un médico.
 
 ### Fase 02 / Estabilizar
-Primero, el sueño y la desconexión por la noche; después, una práctica diaria corta y movimiento básico. Todo está pensado para sobrevivir a tu semana más complicada. A veces, eso son cinco minutos.
+Primero, el sueño y la desconexión por la noche; después, una práctica diaria corta y movimiento básico. Empieza con poco, a veces cinco minutos al día.
 
 ### Fase 03 / Ganar capacidad
 Cuando lo básico se sostiene, añadimos fuerza, forma física, movilidad y una práctica más profunda. Solo ahora el trabajo se vuelve más exigente, y solo hasta donde tu semana lo permite.
@@ -48,7 +48,7 @@ La duración de cada fase depende de ti. Hay quien necesita más tiempo en Estab
 
 ## Cómo funciona semana a semana
 
-Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones me escribes siempre que lo necesites: una duda, una mala semana, algo que funciona mejor de lo esperado.
+Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo. Escríbeme por ahí siempre que lo necesites: una duda, una mala semana, algo que funciona mejor de lo esperado.
 
 ## Qué incluye
 
@@ -56,7 +56,7 @@ Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se 
 - Vídeos cortos de demostración de cada práctica
 - Grabaciones guiadas y música
 - Planes de práctica para cada fase
-- Seguimiento siempre que lo necesites
+- Una app a medida para seguir en contacto entre sesiones
 
 ## Qué cubre el coaching y qué no
 

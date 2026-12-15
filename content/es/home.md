@@ -16,7 +16,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 **Headline:** Ya sabes qué hacer. *Hagamos que dure.*
 
-**Subhead:** Coaching privado 1:1 online, durante tres a seis meses: la rutina más pequeña que sobrevive a tu semana más complicada, con el porqué de cada práctica.
+**Subhead:** Coaching de bienestar privado y uno a uno, online, durante tres a seis meses, con respiración, movimiento, meditación y descanso basados en la evidencia.
 
 **Primary button:** Reserva una conversación
 
@@ -26,18 +26,16 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ## Recognition
 
-**Heading:** ¿Te suena?
+**Heading:** ¿Te reconoces?
 
 - A las 11 de la noche tu cabeza sigue en marcha, y a las 3 te vuelves a despertar.
 - Cansancio durante el día, incluso cuando has dormido.
 - Rigidez de pasar tantas horas en la silla, y menos fuerza que antes.
-- Has leído los consejos. La rutina dura hasta la primera mala semana.
-
-**Closing:** Nada de eso es un problema de saber. Es un problema de encajarlo en tu vida. En eso trabajamos.
+- Empiezas una rutina nueva y desaparece en la primera semana complicada.
 
 ## Pillars
 
-**Heading:** Cuatro sitios por donde empezar
+**Heading:** Cuatro sitios por donde empezar juntos
 
 **Intro:** No trabajarás los cuatro a la vez. Empezamos por lo que más te importa y añadimos el resto cuando lo básico se sostiene.
 
@@ -47,7 +45,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 **Try:** bodyscan
 **Description:** Para una mente que no desconecta por la noche.
 **Example practice:** Un descanso guiado tumbado (Yoga Nidra) para las noches en que tu cabeza no para.
-**Why:** Le da a una mente ocupada algo que seguir en lugar de algo contra lo que luchar.
+**Why:** Le da a una mente ocupada algo sencillo que seguir.
 
 ### Fuerza
 **ID:** strength
@@ -67,7 +65,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 ### Energía
 **ID:** energy
 **Symbol:** sun
-**Description:** Para las tardes en que vas con el depósito vacío: energía, confianza en tu cuerpo y bienestar sexual, tratados en privado y con claridad.
+**Description:** Falta de energía, confianza en tu cuerpo y bienestar sexual, hablados en privado.
 **Example practice:** Conciencia del suelo pélvico integrada en tu rutina de movimiento.
 **Why:** Es el mismo cuerpo que entrenas en todo lo demás. Lo clínico, al médico.
 
@@ -91,13 +89,13 @@ Acordamos qué medir, lo mantenemos sencillo y ajustamos sobre la marcha.
 
 **Heading:** De tres a seis meses, en cuatro fases
 
-**Intro:** Online y uno a uno. La frecuencia de las sesiones depende de tu situación y de lo que necesites. Entre sesiones, me escribes siempre que lo necesites.
+**Intro:** Online y uno a uno. La frecuencia de las sesiones depende de tu situación y de lo que necesites. Entre sesiones, seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo.
 
 ### Fase 01 / Punto de partida
 Dónde estás ahora: tus objetivos, tu agenda y tus limitaciones, el sueño, el estrés, tus hábitos actuales y cualquier cosa que deba ver antes un médico.
 
 ### Fase 02 / Estabilizar
-Sueño y desconexión por la noche, una práctica diaria corta y movimiento básico. Lo bastante pequeño para sobrevivir a tu semana más complicada.
+Sueño y desconexión por la noche, una práctica diaria corta y movimiento básico.
 
 ### Fase 03 / Ganar capacidad
 Fuerza, forma física, movilidad y una práctica más profunda, cuando lo básico ya se sostiene.
@@ -105,7 +103,7 @@ Fuerza, forma física, movilidad y una práctica más profunda, cuando lo básic
 ### Fase 04 / Integrar
 Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
-**Included:** Rutinas personalizadas · Vídeos cortos de demostración · Grabaciones guiadas y música · Planes de práctica · Seguimiento siempre que lo necesites
+**Included:** Rutinas personalizadas · Vídeos cortos de demostración · Grabaciones guiadas y música · Planes de práctica · Una app a medida para seguir en contacto entre sesiones
 
 **Price line:** La inversión se habla en nuestra llamada.
 
@@ -113,7 +111,7 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
 **Heading:** Con quién vas a trabajar
 
-**Body:** Pasé más de quince años en la ciencia y la formación técnica, y enseño yoga, respiración y meditación desde 2020. Por eso siempre te diré qué dice la investigación sobre cada práctica, y lo que hagas será lo bastante pequeño para que quepa en tu semana.
+**Body:** Hola, soy Grant. Pasé más de quince años en la ciencia y la formación técnica, y enseño yoga, respiración y meditación desde 2020. Cuando te proponga una práctica, te diré qué dice la investigación sobre ella.
 
 **Facts:**
 - Máster en Física Computacional, Heriot-Watt University
@@ -137,7 +135,7 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 No. Esto es coaching, no atención médica. Si algo necesita un médico, te lo diré, y nuestro trabajo irá de la mano del suyo.
 
 ### No tengo tiempo.
-Por ahí empezamos. La primera rutina es la más pequeña que sobrevive a tu semana más complicada; a veces, cinco minutos. Solo añadimos más cuando se mantiene.
+Por ahí empezamos. La primera rutina es corta, a veces cinco minutos al día. Añadimos más cuando ya es un hábito.
 
 ### El yoga y la respiración me generan dudas.
 Bien. No tienes que creer en nada. Cada práctica viene con su razonamiento, y te diré qué partes están bien respaldadas, cuáles son plausibles y cuáles son simplemente experiencia.
@@ -146,13 +144,13 @@ Bien. No tienes que creer en nada. Cada práctica viene con su razonamiento, y t
 No pasa nada. El yoga significa muchas cosas, y gran parte no requiere ninguna flexibilidad. Lo que usamos puede ser tan sencillo como mover cada articulación en su rango, dentro de lo que puedas hacer ese día, y nunca hasta el dolor.
 
 ### Ya sé lo que debería hacer.
-Casi todo el mundo lo sabe. El trabajo está en hacerlo con constancia, en tu semana real, y en ajustarlo cuando esa semana cambia.
+Casi todo el mundo lo sabe. Lo difícil es hacerlo con constancia, y en eso trabajamos.
 
 ### Ya lo he intentado y no me duró.
-La mayoría de los planes fallan en una mala semana, no por el plan. Diseñamos primero para esa semana.
+Es muy habitual. Empezamos con poco, hacemos seguimiento regular y cambiamos el plan cuando no funciona.
 
 ### ¿Cada cuánto nos vemos?
-Depende de ti. Ajustamos el ritmo de las sesiones a tu situación y a lo que necesitas, y lo cambiamos sobre la marcha. Entre sesiones, me escribes siempre que lo necesites, y tendrás rutinas, vídeos cortos y grabaciones guiadas con las que trabajar.
+Depende de ti. Ajustamos el ritmo de las sesiones a tu situación y a lo que necesitas, y lo cambiamos sobre la marcha. Entre sesiones, seguimos en contacto a través de la app, y tendrás rutinas, vídeos cortos y grabaciones guiadas con las que trabajar.
 
 ### ¿Necesito un reloj de actividad o datos?
 No. A algunas personas les gusta tener una referencia durante un tiempo; a otras, medirlo todo les genera ansiedad. Es opcional y ligero.

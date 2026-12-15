@@ -45,6 +45,10 @@ Between sessions: personalised routines, short video demonstrations, guided reco
 
 - **Kundalini Yoga for Men** — a specific service built on Grant's men's retreat work. Not on the site yet.
 
+## Between sessions
+
+- A bespoke app for staying in touch between sessions, for accountability and keeping clients on track (Grant, 15 Dec 2026).
+
 ## Not on the website
 
 - Named sub-programmes (Calm & Resilience, Energy & Vitality, and so on). These are concepts, not delivered programmes.

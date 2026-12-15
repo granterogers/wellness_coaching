@@ -36,7 +36,7 @@ Capable, analytical people, often in demanding jobs in technology, science, engi
 We start with where you are, not where a plan says you should be: your goals, your schedule and constraints, sleep, stress, current habits, and anything that should go to a doctor first.
 
 ### Phase 02 / Stabilise
-Sleep and evening wind-down first, then a short daily practice and basic movement. Everything is sized to survive your busiest week. Sometimes that's five minutes.
+Sleep and evening wind-down first, then a short daily practice and basic movement. It starts small, sometimes five minutes a day.
 
 ### Phase 03 / Build capacity
 Once the basics hold, we add strength, fitness, mobility and deeper practice. Only now does the work get harder, and only as far as your week allows.
@@ -48,7 +48,7 @@ Phase lengths depend on you. Some people need longer in Stabilise; some move thr
 
 ## How it works week to week
 
-We meet one to one by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions you get in touch whenever you need to: a question, a bad week, something that's working better than expected.
+We meet one to one by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions we stay in touch through a bespoke app, which keeps you accountable and on track. Message me there whenever you need to: a question, a bad week, something that's working better than expected.
 
 ## What's included
 
@@ -56,7 +56,7 @@ We meet one to one by video. How often, and for how long, is set around your sit
 - Short video demonstrations of each practice
 - Guided recordings and music
 - Practice plans for each phase
-- Check-ins whenever you need them
+- A bespoke app to stay in touch between sessions
 
 ## What coaching covers, and what it doesn't
 

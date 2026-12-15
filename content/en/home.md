@@ -16,7 +16,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 **Headline:** You know what to do. *Let's make it stick.*
 
-**Subhead:** Private 1:1 coaching online, over three to six months: the smallest routine that survives your busiest week, with the reasoning behind every practice.
+**Subhead:** Private one-to-one wellness coaching, online, over three to six months, using evidence-based breathwork, movement, meditation and rest.
 
 **Primary button:** Book a conversation
 
@@ -26,18 +26,16 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 ## Recognition
 
-**Heading:** Sound familiar?
+**Heading:** Is this you?
 
 - Your mind is still running at 11pm, and you're awake again at 3.
 - Tired through the day, even when you've slept.
 - Stiff from sitting, and not as strong as you were.
-- You've read the advice. The routine lasts until the first bad week.
-
-**Closing:** None of that is a knowledge problem. It's a fitting-it-into-your-life problem. That's the part we work on.
+- You start a new routine, and it's gone after the first busy week.
 
 ## Pillars
 
-**Heading:** Four places we might start
+**Heading:** Four places we might start together
 
 **Intro:** You won't work on all four at once. We start where it matters most for you, and add the rest when the basics hold.
 
@@ -46,7 +44,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 **Try:** bodyscan
 **Description:** For a mind that won't switch off at night.
 **Example practice:** A guided lying-down rest (Yoga Nidra) for the nights your mind keeps running.
-**Why:** It gives a busy mind something to follow instead of something to fight.
+**Why:** It gives a busy mind something simple to follow.
 
 ### Strength
 **Symbol:** stones
@@ -63,7 +61,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 ### Energy
 **Symbol:** sun
-**Description:** For the afternoons you're running on empty: energy, confidence in your body, and sexual wellbeing, talked about privately and plainly.
+**Description:** Low energy, confidence in your body, and sexual wellbeing, discussed privately.
 **Example practice:** Pelvic-floor awareness built into your movement routine.
 **Why:** It's the same body you train everywhere else. Anything clinical goes to a doctor.
 
@@ -87,13 +85,13 @@ We agree what to measure, keep it simple, and adjust as you go.
 
 **Heading:** Three to six months, in four phases
 
-**Intro:** Online and one to one. How often we meet depends on your situation and what you need. Between sessions, you get in touch whenever you need to.
+**Intro:** Online and one to one. How often we meet depends on your situation and what you need. Between sessions, we stay in touch through a bespoke app, which keeps you accountable and on track.
 
 ### Phase 01 / Baseline
 Where you are now: your goals, schedule and constraints, sleep, stress, current habits, and anything a doctor should look at first.
 
 ### Phase 02 / Stabilise
-Sleep and evening wind-down, a short daily practice and basic movement. Small enough to survive your busiest week.
+Sleep and evening wind-down, a short daily practice and basic movement.
 
 ### Phase 03 / Build capacity
 Strength, fitness, mobility and deeper practice, once the basics hold.
@@ -101,7 +99,7 @@ Strength, fitness, mobility and deeper practice, once the basics hold.
 ### Phase 04 / Integrate
 A routine you own, with plans for travel and busy periods.
 
-**Included:** Personalised routines · Short video demonstrations · Guided recordings and music · Practice plans · Check-ins whenever you need them
+**Included:** Personalised routines · Short video demonstrations · Guided recordings and music · Practice plans · A bespoke app to stay in touch between sessions
 
 **Price line:** Investment is discussed on our call.
 
@@ -109,7 +107,7 @@ A routine you own, with plans for travel and busy periods.
 
 **Heading:** Who you'll be working with
 
-**Body:** I spent more than fifteen years in science and technical training, and I've taught yoga, breathwork and meditation since 2020. So I'll always tell you what the research says about a practice, and keep what you do small enough to fit your week.
+**Body:** Hi, I'm Grant. I spent more than fifteen years in science and technical training, and I've taught yoga, breathwork and meditation since 2020. When I suggest a practice, I'll tell you what the research says about it.
 
 **Facts:**
 - MSc Computational Physics, Heriot-Watt University
@@ -133,7 +131,7 @@ A routine you own, with plans for travel and busy periods.
 No. This is coaching, not medical care. If something needs a doctor, I'll tell you, and our work will sit alongside theirs.
 
 ### I don't have time.
-That's where we start. The first routine is the smallest one that survives your busiest week, sometimes five minutes. We add more only when it holds.
+That's where we start. The first routine is short, sometimes five minutes a day. We add more once it's a habit.
 
 ### I'm sceptical of yoga and breathwork.
 Good. You don't need to believe anything. Every practice comes with its reasoning, and I'll tell you which parts are well supported, which are plausible, and which are simply experience.
@@ -142,13 +140,13 @@ Good. You don't need to believe anything. Every practice comes with its reasonin
 That's fine. Yoga means many different things, and a lot of it needs no flexibility at all. What we use can be as simple as moving each joint through its range, within what you can do that day, and never into pain.
 
 ### I already know what I should be doing.
-Most people do. The work is in doing it consistently, in your actual week, and adjusting when that week changes.
+Most people do. The hard part is doing it consistently, and that's what we work on.
 
 ### I've tried before and it didn't stick.
-Most plans fail on a bad week, not on the plan. We design for that week first.
+That's common. We start small, check in regularly, and change the plan when it isn't working.
 
 ### How often do we meet?
-It depends on you. We set the rhythm of sessions around your situation and what you need, and change it as you go. Between sessions, you get in touch whenever you need to, and you'll have routines, short videos and guided recordings to work with.
+It depends on you. We set the rhythm of sessions around your situation and what you need, and change it as you go. Between sessions, we stay in touch through the app, and you'll have routines, short videos and guided recordings to work with.
 
 ### Do I need a fitness tracker or data?
 No. Some people like a baseline for a while; some find tracking makes them anxious. It's optional and light.
