@@ -1,5 +1,6 @@
 // Breath pacer behaviour. Listen (or a tap on the circle) plays Grant's guided minute, six 10-second breaths;
-// the same button then reads Stop. Otherwise the circle breathes on a loop, with no pause control (Grant's decision, D-11 Nov).
+// the same button then reads Stop. Otherwise the circle breathes on a loop; Pause stops the loop (WCAG 2.2.2; Grant, 15 Dec 2026,
+// replacing D-11 Nov). Text is written only when it changes, so the loop does no page layout work (15.1).
 import { IN, CYCLE, level, reduceMotion as reduce } from './breath';
 const GUIDED = 60000;
 
@@ -18,6 +19,16 @@ document.querySelectorAll<HTMLElement>('[data-pacer]').forEach((fig) => {
   const voiceClock = () => (guided && voice && !voice.paused ? voice.currentTime * 1000 : null);
   let start = performance.now(), guided = false, lastPhase = '', visible = true;
   let doneTimer: number | undefined;
+  const pauseBtn = fig.querySelector<HTMLButtonElement>('[data-pause]')!;
+  let paused = false, pausedAt = 0;
+  const setText = (el: HTMLElement, v: string) => { if (el.textContent !== v) el.textContent = v; };
+  const setPaused = (p: boolean) => {
+    if (p === paused) return;
+    paused = p; const now = performance.now();
+    if (p) pausedAt = now - start; else start = now - pausedAt;
+    pauseBtn.textContent = p ? S.resume : S.pause; pauseBtn.setAttribute('aria-pressed', String(p));
+  };
+  pauseBtn.addEventListener('click', () => setPaused(!paused));
 
   const draw = (t: number) => {
     const s = level(t);
@@ -37,24 +48,24 @@ document.querySelectorAll<HTMLElement>('[data-pacer]').forEach((fig) => {
     clearTimeout(doneTimer); doneTimer = window.setTimeout(() => { hint.textContent = hintText; }, 8000);
   };
   const begin = () => {
-    guided = true; fig.classList.add('guided'); start = performance.now(); lastPhase = ''; clearTimeout(doneTimer);
+    setPaused(false); guided = true; fig.classList.add('guided'); start = performance.now(); lastPhase = ''; clearTimeout(doneTimer);
     listen.textContent = S.stop; if (soon) soon.hidden = false;
     if (voice) { voice.currentTime = 0; voice.play().catch(() => { /* blocked: animation runs on its own clock */ }); }
   };
 
   const frame = (now: number) => {
-    if (visible) {
+    if (visible && !paused) {
       const run = voiceClock() ?? now - start;
       {
         const t = run % CYCLE; draw(t);
         const phase = t < IN ? 'in' : 'out';
         const n = t < IN ? Math.floor(t / 1000) + 1 : Math.floor((t - IN) / 1000) + 1;
-        label.textContent = guided ? `${S[phase]} · ${n}` : S[phase];
+        setText(label, guided ? `${S[phase]} · ${n}` : S[phase]);
         if (guided && phase !== lastPhase) live.textContent = phase === 'in' ? S.breathIn : S.breathOut;
         lastPhase = phase;
         if (guided) {
-          hint.textContent = S.progress.replace('{n}', String(Math.min(6, Math.floor(run / CYCLE) + 1)))
-            .replace('{s}', String(Math.max(0, Math.ceil((GUIDED - run) / 1000))));
+          setText(hint, S.progress.replace('{n}', String(Math.min(6, Math.floor(run / CYCLE) + 1)))
+            .replace('{s}', String(Math.max(0, Math.ceil((GUIDED - run) / 1000)))));
           if (run >= GUIDED) finish(S.done);
         }
       }

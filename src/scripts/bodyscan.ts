@@ -8,7 +8,7 @@ const SETTLE = 10000, PART = 5000, WHOLE = 10000;
 document.querySelectorAll<HTMLElement>('[data-scan]').forEach((box) => {
   const S = JSON.parse(box.dataset.strings!) as {
     zones: string[]; names: Record<string, string>; count: string; done: string; stopped: string;
-    listen: string; stop: string;
+    listen: string; stop: string; pause: string; resume: string;
   };
   const parts = S.zones.filter((z) => z !== 'whole');
   const TOTAL = SETTLE + parts.length * PART + WHOLE;
@@ -23,7 +23,17 @@ document.querySelectorAll<HTMLElement>('[data-scan]').forEach((box) => {
   const soon = box.querySelector<HTMLElement>('[data-voice-soon]');
   const voice = box.querySelector<HTMLAudioElement>('[data-voice]');
   const fig = box;
-  let start = performance.now(), guided = false, last = '', visible = true;
+  let start = performance.now(), guided = false, last = '', visible = false; // starts when it scrolls into view (15.1)
+  // Pause stops the ambient loop (WCAG 2.2.2; Grant, 15 Dec 2026)
+  const pauseBtn = box.querySelector<HTMLButtonElement>('[data-pause]')!;
+  let paused = false, pausedAt = 0;
+  const setPaused = (p: boolean) => {
+    if (p === paused) return;
+    paused = p; const now = performance.now();
+    if (p) pausedAt = now - start; else start = now - pausedAt;
+    pauseBtn.textContent = p ? S.resume : S.pause; pauseBtn.setAttribute('aria-pressed', String(p));
+  };
+  pauseBtn.addEventListener('click', () => setPaused(!paused));
 
   const label = (z: string, n: number) => {
     if (z === last) return;
@@ -44,12 +54,12 @@ document.querySelectorAll<HTMLElement>('[data-scan]').forEach((box) => {
     name.textContent = msg; count.textContent = ''; live.textContent = msg;
   };
   const begin = () => {
-    guided = true; fig.classList.add('guided'); last = ''; start = performance.now();
+    setPaused(false); guided = true; fig.classList.add('guided'); last = ''; start = performance.now();
     listen.textContent = S.stop; if (soon) soon.hidden = false;
     if (voice) { voice.currentTime = 0; voice.play().catch(() => { /* blocked: runs on its own clock */ }); }
   };
   const frame = (now: number) => {
-    if (visible) {
+    if (visible && !paused) {
       const run = guided && voice && !voice.paused ? voice.currentTime * 1000 : now - start;
       const b = level(run % CYCLE);              // the breath, exactly as in the pacer
       const op = S.zones.map(() => 0);

@@ -11,22 +11,42 @@ if (header) {
 }
 
 // Light / dark (6.9): device setting first, the visitor's choice wins and is remembered on this device
-const btn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+const btns = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]')]; // header, and in the phone menu
 const darkMq = matchMedia('(prefers-color-scheme: dark)');
 const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : darkMq.matches);
 const syncTheme = () => {
   const d = isDark();
   root.classList.toggle('is-dark', d);
-  if (!btn) return;
-  btn.querySelector('[data-theme-label]')!.textContent = d ? btn.dataset.lLight! : btn.dataset.lDark!;
-  btn.setAttribute('aria-label', d ? btn.dataset.aLight! : btn.dataset.aDark!);
+  for (const btn of btns) {
+    btn.querySelector('[data-theme-label]')!.textContent = d ? btn.dataset.lLight! : btn.dataset.lDark!;
+    btn.setAttribute('aria-label', d ? btn.dataset.aLight! : btn.dataset.aDark!);
+  }
 };
-btn?.addEventListener('click', () => {
+btns.forEach((btn) => btn.addEventListener('click', () => {
   const next = isDark() ? 'light' : 'dark';
   root.dataset.theme = next;
   try { localStorage.setItem('theme', next); } catch { /* private mode: choice lasts for this page */ }
   syncTheme();
-});
+}));
+
+// Menu below 1024px (5.14): opens the nav list; Esc, a second tap, a link or a tap outside closes it
+const menuBtn = document.querySelector<HTMLButtonElement>('[data-menu-btn]');
+const menu = document.querySelector<HTMLElement>('[data-menu]');
+if (menuBtn && menu) {
+  const label = menuBtn.querySelector('[data-menu-label]')!;
+  const set = (open: boolean, focusBtn = false) => {
+    menu.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? menuBtn.dataset.close! : menuBtn.dataset.open!;
+    header?.classList.toggle('menu-open', open);
+    if (focusBtn) menuBtn.focus();
+  };
+  menuBtn.addEventListener('click', () => set(!!menu.hidden));
+  menu.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) set(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) set(false, true); });
+  addEventListener('click', (e) => { if (!menu.hidden && !header?.contains(e.target as Node)) set(false); });
+  matchMedia('(min-width: 1024px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+}
 darkMq.addEventListener('change', syncTheme);
 syncTheme();
 

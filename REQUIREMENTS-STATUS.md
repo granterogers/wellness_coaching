@@ -2,7 +2,7 @@
 
 Every ID in `knowledge/requirements.md` (122). Status: `todo` / `done` / `partial` / `blocked` / `later`. Updated at the end of every phase (1.6).
 
-Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
+Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I work, phone menu, booking steps, Pause on the widgets).
 
 | ID | P | Phase | Status | Evidence / notes |
 |---|---|---|---|---|
@@ -48,10 +48,10 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 4.6 | M | 5 | done | en/privacy/, en/terms/ from content/en/legal.md (status: draft → visible 'Draft, not legal advice' banner); written from how the site really works; legal gaps are placeholders |
 | 4.7 | M | 5 | done | src/pages/404.astro: EN then ES copy from pages.md, working breath pacer, noindex, no canonical |
 | 4.8 | M | 2 | done | Root redirect to /en/; Spanish banner removed per Grant — `src/pages/index.astro` |
-| 5.1 | M | 3 | done | Offer-first hero with pacer; large photo removed per Grant — review/phase-3 |
-| 5.2 | M | 3 | done | Removed at Grant's request (6 Nov 2026) |
+| 5.1 | M | 3 | done | Hero about the visitor (15 Dec, wording on the preview for Grant's yes); pacer; large photo removed per Grant — review/phase-3 |
+| 5.2 | M | 3 | done | Brought back 15 Dec: `#recognition` in `index.astro`, `## Recognition` in home.md EN/ES (wording on the preview for Grant's yes) |
 | 5.3 | M | 3 | done | Removed at Grant's request (6 Nov 2026) |
-| 5.4 | M | 3 | done | Heading 'Your four pillars of wellness' (Grant, 11 Nov); columns: solid slab + one fine step top and bottom; centred text; rows aligned (measured); drawn symbols instead of photos, same size (Grant, 4 Dec; 8.5) |
+| 5.4 | M | 3 | done | Heading 'Four places we might start' (15 Dec; was 'Your four pillars of wellness', 11 Nov); columns: solid slab + one fine step top and bottom; centred text; rows aligned (measured); drawn symbols instead of photos, same size (Grant, 4 Dec; 8.5) |
 | 5.5 | M | 3 | done | Left-to-right timeline, vertical stepper on mobile, inclusions, price line |
 | 5.6 | M | 3 | done | About teaser: portrait beside the bio, body scan widget under the portrait (mobile: photo → bio → widget) |
 | 5.7 | S | 5 | done | Voice folded into the pacer and body scan (10.4) |
@@ -61,7 +61,9 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 5.11 | M | 3 | done | Night section with P16, orbit, booking + email + WhatsApp |
 | 5.12 | M | 2 | done | Footer.astro: disclaimer, nav, EN/ES, Privacy and Terms (Spanish footer marks them 'en inglés') |
 | 5.13 | M | 3 | done | `[data-mobile-cta]`, tested: hidden over hero and final CTA |
-| 5.14 | M | 2 | done | `src/components/Header.astro`; condenses on scroll; CTA from 768px |
+| 5.14 | M | 2 | done | `src/components/Header.astro`; condenses on scroll; CTA from 768px; Menu button below 1024px (`[data-menu]` in `site.ts`); nav and booking links go to the pages (15 Dec) |
+| 5.15 | M | 3 | done | `#how` in `index.astro`, `## How I work` in home.md EN/ES (15 Dec, wording on the preview for Grant's yes) |
+| 5.16 | M | 3 | done | `Steps.astro`; Final CTA list in home.md; `## What happens next` in pages.md (Book); placeholder box removed (15 Dec) |
 | 6.1 | M | 2 | done | Matches prototype D — review/phase-3 |
 | 6.2 | S | 2 | done | Prototypes A–D published at /design/ (`scripts/copy-prototypes.mjs`) |
 | 6.3 | M | 2 | done | Fluid scale: display 44–88px, H2 36–60px, body 17–19px — `src/styles/base.css`, `components.css` |
@@ -82,7 +84,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 8.5 | M | 6 | done | `PillarSymbol.astro`; `**Symbol:**` in both home.md files; checked light/dark, 390/1440 (`review/phase-6/pillar-symbols-*.png`) |
 | 8.6 | S | 6 | done | `about.astro` `.about-active`, slot P19 in `photos.json`; AI placeholder from Grant |
 | 8.7 | S | 6 | done | `about.astro` `.about-science`, slot P20 in `photos.json`; real photo from Grant |
-| 9.1 | M | 4 | done | Pacer 4 s / 6 s, ambient loop (D-11 Nov), Listen/Stop, labelled 'Breathing for relaxation' (24 Nov) |
+| 9.1 | M | 4 | done | Pacer 4 s / 6 s, ambient loop with Pause / Resume (15 Dec, WCAG 2.2.2), Listen/Stop, labelled 'Breathing for relaxation' (24 Nov) |
 | 9.2 | M | 4 | done | Listen (or tap) starts the guided minute and becomes Stop; count, completion message, keyboard, aria-live — tested EN/ES |
 | 9.3 | S | 4 | done | Calm and Sleep practices link to the pacer and body scan (**Try:** in content); scroll, start, focus — tested |
 | 9.4 | M | 4 | done | Reduced motion: opacity only, no scaling — tested |
@@ -123,7 +125,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 14.3 | M | 6 | done | All controls ≥44px at 390px on 11 pages (flags and skip link fixed) |
 | 14.4 | M | 4 | done | Reduced motion: content visible immediately, pacer opacity only — tested |
 | 14.5 | M | 6 | done | Measured: every control named; decorative SVGs aria-hidden |
-| 15.1 | M | 6 | done | Lighthouse mobile 100/100/100/100 on home EN/ES, About, Programme, Book, Privacy (indexing on, local build) |
+| 15.1 | M | 6 | done | Lighthouse mobile 100/100/100/100 on home EN/ES, About, Programme, Book, Privacy (indexing on, local build); 15 Dec: home EN performance 97/100/100 over three runs (median 100), after the widgets stopped writing text every frame and the body scan waits until it's on screen |
 | 15.2 | M | 6 | done | LCP 0.9–1.2 s, CLS 0 (mobile emulation) |
 | 15.3 | M | 6 | done | Home JS ≈ 55 KB gzipped |
 | 15.4 | M | 6 | done | No horizontal scroll at 360/390/768/1024/1440/1920 on all 11 pages |
@@ -136,7 +138,7 @@ Last updated: 2026-11-24 (body scan matches the pacer; widget labels).
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 125, later 2, partial 2
+Totals: done 127, later 2, partial 2
 
 ## Phase 0 log — fixes applied
 
@@ -173,4 +175,4 @@ Totals: done 125, later 2, partial 2
 
 ## Later decisions
 
-- **D-11 Nov — Widgets loop with no pause.** Grant, 11 Nov 2026: the breath pacer and the body scan loop indefinitely; the only control is Listen/Stop. This knowingly departs from WCAG 2.2.2 (pause, stop, hide for motion longer than 5 s). Mitigations kept: animation stops while off screen; under reduced motion the pacer only fades and the scan shows no moving dot or scaling.
+- **D-11 Nov — Widgets loop with no pause** (replaced 15 Dec 2026: both widgets now have Pause / Resume, WCAG 2.2.2). Grant, 11 Nov 2026: the breath pacer and the body scan loop indefinitely; the only control is Listen/Stop. This knowingly departs from WCAG 2.2.2 (pause, stop, hide for motion longer than 5 s). Mitigations kept: animation stops while off screen; under reduced motion the pacer only fades and the scan shows no moving dot or scaling.

@@ -95,6 +95,10 @@ export function loadPages(lang: string) {
 
 export const pageLanguages = () => ['en', 'es'].filter((l) => existsSync(join(ROOT, 'content', l, 'pages.md')));
 
+/** "- Label: text" lines → numbered steps (Final CTA and Book page, 5.16). */
+export const toSteps = (list: string[]) =>
+  list.map((l) => { const i = l.indexOf(':'); return { name: l.slice(0, i).trim(), text: l.slice(i + 1).trim() }; });
+
 const slug = (s: string) =>
   s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -110,6 +114,8 @@ export function loadHome(lang: string) {
   const { fm, sections } = readSections(file);
   const S = (n: string) => need(sections, n, file);
   const hero = S('Hero').labels;
+  const rec = sections['Recognition'], how = sections['How I work']; // optional sections (5.2, 5.15)
+
   const prog = S('Programme');
   return {
     id: lang,
@@ -120,6 +126,8 @@ export function loadHome(lang: string) {
       headline: hero['Headline'], subhead: hero['Subhead'], primary: hero['Primary button'],
       secondary: hero['Secondary button'], pacerHint: hero['Pacer hint'],
     },
+    recognition: rec ? { heading: rec.labels['Heading'], lines: rec.list, closing: rec.labels['Closing'] ?? '' } : null,
+    howIWork: how ? { heading: how.labels['Heading'], items: how.items.map((i) => ({ title: i.title, text: i.text })) } : null,
     pillars: {
       heading: S('Pillars').labels['Heading'],
       intro: S('Pillars').labels['Intro'],
@@ -148,7 +156,7 @@ export function loadHome(lang: string) {
     })).filter((i) => i.before || i.quote) },
     faq: { heading: S('FAQ').labels['Heading'], items: S('FAQ').items.map((i) => ({ q: i.title, a: i.text })) },
     finalCta: {
-      heading: S('Final CTA').labels['Heading'], body: S('Final CTA').labels['Body'],
+      heading: S('Final CTA').labels['Heading'], body: S('Final CTA').labels['Body'] ?? '', steps: toSteps(S('Final CTA').list), // "- Label: text" lines → numbered steps (5.16)
       primary: S('Final CTA').labels['Primary button'], email: S('Final CTA').labels['Email label'],
       whatsapp: S('Final CTA').labels['WhatsApp label'],
     },

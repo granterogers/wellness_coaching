@@ -7,20 +7,23 @@ const { lang, path = '' } = Astro.props;
 const site = await siteData();
 const copy = await homeCopy(lang);
 const home = url(`${lang}/`);
+// Pillars is a home-page section; the rest are their own pages (5.14, 15 Dec 2026)
 const nav = [
-  ['nav.pillars', 'pillars'], ['nav.programme', 'programme'], ['nav.about', 'about'], ['nav.contact', 'book'],
+  ['nav.pillars', `${home}#pillars`, null], ['nav.programme', url(`${lang}/programme/`), 'programme/'],
+  ['nav.about', url(`${lang}/about/`), 'about/'], ['nav.book', url(`${lang}/book/`), 'book/'],
 ] as const;
+const links = nav.map(([k, href, p]) => ({ label: t(lang, k), href, current: p === path ? ('page' as const) : undefined }));
+const themeAttrs = { 'data-l-dark': t(lang, 'theme.toDark'), 'data-l-light': t(lang, 'theme.toLight'),
+  'data-a-dark': t(lang, 'theme.toDarkLabel'), 'data-a-light': t(lang, 'theme.toLightLabel') };
 ---
 <a class="skip" href="#main">{t(lang, 'skip')}</a>
 <header class="site-header" data-header>
   <div class="wrap header-row">
     <a class="brand" href={home}><Fragment set:html={iconSvg} /><span class="wordmark">{site.name}</span></a>
     <nav class="nav" aria-label={t(lang, 'nav.main')}>
-      {nav.map(([k, id]) => <a class="draw" href={`${home}#${id}`}>{t(lang, k)}</a>)}
+      {links.map((l) => <a class="draw" href={l.href} aria-current={l.current}>{l.label}</a>)}
     </nav>
-    <button type="button" class="theme-btn" data-theme-toggle data-track="Light/dark switch" aria-label={t(lang, 'theme.toDarkLabel')}
-      data-l-dark={t(lang, 'theme.toDark')} data-l-light={t(lang, 'theme.toLight')}
-      data-a-dark={t(lang, 'theme.toDarkLabel')} data-a-light={t(lang, 'theme.toLightLabel')}>
+    <button type="button" class="theme-btn" data-theme-toggle data-track="Light/dark switch" aria-label={t(lang, 'theme.toDarkLabel')} {...themeAttrs}>
       <svg class="ti ti-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
       <svg class="ti ti-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
       <span data-theme-label>{t(lang, 'theme.toDark')}</span>
@@ -33,6 +36,18 @@ const nav = [
           <Fragment set:html={flagES} /><span class="sr-only">Español</span></a>
       </nav>
     )}
-    <a class="btn btn-small header-cta" href={`${home}#book`}>{copy.hero.primary}</a>
+    <a class="btn btn-small header-cta" href={url(`${lang}/book/`)}>{copy.hero.primary}</a>
+    <button type="button" class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="site-menu"
+      data-open={t(lang, 'nav.menu')} data-close={t(lang, 'nav.close')}><span class="menu-lines" aria-hidden="true"></span><span data-menu-label>{t(lang, 'nav.menu')}</span></button>
+  </div>
+  <div class="menu-panel" id="site-menu" data-menu hidden>
+    <nav class="wrap" aria-label={t(lang, 'nav.main')}>
+      <ul class="menu-list">{links.map((l) => <li><a href={l.href} aria-current={l.current}>{l.label}</a></li>)}</ul>
+      <button type="button" class="theme-btn menu-theme" data-theme-toggle data-track="Light/dark switch" aria-label={t(lang, 'theme.toDarkLabel')} {...themeAttrs}>
+        <svg class="ti ti-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="ti ti-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <span data-theme-label>{t(lang, 'theme.toDark')}</span>
+      </button>
+    </nav>
   </div>
 </header>

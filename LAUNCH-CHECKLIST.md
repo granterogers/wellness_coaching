@@ -9,12 +9,14 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ## 1. Needed before launch
 
 ### Content you supply
+- [ ] **Say yes to the 15 Dec wording (website audit, `knowledge/website-audit-2026-12-13.md`):** new headline and subhead, "Sound familiar?", "How I work", plainer headings, Energy pillar, About teaser, three new FAQs and the three booking steps. All on the preview; reply "yes" or say what to change.
+- [ ] **Answer one FAQ yourself:** "I've never done yoga, and I'm not flexible."
 - [x] **Photos:** use the current ones for launch (Grant, 15 Dec 2026). P03, P04, P06, P16 and P19 are AI images; P20 (science) is real. Real photos can replace them later; `CONTENT-EDITING.md` → Photos.
 - [ ] **Voice:** approve the scripts in `content/en/practices.md`, then record and upload `pacer-en.mp3` and `bodyscan-en.mp3` (Spanish optional).
 - [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`.
 
 ### Booking and contact
-- [ ] **Calendly:** a free 30-minute video call event with your time zone and morning and evening slots (the FAQ promises these). Put the link in `bookingUrl` in `content/shared/site.json`, then book a test call from your phone.
+- [ ] **Calendly:** (once it's in, Claude adds a "booking made" event to the visitor stats, audit item 11) a free 30-minute video call event with your time zone and morning and evening slots (the FAQ promises these). Put the link in `bookingUrl` in `content/shared/site.json`, then book a test call from your phone.
 - [x] **Contact form:** on the Book page; messages arrive in your inbox through Web3Forms (set up 7 Dec), and the privacy notice mentions it.
 
 ### Legal
@@ -43,5 +45,10 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 
 - [x] **Google Maps listing (Grant, 9 Dec; done 11 Dec, linked in the footer and the structured data):** a free Google Business Profile (google.com/business), so you show up on Maps and in local searches. Google only lists businesses that meet clients in person, at an address or in an area you travel to; a purely online service isn't eligible. If you see clients in person (for example private sessions or classes in Ibiza), list it as a service-area business, which hides your home address. Google then verifies it (often by a video of the business, or a code). Add the website link and the same photo and wording as the site.
 
+- [ ] **Try the site on 5–10 people like your clients** (audit item 33): after 5 seconds, can they say who it's for? Watch two of them book on their own phone.
+- [ ] **Five more interviews** (audit item 34), transcripts kept out of the repo.
+- [ ] **Tracking tags on your social links** (audit item 11), e.g. `?utm_source=instagram`, when the profiles are updated.
+
 ## 4. Not for now
+- **Logo refinement** (audit item 28).
 - **Evidence notes page** (requirement 4.4): the reasons and sources behind the practices.

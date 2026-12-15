@@ -2,7 +2,8 @@
 status: approved
 language: en
 round: 3
-updated: 2026-11-04
+updated: 2026-12-15
+pending_approval: 2026-12-15 website audit changes (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps), on the preview for Grant's yes
 ---
 
 <!--
@@ -13,9 +14,9 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 ## Hero
 
-**Headline:** Science-based wellness, *built around your life.*
+**Headline:** You know what to do. *Let's make it stick.*
 
-**Subhead:** Private 1:1 coaching, online, over three to six months. Breathwork, movement, meditation and deep rest, chosen for your goals, your body and your schedule, with the reasoning behind every practice. For busy people who know what they should be doing and want it to stick this time.
+**Subhead:** For busy, capable people whose sleep, energy or body has slipped while work took over. Private 1:1 coaching online, over three to six months: the smallest routine that survives your busiest week, with the reasoning behind every practice.
 
 **Primary button:** Book a conversation
 
@@ -23,9 +24,20 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 **Pacer hint:** Tap the circle for sixty seconds of breathing with me.
 
+## Recognition
+
+**Heading:** Sound familiar?
+
+- Your mind is still running at 11pm, and you're awake again at 3.
+- Tired through the day, even when you've slept.
+- Stiff from sitting, and not as strong as you were.
+- You've read the advice. The routine lasts until the first bad week.
+
+**Closing:** None of that is a knowledge problem. It's a fitting-it-into-your-life problem. That's the part we work on.
+
 ## Pillars
 
-**Heading:** Your four pillars of wellness
+**Heading:** Four places we might start
 
 **Intro:** You won't work on all four at once. We start where it matters most for you, and add the rest when the basics hold.
 
@@ -33,7 +45,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 **Symbol:** moon
 **Try:** bodyscan
 **Description:** For a mind that won't switch off at night.
-**Example practice:** A guided Yoga Nidra for the nights your mind keeps running.
+**Example practice:** A guided lying-down rest (Yoga Nidra) for the nights your mind keeps running.
 **Why:** It gives a busy mind something to follow instead of something to fight.
 
 ### Strength
@@ -51,9 +63,22 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 ### Energy
 **Symbol:** sun
-**Description:** Energy, confidence in your body and sexual wellbeing, talked about privately and plainly.
+**Description:** For the afternoons you're running on empty: energy, confidence in your body, and sexual wellbeing, talked about privately and plainly.
 **Example practice:** Pelvic-floor awareness built into your movement routine.
 **Why:** It's the same body you train everywhere else. Anything clinical goes to a doctor.
+
+## How I work
+
+**Heading:** How I work
+
+### I'll tell you how good the evidence is.
+For every practice: well supported, plausible, or simply experience.
+
+### Start smaller than you think.
+The first routine is the one that survives your worst week. Sometimes that's five minutes.
+
+### The aim is that you won't need me.
+You leave with a practice you can run on your own.
 
 ## Programme
 
@@ -81,16 +106,13 @@ A routine you own, with plans for travel and busy periods.
 
 **Heading:** Scientist turned practitioner
 
-**Body:** For more than fifteen years I worked in science, GIS and technical training. That meant two master's degrees, seven peer-reviewed papers, and years analysing large-scale human movement from satellite and mobile data. Alongside it, I trained as a Kundalini yoga teacher and a SOMA Breathwork instructor, and I've taught since 2020: private sessions, retreats and classes in Ibiza, Gran Canaria and online. The science taught me to ask what's actually supported. Teaching taught me what people will actually do.
+**Body:** The science taught me to ask what's actually supported. Teaching taught me what people will actually do. For more than fifteen years I worked in science, GIS (mapping and spatial data) and technical training: two master's degrees, seven peer-reviewed papers, and years analysing large-scale human movement from satellite and mobile data. Alongside it, I trained as a Kundalini yoga teacher and a SOMA Breathwork instructor, and I've taught since 2020: private sessions, retreats and classes in Ibiza, Gran Canaria and online.
 
 **Facts:**
-- MSc Computational Physics, Heriot-Watt University
-- MSc Marine Biodiversity & Biotechnology, Heriot-Watt University
+- Two MSc degrees, Heriot-Watt University
 - Co-author of 7 peer-reviewed papers
-- Kundalini Yoga teacher, i-Sky Institute
-- SOMA Breathwork instructor, Level 1
-- CMAS 3-star freediver
-- Teaching since 2020, in English and Spanish
+- Kundalini yoga and SOMA Breathwork teacher
+- CMAS 3-star freediver (deep breath-hold training)
 
 **Link:** More about me
 
@@ -102,7 +124,7 @@ A routine you own, with plans for travel and busy periods.
 
 ## FAQ
 
-**Heading:** Questions people ask
+**Heading:** Fair questions
 
 ### Is this medical treatment?
 No. This is coaching, not medical care. If something needs a doctor, I'll tell you, and our work will sit alongside theirs.
@@ -116,14 +138,23 @@ Good. You don't need to believe anything. Every practice comes with its reasonin
 ### I already know what I should be doing.
 Most people do. The work is in doing it consistently, in your actual week, and adjusting when that week changes.
 
+### I've tried before and it didn't stick.
+Most plans fail on a bad week, not on the plan. We design for that week first.
+
 ### How often do we meet?
 It depends on you. We set the rhythm of sessions around your situation and what you need, and change it as you go. Between sessions, you get in touch whenever you need to, and you'll have routines, short videos and guided recordings to work with.
+
+### Do I need a fitness tracker or data?
+No. Some people like a baseline for a while; some find tracking makes them anxious. It's optional and light.
 
 ### How long is the programme, and what does it cost?
 Three to six months, depending on your goals. Investment is discussed on our call, once we know what you need.
 
 ### What happens on the first call?
 It's free and takes thirty minutes on video. We talk about what you want, what's getting in the way, and whether anything should go to a doctor first. If it looks like a fit, I'll email you a written plan and the investment. There's no pressure on the call.
+
+### Is the first call a sales pitch?
+No. It's thirty minutes to see if this fits. If it doesn't, I'll tell you.
 
 ### Which languages, and where do I need to be?
 Sessions are in English or Spanish, online, wherever you live. I offer morning and evening times so most time zones can find a slot.
@@ -132,7 +163,9 @@ Sessions are in English or Spanish, online, wherever you live. I offer morning a
 
 **Heading:** Start with a conversation.
 
-**Body:** Thirty minutes, free, on video. If it looks like a fit, I'll send you a written plan. If it doesn't, I'll tell you.
+- Conversation: Thirty minutes, free, on video.
+- Written plan: The plan and the investment, by email.
+- Start: We begin with Baseline.
 
 **Primary button:** Book a conversation
 

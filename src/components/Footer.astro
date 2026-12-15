@@ -24,7 +24,7 @@ const socials = (['facebook', 'linkedin', 'instagram', 'googleMaps'] as const)
       <a class="draw" href={`${home}#pillars`}>{t(lang, 'nav.pillars')}</a>
       <a class="draw" href={has('programme') ? url(`${lang}/programme/`) : `${home}#programme`}>{t(lang, 'nav.programme')}</a>
       {has('about') && <a class="draw" href={url(`${lang}/about/`)}>{t(lang, 'nav.about')}</a>}
-      <a class="draw" href={`${home}#book`}>{t(lang, 'nav.contact')}</a>
+      <a class="draw" href={url(`${lang}/book/`)}>{t(lang, 'nav.book')}</a>
     </nav>
     <p class="foot-meta mono">
       {site.flags.spanish && <><a href={url(`en/${path}`)} lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a> / <a href={url(`es/${path}`)} lang="es" aria-current={lang === 'es' ? 'true' : undefined}>ES</a> · </>}

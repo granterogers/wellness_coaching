@@ -4,6 +4,7 @@ import Pacer from '../../components/Pacer.astro';
 import Photo from '../../components/Photo.astro';
 import PillarSymbol from '../../components/PillarSymbol.astro';
 import BodyScan from '../../components/BodyScan.astro';
+import Steps from '../../components/Steps.astro';
 import { homeCopy, pageCopy, siteData } from '../../lib/site';
 import { type Lang, t, url } from '../../i18n';
 
@@ -39,6 +40,15 @@ const faqLd = {
       </div>
     </section>
 
+    {c.recognition && (
+    <section class="section recognition" id="recognition" aria-labelledby="h-recognition">
+      <div class="wrap grid">
+        <h2 class="mono rec-h" id="h-recognition">{c.recognition.heading}</h2>
+        <ul class="rec-lines">{c.recognition.lines.map((l) => <li>{l}</li>)}</ul>
+        {c.recognition.closing && <p class="rec-close">{c.recognition.closing}</p>}
+      </div>
+    </section>)}
+
     <section class="section tinted pillars-sec" id="pillars" aria-labelledby="h-pillars">
       <div class="wrap">
         <div class="grid sec-head"><h2 class="h2" id="h-pillars">{c.pillars.heading}</h2><p class="sec-intro">{c.pillars.intro}</p></div>
@@ -64,6 +74,18 @@ const faqLd = {
         </ol>
       </div>
     </section>
+
+    {c.howIWork && (
+    <section class="section how" id="how" aria-labelledby="h-how">
+      <div class="wrap grid">
+        <h2 class="h2 how-h" id="h-how">{c.howIWork.heading}</h2>
+        <ol class="how-notes">
+          {c.howIWork.items.map((x, i) => (
+            <li><p class="mono how-n">{String(i + 1).padStart(2, '0')}</p><h3 class="h3">{x.title}</h3><p>{x.text}</p></li>
+          ))}
+        </ol>
+      </div>
+    </section>)}
 
     <section class="section programme" id="programme" aria-labelledby="h-programme">
       <div class="wrap grid">
@@ -117,7 +139,7 @@ const faqLd = {
       <div class="wrap grid">
         <h2 class="h2" id="h-faq">{c.faq.heading}</h2>
         <div class="faq-list">
-          {c.faq.items.map((f) => (<details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>))}
+          {c.faq.items.map((f, i) => (<details class="faq-item"><summary><span class="mono faq-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span class="faq-q">{f.q}</span></summary><p>{f.a}</p></details>))}
         </div>
       </div>
     </section>
@@ -128,7 +150,8 @@ const faqLd = {
       <div class="wrap grid final-inner">
         <div class="final-text">
           <h2 class="h2" id="h-book">{c.finalCta.heading}</h2>
-          <p class="lede">{c.finalCta.body}</p>
+          {c.finalCta.body && <p class="lede">{c.finalCta.body}</p>}
+          {c.finalCta.steps.length > 0 && <Steps steps={c.finalCta.steps} />}
           <p class="ctas"><a class="btn btn-warm" href={book}>{c.finalCta.primary}</a></p>
         </div>
         <ul class="contact-list">

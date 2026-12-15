@@ -12,7 +12,7 @@ const zones = [...side.map((z) => `r-${z}`), ...side.map((z) => `l-${z}`), 'crow
 const names = Object.fromEntries([...zones, 'settle'].map((z) => [z, t(lang, `scan.${z}` as any)]));
 const S = {
   zones, names, count: t(lang, 'scan.count', { n: '{n}' }), done: t(lang, 'scan.done'), stopped: t(lang, 'pacer.stopped'),
-  listen: t(lang, 'voice.listen'), stop: t(lang, 'pacer.stop'), toCome: t(lang, 'voice.toCome'),
+  listen: t(lang, 'voice.listen'), stop: t(lang, 'pacer.stop'), toCome: t(lang, 'voice.toCome'), pause: t(lang, 'motion.pause'), resume: t(lang, 'motion.resume'),
 };
 const audio = voiceFor('bodyscan', lang);
 const transcript = transcriptFor('bodyscan', lang);
@@ -67,6 +67,7 @@ const svg = `
     <p class="scan-hint" id={`scan-hint-${lang}`}>{t(lang, 'scan.hint')}</p>
     <p class="scan-meta"><span class="mono">{t(lang, 'scan.timing')}</span>
       <button type="button" class="link-btn mono listen-btn" data-listen data-track="Listen (body scan)">{S.listen}</button>
+      <button type="button" class="link-btn mono pause-btn" data-pause aria-pressed="false" data-track="Pause (body scan)">{S.pause}</button>
       {!audio && <span class="mono voice-soon" data-voice-soon hidden>{S.toCome}</span>}</p>
     {transcript && <details class="transcript"><summary class="mono">{t(lang, 'voice.transcript')}</summary>{transcript.map((l) => <p>{l}</p>)}</details>}
   </figcaption>

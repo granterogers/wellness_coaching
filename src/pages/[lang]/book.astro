@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ContactForm from '../../components/ContactForm.astro';
+import Steps from '../../components/Steps.astro';
+import { toSteps } from '../../lib/copy';
 import { pageCopy, siteData } from '../../lib/site';
 import { type Lang, t } from '../../i18n';
 
@@ -8,6 +10,7 @@ export function getStaticPaths() { return [{ params: { lang: 'en' } }, { params:
 const lang = Astro.params.lang as Lang;
 const p = await pageCopy(lang, 'book');
 const site = await siteData();
+const next = p.sections.find((s) => s.list.length > 0); // "What happens next" (5.16)
 const [mu, md] = site.email ? site.email.split('@') : ['', ''];
 const mailFallback = site.email ? `${mu} (at) ${md.replace(/\./g, ' (dot) ')}` : '';
 const wa = site.whatsapp && `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(t(lang, 'contact.whatsappMessage'))}`;
@@ -26,14 +29,11 @@ const wa = site.whatsapp && `https://wa.me/${site.whatsapp}?text=${encodeURIComp
               <a class="btn btn-ghost" href={site.bookingUrl} target="_blank" rel="noopener">{t(lang, 'book.open')} ↗</a></p>
             <div class="calendar-frame" data-calendar-frame hidden></div>
           </div>
-        ) : (
-          <div class="calendar-placeholder" role="note">
-            <p class="mono">{t(lang, 'book.calendarToCome')}</p>
-            <p>{t(lang, 'book.calendarNote')}</p>
-          </div>
-        )}
-        <h2 class="h2">{p.labels['Booking fallback heading']}</h2>
-        <p class="lede">{p.labels['Booking fallback body']}</p>
+        ) : (<>
+          {/* No booking link yet (audit item 2): no empty calendar box, just WhatsApp and the form */}
+          <h2 class="h2">{p.labels['Booking fallback heading']}</h2>
+          <p class="lede">{p.labels['Booking fallback body']}</p>
+        </>)}
         <p class="ctas">
           {wa && <a class="btn btn-warm" href={wa} rel="noopener">{p.labels['WhatsApp button']}</a>}
           {site.email && <a class="btn btn-ghost" href="#book" data-mail data-u={mu} data-d={md} data-subject={t(lang, 'contact.subject')}>{p.labels['Email button']}</a>}
@@ -41,6 +41,7 @@ const wa = site.whatsapp && `https://wa.me/${site.whatsapp}?text=${encodeURIComp
         {site.email && <p class="mail-text" data-mail-text data-u={mu} data-d={md}>{mailFallback}</p>}
         <ContactForm lang={lang} />
       </div>
+      {next && <div class="book-steps"><h2 class="mono book-steps-h">{next.title}</h2><Steps steps={toSteps(next.list)} /></div>}
     </div></section>
   </main>
 </Base>

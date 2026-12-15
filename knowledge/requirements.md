@@ -72,8 +72,8 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 
 | ID | Requirement | P |
 |---|---|---|
-| 5.1 | Hero: headline (serif, roman + italic mix) leading with the offer — evidence-based, customised wellness practices, no woo (Grant, 6 Nov 2026); subhead; primary CTA "Book a conversation"; secondary CTA "How it works" (scrolls to 5.5); ambient breath pacer (9.1). No large photo under the hero (Grant, 6 Nov 2026: "not necessary"); the portrait lives in the About section | M |
-| 5.2 | ~~Recognition section~~ — removed at Grant's request (6 Nov 2026) | M |
+| 5.1 | Hero: headline (serif, roman + italic mix) about the visitor: who it's for and what changes (Grant, 15 Dec 2026, website audit items 13–15, replacing "leading with the offer" of 6 Nov 2026), evidence-informed, no woo; subhead; primary CTA "Book a conversation"; secondary CTA "How it works" (scrolls to 5.5); ambient breath pacer (9.1). No large photo under the hero (Grant, 6 Nov 2026: "not necessary"); the portrait lives in the About section | M |
+| 5.2 | Recognition section straight after the hero (removed 6 Nov 2026; brought back by Grant, 15 Dec 2026, website audit item 16): a short typeset list of what the visitor is living with and one closing line, no cards or icons; `## Recognition` in home.md, shown only if present | M |
 | 5.3 | ~~Approach section~~ — removed at Grant's request (6 Nov 2026). The "evidence, built around you" message lives in the hero, pillars and FAQ | M |
 | 5.4 | Pillars side by side, text centred, each hinted at as a column by a solid slab with one fine step at top and bottom, nothing else (Grant, 6 and 10 Nov 2026: the drawn version looked messy): desktop = one row of columns (wraps to rows of 4 above 6 pillars), each with symbol (8.5), number, name, description, example practice and its reason, all visible; symbols the same size and every row of text (number, name, description, "Try", reason) aligned across the columns (CSS subgrid); under 1024px = a horizontal swipeable row with the next pillar peeking in, keyboard-scrollable. No decorative diagram. Sexual wellbeing only inside its pillar | M |
 | 5.5 | Programme: four phases as one simple left-to-right timeline on desktop (line with four numbered points, text under each), a vertical stepper on mobile; nothing pinned; inclusions row; no prices ("investment is discussed on our call") | M |
@@ -85,7 +85,9 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 5.11 | Final CTA in a dark "night" section: booking + email + WhatsApp | M |
 | 5.12 | Footer: nav, language switch, contact, scope disclaimer line, legal links, year, full logo per 7.3 | M |
 | 5.13 | Sticky mobile CTA bar (<768px): appears after the hero, hides when the final CTA is in view; it replaces the header CTA on mobile | M |
-| 5.14 | Header: icon + "Grant Rogers" wordmark, nav, language switch, CTA (CTA from 768px up; 5.13 carries it on mobile); condenses on scroll | M |
+| 5.14 | Header: icon + "Grant Rogers" wordmark, nav, language switch, CTA (CTA from 768px up; 5.13 carries it on mobile); condenses on scroll. Nav (Grant, 15 Dec 2026, website audit items 5–7): Pillars (home section), Programme, About and Book (their own pages, marked as the current page); the CTA and every booking link go to the Book page. Below 1024px a "Menu" button opens the same list (keyboard, Esc closes, fits Spanish labels); below 768px the light/dark switch moves into it | M |
+| 5.15 | "How I work" between Pillars and Programme (Grant, 15 Dec 2026, audit item 17): three numbered notes, not cards, ideas from `knowledge/offer.md`; `## How I work` in home.md, shown only if present | M |
+| 5.16 | The path to starting as three numbered steps (conversation, written plan, start) in the Final CTA and on the Book page, beside the booking options on desktop (Grant, 15 Dec 2026, audit items 10 and 22); no empty calendar box while there is no booking link (item 2) | M |
 
 ## 6. Design system
 
@@ -126,7 +128,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 
 | ID | Requirement | P |
 |---|---|---|
-| 9.1 | Breath pacer: SVG orbit/ring (per 6.6) expands 4s, contracts 6s, localised "in"/"out" labels; ambient in hero, looping indefinitely with no pause control (Grant, 11 Nov 2026: his decision, accepted against WCAG 2.2.2; see D-11 Nov in REQUIREMENTS-STATUS.md) | M |
+| 9.1 | Breath pacer: SVG orbit/ring (per 6.6) expands 4s, contracts 6s, localised "in"/"out" labels; ambient in hero, looping, with a Pause / Resume link beside Listen (WCAG 2.2.2; Grant, 15 Dec 2026, audit item 30, replacing the no-pause decision D-11 Nov); the body scan has the same | M |
 | 9.2 | Tap/click starts "60 seconds with me": guided cycle with gentle count and a short completion message; started by a **Listen** link (or a tap), which then reads Stop; keyboard operable; `aria-live="polite"` updates | M |
 | 9.3 | Pillar practices link to the widgets: a pillar's example practice with `**Try:** pacer` or `**Try:** bodyscan` in content becomes a link that scrolls to that widget, starts it and focuses its Listen/Stop (Calm → pacer, Sleep → body scan; 11 Nov 2026, replacing "pacer reused in the Breathe pillar" now that pillars are columns) | S |
 | 9.4 | Under reduced motion the pacer uses no scaling: text cues and a slow opacity change only, still usable | M |

@@ -2,7 +2,7 @@
 translation_status: approved
 language: es
 source: content/en/home.md (round 3, approved)
-updated: 2026-11-11
+updated: 2026-12-15
 checked: LanguageTool (api.languagetool.org) and a full read, 11 Nov 2026; approved on Grant's instruction (no manual review)
 ---
 
@@ -14,9 +14,9 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 ## Hero
 
-**Headline:** Bienestar basado en la ciencia, *pensado para tu vida.*
+**Headline:** Ya sabes qué hacer. *Hagamos que dure.*
 
-**Subhead:** Coaching privado 1:1, online, durante tres a seis meses. Respiración, movimiento, meditación y descanso profundo, elegidos según tus objetivos, tu cuerpo y tu agenda, y con el porqué de cada práctica. Para personas ocupadas que saben lo que deberían hacer y quieren que esta vez se mantenga.
+**Subhead:** Para personas ocupadas y capaces cuyo sueño, energía o cuerpo se han resentido mientras el trabajo lo ocupaba todo. Coaching privado 1:1 online, durante tres a seis meses: la rutina más pequeña que sobrevive a tu semana más complicada, con el porqué de cada práctica.
 
 **Primary button:** Reserva una conversación
 
@@ -24,9 +24,20 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 **Pacer hint:** Toca el círculo y respira conmigo durante sesenta segundos.
 
+## Recognition
+
+**Heading:** ¿Te suena?
+
+- A las 11 de la noche tu cabeza sigue en marcha, y a las 3 te vuelves a despertar.
+- Cansancio durante el día, incluso cuando has dormido.
+- Rigidez de pasar tantas horas en la silla, y menos fuerza que antes.
+- Has leído los consejos. La rutina dura hasta la primera mala semana.
+
+**Closing:** Nada de eso es un problema de saber. Es un problema de encajarlo en tu vida. En eso trabajamos.
+
 ## Pillars
 
-**Heading:** Tus cuatro pilares del bienestar
+**Heading:** Cuatro sitios por donde empezar
 
 **Intro:** No trabajarás los cuatro a la vez. Empezamos por lo que más te importa y añadimos el resto cuando lo básico se sostiene.
 
@@ -35,7 +46,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 **Symbol:** moon
 **Try:** bodyscan
 **Description:** Para una mente que no desconecta por la noche.
-**Example practice:** Un Yoga Nidra guiado para las noches en que tu cabeza no para.
+**Example practice:** Un descanso guiado tumbado (Yoga Nidra) para las noches en que tu cabeza no para.
 **Why:** Le da a una mente ocupada algo que seguir en lugar de algo contra lo que luchar.
 
 ### Fuerza
@@ -56,9 +67,22 @@ labels and the **ID:** lines (they link each pillar to its photo).
 ### Energía
 **ID:** energy
 **Symbol:** sun
-**Description:** Energía, confianza en tu cuerpo y bienestar sexual, tratados en privado y con claridad.
+**Description:** Para las tardes en que vas con el depósito vacío: energía, confianza en tu cuerpo y bienestar sexual, tratados en privado y con claridad.
 **Example practice:** Conciencia del suelo pélvico integrada en tu rutina de movimiento.
 **Why:** Es el mismo cuerpo que entrenas en todo lo demás. Lo clínico, al médico.
+
+## How I work
+
+**Heading:** Cómo trabajo
+
+### Te diré lo sólida que es la evidencia.
+Para cada práctica: bien respaldada, plausible o simplemente experiencia.
+
+### Empieza más pequeño de lo que crees.
+La primera rutina es la que sobrevive a tu peor semana. A veces son cinco minutos.
+
+### El objetivo es que no me necesites.
+Te vas con una práctica que puedes seguir por tu cuenta.
 
 ## Programme
 
@@ -86,16 +110,13 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
 **Heading:** De la ciencia a la práctica
 
-**Body:** Durante más de quince años trabajé en ciencia, SIG y formación técnica: dos másteres, siete artículos revisados por pares y años analizando el movimiento humano a gran escala con datos de satélite y de móviles. Al mismo tiempo me formé como profesor de Kundalini yoga e instructor de SOMA Breathwork, y enseño desde 2020: sesiones privadas, retiros y clases en Ibiza, Gran Canaria y online. La ciencia me enseñó a preguntar qué está realmente respaldado. Enseñar me enseñó lo que la gente de verdad hace.
+**Body:** La ciencia me enseñó a preguntar qué está realmente respaldado. Enseñar me enseñó lo que la gente de verdad hace. Durante más de quince años trabajé en ciencia, SIG (cartografía y datos espaciales) y formación técnica: dos másteres, siete artículos revisados por pares y años analizando el movimiento humano a gran escala con datos de satélite y de móviles. Al mismo tiempo me formé como profesor de Kundalini yoga e instructor de SOMA Breathwork, y enseño desde 2020: sesiones privadas, retiros y clases en Ibiza, Gran Canaria y online.
 
 **Facts:**
-- Máster en Física Computacional, Heriot-Watt University
-- Máster en Biodiversidad Marina y Biotecnología, Heriot-Watt University
+- Dos másteres, Heriot-Watt University
 - Coautor de 7 artículos revisados por pares
-- Profesor de Kundalini yoga, i-Sky Institute
-- Instructor de SOMA Breathwork, nivel 1
-- Apneísta CMAS 3 estrellas
-- Enseño desde 2020, en inglés y en español
+- Profesor de Kundalini yoga y de SOMA Breathwork
+- Apneísta CMAS 3 estrellas (entrenamiento de apnea profunda)
 
 **Link:** Más sobre mí
 
@@ -107,7 +128,7 @@ Una rutina propia, con planes para los viajes y las épocas de más trabajo.
 
 ## FAQ
 
-**Heading:** Preguntas frecuentes
+**Heading:** Preguntas razonables
 
 ### ¿Es un tratamiento médico?
 No. Esto es coaching, no atención médica. Si algo necesita un médico, te lo diré, y nuestro trabajo irá de la mano del suyo.
@@ -121,14 +142,23 @@ Bien. No tienes que creer en nada. Cada práctica viene con su razonamiento, y t
 ### Ya sé lo que debería hacer.
 Casi todo el mundo lo sabe. El trabajo está en hacerlo con constancia, en tu semana real, y en ajustarlo cuando esa semana cambia.
 
+### Ya lo he intentado y no me duró.
+La mayoría de los planes fallan en una mala semana, no por el plan. Diseñamos primero para esa semana.
+
 ### ¿Cada cuánto nos vemos?
 Depende de ti. Ajustamos el ritmo de las sesiones a tu situación y a lo que necesitas, y lo cambiamos sobre la marcha. Entre sesiones, me escribes siempre que lo necesites, y tendrás rutinas, vídeos cortos y grabaciones guiadas con las que trabajar.
+
+### ¿Necesito un reloj de actividad o datos?
+No. A algunas personas les gusta tener una referencia durante un tiempo; a otras, medirlo todo les genera ansiedad. Es opcional y ligero.
 
 ### ¿Cuánto dura el programa y cuánto cuesta?
 De tres a seis meses, según tus objetivos. La inversión se habla en nuestra llamada, cuando sepamos lo que necesitas.
 
 ### ¿Qué pasa en la primera llamada?
 Es gratuita y dura treinta minutos, por vídeo. Hablamos de lo que quieres, de lo que se interpone y de si algo debería verlo antes un médico. Si encaja, te envío por email un plan por escrito y la inversión. Sin ninguna presión.
+
+### ¿La primera llamada es para venderme algo?
+No. Son treinta minutos para ver si encaja. Si no, te lo diré.
 
 ### ¿En qué idiomas y desde dónde?
 Las sesiones son en inglés o en español, online, vivas donde vivas. Ofrezco horarios de mañana y de tarde para que en casi cualquier huso horario haya hueco.
@@ -137,7 +167,9 @@ Las sesiones son en inglés o en español, online, vivas donde vivas. Ofrezco ho
 
 **Heading:** Empieza con una conversación.
 
-**Body:** Treinta minutos, gratis, por vídeo. Si encaja, te envío un plan por escrito. Si no, te lo diré.
+- Conversación: Treinta minutos, gratis, por vídeo.
+- Plan por escrito: El plan y la inversión, por email.
+- Empezar: Arrancamos con la fase Punto de partida.
 
 **Primary button:** Reserva una conversación
 

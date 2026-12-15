@@ -12,7 +12,7 @@ Page titles and descriptions are what shows in browser tabs and search results.
 
 # Home
 
-**Page title:** Grant Rogers — science-based 1:1 wellness coaching, online
+**Page title:** Grant Rogers — evidence-informed 1:1 wellness coaching, online
 
 **Meta description:** Private online coaching over three to six months, for busy people who know what to do and can't make it stick. Sleep, energy, strength and a routine that fits your life.
 
@@ -74,13 +74,13 @@ If something you tell me needs a clinician, I'll say so, and our work will sit a
 
 **Page title:** About — Grant Rogers
 
-**Meta description:** Two MSc degrees, seven peer-reviewed papers and fifteen years across science, GIS and technical training, alongside yoga, breathwork and meditation teaching since 2020.
+**Meta description:** Coaching from someone trained to ask what's actually supported: two MSc degrees and seven peer-reviewed papers, and teaching breathwork, yoga and meditation since 2020.
 
 **Heading:** Scientist turned practitioner
 
 ## Story
 
-For more than fifteen years I worked in science, GIS and technical training. I studied computational physics, then marine biodiversity and biotechnology, both at Heriot-Watt University. I co-authored seven peer-reviewed papers, analysed large-scale human movement from satellite and mobile data at the University of Southampton, and taught technical skills in more than forty workshops for international clients.
+For more than fifteen years I worked in science, GIS (mapping and spatial data) and technical training. I studied computational physics, then marine biodiversity and biotechnology, both at Heriot-Watt University. I co-authored seven peer-reviewed papers, analysed large-scale human movement from satellite and mobile data at the University of Southampton, and taught technical skills in more than forty workshops for international clients.
 
 Alongside that, I trained as a Kundalini yoga teacher with the i-Sky Institute and as a SOMA Breathwork instructor in Ibiza, and became a CMAS 3-star freediver, which teaches you a great deal about breath. I've taught since 2020: private one-to-one sessions, group classes, retreats, festivals and online courses.
 
@@ -91,11 +91,11 @@ The science taught me to ask what's actually supported. Teaching taught me what 
 - MSc Computational Physics, Heriot-Watt University, 2000–2004
 - MSc Marine Biodiversity & Biotechnology, Heriot-Watt University, 2014–2015
 - Co-author of 7 peer-reviewed papers, in journals including *Scientific Reports*, *Remote Sensing* and *Frontiers in Marine Science*
-- 15+ years across scientific research, GIS and technical training
+- 15+ years across scientific research, GIS (mapping and spatial data) and technical training
 - 40+ technical workshops for international clients; GIS and R training for 30+ postgraduate researchers
 - Kundalini Yoga Teacher Training, i-Sky Institute, 2019–2020
 - SOMA Breathwork Instructor, Level 1, SOMA Villa, Ibiza, 2021
-- CMAS 3-star freediver
+- CMAS 3-star freediver (deep breath-hold training)
 - Teaching since 2020, in English and Spanish
 
 **Publications link:** Full list of publications on ResearchGate
@@ -123,6 +123,12 @@ Pranayama Home, Gran Canaria · Casa Solara, Ibiza · The Festival of Consciousn
 **Email button:** Email me
 
 **WhatsApp button:** Message me on WhatsApp
+
+## What happens next
+
+- Conversation: Thirty minutes, free, on video.
+- Written plan: The plan and the investment, by email.
+- Start: We begin with Baseline.
 
 # Not found
 

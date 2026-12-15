@@ -15,6 +15,8 @@ const home = defineCollection({
       status: z.enum(['draft', 'approved']).optional(),
       translation_status: z.enum(['draft', 'approved']).optional(),
       hero: z.object({ headline: text, subhead: text, primary: text, secondary: text, pacerHint: text }),
+      recognition: z.object({ heading: text, lines: z.array(text).min(1), closing: z.string() }).nullable(),
+      howIWork: z.object({ heading: text, items: z.array(z.object({ title: text, text })).min(1) }).nullable(),
       pillars: z.object({
         heading: text,
         intro: text,
@@ -30,7 +32,8 @@ const home = defineCollection({
       about: z.object({ heading: text, body: text, facts: z.array(text).min(1), link: text }),
       proof: z.object({ heading: text, items: z.array(z.object({ name: text, before: z.string(), did: z.string(), now: z.string(), quote: z.string() })).max(3) }),
       faq: z.object({ heading: text, items: z.array(z.object({ q: text, a: text })).min(1) }),
-      finalCta: z.object({ heading: text, body: text, primary: text, email: text, whatsapp: text }),
+      finalCta: z.object({ heading: text, body: z.string(), steps: z.array(z.object({ name: text, text })), primary: text, email: text, whatsapp: text })
+        .refine((f) => f.body || f.steps.length, 'Final CTA needs a Body or steps'),
       footer: z.object({ disclaimer: text }),
     })
     .refine((d) => d.lang !== 'en' || d.status === 'approved', {

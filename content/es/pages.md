@@ -12,7 +12,7 @@ Spanish draft (Spain, "tú"), translated from the approved English. Same rules a
 
 # Home
 
-**Page title:** Grant Rogers — coaching de bienestar 1:1 basado en la ciencia, online
+**Page title:** Grant Rogers — coaching de bienestar 1:1 apoyado en la evidencia, online
 
 **Meta description:** Coaching privado online durante tres a seis meses, para personas ocupadas que saben lo que deberían hacer y no consiguen mantenerlo. Sueño, energía, fuerza y una rutina que encaja en tu vida.
 
@@ -74,13 +74,13 @@ Si algo de lo que me cuentas necesita un profesional sanitario, te lo diré, y n
 
 **Page title:** Sobre mí — Grant Rogers
 
-**Meta description:** Dos másteres, siete artículos revisados por pares y quince años en ciencia, SIG y formación técnica, junto con la enseñanza de yoga, respiración y meditación desde 2020.
+**Meta description:** Coaching de alguien formado para preguntar qué está realmente respaldado: dos másteres, siete artículos revisados por pares y enseñando respiración, yoga y meditación desde 2020.
 
 **Heading:** De la ciencia a la práctica
 
 ## Story
 
-Durante más de quince años trabajé en ciencia, SIG y formación técnica. Estudié física computacional y, después, biodiversidad marina y biotecnología, ambas en la Heriot-Watt University. Soy coautor de siete artículos revisados por pares, analicé el movimiento humano a gran escala con datos de satélite y de móviles en la Universidad de Southampton, e impartí más de cuarenta talleres técnicos para clientes internacionales.
+Durante más de quince años trabajé en ciencia, SIG (cartografía y datos espaciales) y formación técnica. Estudié física computacional y, después, biodiversidad marina y biotecnología, ambas en la Heriot-Watt University. Soy coautor de siete artículos revisados por pares, analicé el movimiento humano a gran escala con datos de satélite y de móviles en la Universidad de Southampton, e impartí más de cuarenta talleres técnicos para clientes internacionales.
 
 Al mismo tiempo, me formé como profesor de Kundalini yoga con el i-Sky Institute y como instructor de SOMA Breathwork en Ibiza, y me convertí en apneísta CMAS 3 estrellas, algo que te enseña mucho sobre la respiración. Enseño desde 2020: sesiones privadas uno a uno, clases de grupo, retiros, festivales y cursos online.
 
@@ -91,11 +91,11 @@ La ciencia me enseñó a preguntar qué está realmente respaldado. Enseñar me 
 - Máster en Física Computacional, Heriot-Watt University, 2000–2004
 - Máster en Biodiversidad Marina y Biotecnología, Heriot-Watt University, 2014–2015
 - Coautor de 7 artículos revisados por pares, en revistas como *Scientific Reports*, *Remote Sensing* y *Frontiers in Marine Science*
-- Más de 15 años en investigación científica, SIG y formación técnica
+- Más de 15 años en investigación científica, SIG (cartografía y datos espaciales) y formación técnica
 - Más de 40 talleres técnicos para clientes internacionales; formación en SIG y R para más de 30 investigadores de posgrado
 - Formación de profesor de Kundalini yoga, i-Sky Institute, 2019–2020
 - Instructor de SOMA Breathwork, nivel 1, SOMA Villa, Ibiza, 2021
-- Apneísta CMAS 3 estrellas
+- Apneísta CMAS 3 estrellas (entrenamiento de apnea profunda)
 - Enseño desde 2020, en inglés y en español
 
 **Publications link:** Lista completa de publicaciones en ResearchGate
@@ -123,6 +123,12 @@ Pranayama Home, Gran Canaria · Casa Solara, Ibiza · The Festival of Consciousn
 **Email button:** Escríbeme
 
 **WhatsApp button:** Escríbeme por WhatsApp
+
+## Qué pasa después
+
+- Conversación: Treinta minutos, gratis, por vídeo.
+- Plan por escrito: El plan y la inversión, por email.
+- Empezar: Arrancamos con la fase Punto de partida.
 
 # Not found
 

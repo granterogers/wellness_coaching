@@ -8,6 +8,7 @@ const s = {
   in: t(lang, 'pacer.in'), out: t(lang, 'pacer.out'), breathIn: t(lang, 'pacer.breathIn'), breathOut: t(lang, 'pacer.breathOut'),
   progress: t(lang, 'pacer.progress', { n: '{n}', s: '{s}' }), done: t(lang, 'pacer.done'), stopped: t(lang, 'pacer.stopped'),
   listen: t(lang, 'voice.listen'), stop: t(lang, 'pacer.stop'), toCome: t(lang, 'voice.toCome'),
+  pause: t(lang, 'motion.pause'), resume: t(lang, 'motion.resume'),
 };
 const audio = voiceFor('pacer', lang);
 const transcript = transcriptFor('pacer', lang);
@@ -26,6 +27,7 @@ const transcript = transcriptFor('pacer', lang);
     <p class="pacer-hint" id={`pacer-hint-${lang}`} data-pacer-hint>{hint}</p>
     <p class="pacer-meta"><span class="mono">{t(lang, 'pacer.timing')}</span>
       <button type="button" class="link-btn mono listen-btn" data-listen data-track="Listen (breathing)">{s.listen}</button>
+      <button type="button" class="link-btn mono pause-btn" data-pause aria-pressed="false" data-track="Pause (breathing)">{s.pause}</button>
       {!audio && <span class="mono voice-soon" data-voice-soon hidden>{s.toCome}</span>}</p>
     {transcript && <details class="transcript"><summary class="mono">{t(lang, 'voice.transcript')}</summary>{transcript.map((l) => <p>{l}</p>)}</details>}
   </figcaption>

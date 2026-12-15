@@ -1,0 +1,10 @@
+---
+// The path to starting, as numbered steps (5.16): Final CTA on the home page and the Book page
+interface Props { steps: { name: string; text: string }[] }
+const { steps } = Astro.props;
+---
+<ol class="steps">
+  {steps.map((s, i) => (
+    <li><span class="mono steps-n">{String(i + 1).padStart(2, '0')}</span><span class="steps-name">{s.name}</span><span class="steps-text">{s.text}</span></li>
+  ))}
+</ol>
