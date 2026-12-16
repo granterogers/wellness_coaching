@@ -9,8 +9,9 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ## 1. Needed before launch
 
 ### Content you supply
-- [ ] **Say yes to the 15 Dec wording (website audit, `knowledge/website-audit-2026-12-13.md`):** new headline and subhead, "Sound familiar?", "How I work", plainer headings, Energy pillar, About teaser, three new FAQs and the three booking steps. All on the preview; reply "yes" or say what to change.
-- [ ] **Answer one FAQ yourself:** "I've never done yoga, and I'm not flexible."
+- [ ] **Say yes to the 15 Dec wording (website audit, `knowledge/website-audit-2026-12-13.md`):** new headline and subhead, "Is this you?", "How I work with you", plainer headings, Energy pillar, About teaser, three new FAQs and the three booking steps. All on the preview; reply "yes" or say what to change.
+- [x] **FAQ "I've never done yoga, and I'm not flexible."** answered by Grant (15 Dec).
+- [ ] **ResearchGate:** confirm https://www.researchgate.net/profile/Grant-Rogers is your profile (the "7 peer-reviewed papers" link on Home and About goes there).
 - [x] **Photos:** use the current ones for launch (Grant, 15 Dec 2026). P03, P04, P06, P16 and P19 are AI images; P20 (science) is real. Real photos can replace them later; `CONTENT-EDITING.md` → Photos.
 - [ ] **Voice:** approve the scripts in `content/en/practices.md`, then record and upload `pacer-en.mp3` and `bodyscan-en.mp3` (Spanish optional).
 - [ ] **Client stories (wanted, Grant 7 Dec):** up to three, from clients who agree in writing. First names only: before, what we did, now (or one quote). Then `testimonials: true`. Grant has two people in mind and is thinking of a third (15 Dec; names kept out of this public repo until they agree). Each name links to their LinkedIn profile, so ask for the profile link and their OK to show it.
