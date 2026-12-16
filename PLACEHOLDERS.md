@@ -11,7 +11,6 @@ Everything on the site that is waiting for Grant. `npm run check` fails if a `[[
 | Photos | The six slots the site uses: P03, P04, P06, P16, P19, P20 (the pillars use drawn symbols); P20 is a real photo, the other five are AI placeholders (8 and 11 Dec 2026) (`CONTENT-EDITING.md` → Photos; briefs in `knowledge/photo-slots.md`) | Kept for launch (Grant, 15 Dec 2026); real photos later, same file names |
 | Calendly booking link | Book page (no booking box until set; WhatsApp and the form meanwhile) | Your Calendly event link (e.g. `https://calendly.com/yourname/conversation`) in `bookingUrl` in `content/shared/site.json`; until then the Book page asks people to message you on WhatsApp |
 | Wording awaiting Grant's yes | `content/en/home.md` and `pages.md` (15 Dec 2026 website audit changes; `pending_approval` in home.md) | A yes, or changes, after reading the preview |
-| FAQ answer | "I've never done yoga, and I'm not flexible." (audit item 23) | Grant's own answer |
 | Legal details | Privacy page (`content/en/legal.md`) | Postal address for the privacy notice (trading as a sole trader under his own name, Grant 15 Dec 2026); whether you are registered with the ICO |
 | Retention | Privacy page | How long you keep client notes and booking details after coaching ends, and where they are stored |
 | Payment and cancellation | Terms page | How and when clients pay, notice to cancel or move a session, refund policy, and the 14-day cancellation wording (Consumer Contracts Regulations 2013) |
