@@ -39,7 +39,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ### Legal
 - [x] **Trading as a sole trader (Grant, 15 Dec 2026)** under his own name. Register as self-employed with HMRC if not already.
 - [ ] A postal address for the Privacy and Terms pages (a virtual office or PO box keeps the home address private).
-- [ ] Check whether you need to pay the ICO data protection fee.
+- [ ] **ICO data protection fee:** Grant is paying it under his software business (16 Dec). As a sole trader, one registration covers both, with "Grant Rogers Wellness" added as a trading name. Send Claude the registration number for the privacy notice.
 - [ ] Have Privacy and Terms (`content/en/legal.md`) reviewed: legal details, retention, payment and cancellation (including the 14-day cancellation right), liability and governing law. Then set `status: approved`.
 - [ ] Anything new that collects data (Calendly, the form, email sign-ups, the app) goes into the privacy notice before it goes live.
 - [ ] **Retention:** decide how long you keep client notes and booking details after coaching ends, and where they're stored (needed for the privacy notice).
