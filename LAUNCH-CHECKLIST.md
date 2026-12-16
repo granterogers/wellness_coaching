@@ -1,6 +1,6 @@
 # Launch checklist and to-do
 
-Grant's to-do list for the site and the things around it, in order. Updated 7 Dec 2026. Everything here points at a
+Grant's to-do list for the site and the things around it, in order. Updated 16 Dec 2026. Everything here points at a
 file you can edit on github.com (`CONTENT-EDITING.md`), or you can ask Claude to do it. The UK operations plan
 (offline; see `knowledge/roadmap.md`) covers the business side: registration, insurance, payments and client paperwork.
 
