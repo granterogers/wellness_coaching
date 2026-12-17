@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Photo from '../../components/Photo.astro';
+import LinkedIn from '../../components/LinkedIn.astro';
 import { pageCopy, siteData } from '../../lib/site';
 import { fullLogoUrl } from '../../lib/brand';
 import { inline } from '../../lib/copy';
@@ -29,7 +30,8 @@ const story = p.section('Story'), notebook = p.section('Lab notebook'), taught =
       <h2 class="h2 about-nb-h">{notebook?.title}</h2>
       <div class="about-nb">
         <ul class="facts">{notebook?.list.map((f) => <li set:html={inline(f)} />)}</ul>
-        <a class="more draw" href={site.publications.url} rel="noopener">{notebook?.labels['Publications link']} ↗</a>
+        <p class="about-links"><a class="more draw" href={site.publications.url} rel="noopener">{notebook?.labels['Publications link']} ↗</a>
+          {site.social.linkedinPersonal && <LinkedIn href={site.social.linkedinPersonal} label="LinkedIn" text="LinkedIn" />}</p>
       </div>
       <div class="about-science"><Photo slot="P20" lang={lang} tint="t4" sizes="(min-width: 1024px) 360px, 100vw" /></div>
     </div></section>

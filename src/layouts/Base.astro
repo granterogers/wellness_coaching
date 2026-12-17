@@ -29,7 +29,7 @@ const ld = path === '' && !notFound && {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'Person', '@id': `${home}#grant`, name: site.name, url: home, jobTitle: t(lang, 'ld.jobTitle'),
-      knowsLanguage: ['en', 'es'], sameAs: [site.social.facebook, site.social.linkedin, site.social.instagram, site.social.researchgate].filter(Boolean),
+      knowsLanguage: ['en', 'es'], sameAs: [site.social.facebook, site.social.linkedin, site.social.linkedinPersonal, site.social.instagram, site.social.researchgate].filter(Boolean),
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Heriot-Watt University' } },
     { '@type': 'ProfessionalService', '@id': `${home}#service`, name: `${site.name} — ${t(lang, 'ld.service')}`, url: home,
       description, image: ogImage, provider: { '@id': `${home}#grant` }, areaServed: 'Worldwide', availableLanguage: ['en', 'es'],

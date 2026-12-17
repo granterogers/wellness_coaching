@@ -123,7 +123,16 @@ A routine you can keep up on your own, with plans for travel and busy periods.
 
 **Heading:** In their words
 
-[[PLACEHOLDER: up to three client stories — first name only, optional **LinkedIn:** profile link, before / what we did / now — with written permission. Section stays hidden until the testimonials flag is switched on.]]
+<!-- Client stories (Grant, 17 Dec 2026). Each needs the person's own words and written OK before the
+testimonials flag goes on. Add **Quote:** (or **Before:**, **What we did:**, **Now:**) under each name. -->
+
+### Luis Raya Berral
+
+**LinkedIn:** https://www.linkedin.com/in/luis-raya-berral-57438367/
+
+### Rogier Stolk
+
+**LinkedIn:** https://www.linkedin.com/in/rogierstolk/
 
 ## FAQ
 

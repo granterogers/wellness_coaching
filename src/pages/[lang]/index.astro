@@ -1,4 +1,5 @@
 ---
+import LinkedIn from '../../components/LinkedIn.astro';
 import Base from '../../layouts/Base.astro';
 import Pacer from '../../components/Pacer.astro';
 import Photo from '../../components/Photo.astro';
@@ -112,7 +113,8 @@ const faqLd = {
           <ul class="facts">{c.about.facts.map((f) => <li>{f.endsWith('↗')
             ? <a class="draw" href={site.publications.url} rel="noopener">{f.slice(0, -1).trim()}<span aria-hidden="true"> ↗</span></a>
             : f}</li>)}</ul>
-          <a class="more draw" href={url(`${lang}/about/`)}>{c.about.link} →</a>
+          <p class="about-links"><a class="more draw" href={url(`${lang}/about/`)}>{c.about.link} →</a>
+            {site.social.linkedinPersonal && <LinkedIn href={site.social.linkedinPersonal} label="LinkedIn" text="LinkedIn" />}</p>
         </div>
       </div>
     </section>
@@ -130,9 +132,7 @@ const faqLd = {
                 <div><dt class="mono">{t(lang, 'proof.did')}</dt><dd>{s.did}</dd></div>
                 <div><dt class="mono">{t(lang, 'proof.now')}</dt><dd>{s.now}</dd></div>
               </dl>}
-              <p class="story-name">— {s.linkedin
-                ? <a class="draw" href={s.linkedin} rel="noopener">{s.name}<span class="sr-only"> (LinkedIn)</span><span aria-hidden="true"> ↗</span></a>
-                : s.name}</p>
+              <p class="story-name">— {s.name}{s.linkedin && <LinkedIn href={s.linkedin} label={`${s.name} on LinkedIn`} />}</p>
             </li>
           ))}
         </ul>

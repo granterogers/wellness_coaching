@@ -64,6 +64,7 @@ Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" 
 | 5.14 | M | 2 | done | `src/components/Header.astro`; condenses on scroll; CTA from 768px; Menu button below 1024px (`[data-menu]` in `site.ts`); nav and booking links go to the pages (15 Dec) |
 | 5.15 | M | 3 | done | `#how` in `index.astro` with the body scan; `## How I work` in home.md EN/ES (15 Dec, revised with Grant's notes; wording on the preview for his yes) |
 | 5.16 | M | 3 | done | `Steps.astro`; Final CTA list in home.md; `## What happens next` in pages.md (Book); placeholder box removed (15 Dec) |
+| 5.17 | S | 5 | done | `LinkedIn.astro`; home About teaser and About page link to Grant's LinkedIn; story names (Luis Raya Berral, Rogier Stolk in home.md) show the logo once their words are in and `testimonials` is on — review/phase-17dec |
 | 6.1 | M | 2 | done | Matches prototype D — review/phase-3 |
 | 6.2 | S | 2 | done | Prototypes A–D published at /design/ (`scripts/copy-prototypes.mjs`) |
 | 6.3 | M | 2 | done | Fluid scale: display 44–88px, H2 36–60px, body 17–19px — `src/styles/base.css`, `components.css` |
@@ -138,7 +139,7 @@ Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" 
 | 16.5 | M | 6 | done | This file: every M done; S items done or explained (10.2, 10.4 wait for Grant's recordings; 15.5 needs Grant's real-device check) |
 | 16.6 | S | 6 | done | LAUNCH-CHECKLIST.md: content, booking, form, legal review, domain, analytics, indexing — points to the UK operations plan |
 
-Totals: done 127, later 2, partial 2
+Totals: done 128, later 2, partial 2
 
 ## Phase 0 log — fixes applied
 

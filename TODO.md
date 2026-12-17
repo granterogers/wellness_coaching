@@ -11,10 +11,9 @@ The short version. `LAUNCH-CHECKLIST.md` has the same items with more detail and
 - [ ] 2. **Voice scripts:** read and approve the two scripts, the breath pacer (1 minute) and the body scan (about 2 minutes). Once you approve them, the written transcript appears under each animation.
 - [ ] 3. **English voice recordings:** record both scripts in a quiet room, phone held still, MP3 if you can. Claude trims them, evens out the volume and uploads them. The "Listen" link then plays your voice instead of "Recording to come".
 - [ ] 4. **Spanish voice recordings (optional):** approve the Spanish scripts, then record them the same way.
-- [ ] 5. **Client stories:** Dr. Jose, Roger and a third person. For each:
+- [ ] 5. **Client stories:** Luis Raya Berral and Rogier Stolk (LinkedIn links already in), plus a third person. For each:
   - their written OK;
   - what things were like before, what you did together and how things are now (or one quote);
-  - their LinkedIn link.
 
   Claude translates each story into Spanish, and they should OK that too.
 - [ ] 6. **Native Spanish read:** the Spanish pages are machine-checked only, so a native speaker should read them.

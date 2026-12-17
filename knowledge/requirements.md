@@ -88,6 +88,7 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 | 5.14 | Header: icon + "Grant Rogers" wordmark, nav, language switch, CTA (CTA from 768px up; 5.13 carries it on mobile); condenses on scroll. Nav (Grant, 15 Dec 2026, website audit items 5–7): Pillars (home section), Programme, About and Book (their own pages, marked as the current page); the CTA and every booking link go to the Book page. Below 1024px a "Menu" button opens the same list (keyboard, Esc closes, fits Spanish labels); below 768px the light/dark switch moves into it | M |
 | 5.15 | "How I work with you" between Pillars and Programme (Grant, 15 Dec 2026, audit item 17, revised the same day): four numbered notes, not cards (what you need, practices with evidence behind them, regular check-ins, progress towards your goal), with the body scan widget (9.13) beside them; `## How I work` in home.md, shown only if present | M |
 | 5.16 | The path to starting as three numbered steps (conversation, written plan, start) in the Final CTA and on the Book page, beside the booking options on desktop (Grant, 15 Dec 2026, audit items 10 and 22); no empty calendar box while there is no booking link (item 2) | M |
+| 5.17 | LinkedIn logo links: the LinkedIn "in" mark beside each client story's name (5.8) and beside Grant's own links in the home About teaser and the About page (`social.linkedinPersonal`), in LinkedIn blue (white in dark mode); each at least 44px to tap (Grant, 17 Dec 2026) | S |
 
 ## 6. Design system
 

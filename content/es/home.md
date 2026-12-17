@@ -127,7 +127,15 @@ Una rutina que puedes mantener por tu cuenta, con planes para los viajes y las Ã
 
 **Heading:** En sus palabras
 
-[[PLACEHOLDER: up to three client stories â€” first name only, optional **LinkedIn:** profile link, with written permission. Section stays hidden until the testimonials flag is switched on.]]
+<!-- Client stories (Grant, 17 Dec 2026): the Spanish version of each story goes here once the English is in. -->
+
+### Luis Raya Berral
+
+**LinkedIn:** https://www.linkedin.com/in/luis-raya-berral-57438367/
+
+### Rogier Stolk
+
+**LinkedIn:** https://www.linkedin.com/in/rogierstolk/
 
 ## FAQ
 
