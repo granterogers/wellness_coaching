@@ -9,7 +9,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 ## 1. Needed before launch
 
 ### Content you supply
-- [ ] **Say yes to the 15 Dec wording (website audit, `knowledge/website-audit-2026-12-13.md`):** new headline and subhead, "Is this you?", "How I work with you", plainer headings, Energy pillar, About teaser, three new FAQs and the three booking steps. All on the preview; reply "yes" or say what to change.
+- [ ] **Say yes to the 15 Dec wording (website audit, `knowledge/website-audit-2026-12-13.md`):** new headline and subhead, "Is this you?", "How I work with you", plainer headings, Energy pillar, About teaser, three new FAQs and the three booking steps. All on the preview; reply "yes" or say what to change. Is this you? lines rewritten in interviewees' own words (Grant, 17 Dec); the Spanish versions need a native speaker's check.
 - [x] **FAQ "I've never done yoga, and I'm not flexible."** answered by Grant (15 Dec).
 - [x] **ResearchGate:** https://www.researchgate.net/profile/Grant-Rogers confirmed as Grant's profile (16 Dec).
 - [x] **Photos:** use the current ones for launch (Grant, 15 Dec 2026). P03, P04, P06, P16 and P19 are AI images; P20 (science) is real. Real photos can replace them later; `CONTENT-EDITING.md` → Photos.

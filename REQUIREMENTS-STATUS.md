@@ -2,7 +2,7 @@
 
 Every ID in `knowledge/requirements.md` (122). Status: `todo` / `done` / `partial` / `blocked` / `later`. Updated at the end of every phase (1.6).
 
-Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" line removed from the pillars, six Recognition lines, "1-to-1").
+Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" line removed from the pillars, "1-to-1"; Is this you? lines rewritten in interviewees' own words, 17 Dec).
 
 | ID | P | Phase | Status | Evidence / notes |
 |---|---|---|---|---|

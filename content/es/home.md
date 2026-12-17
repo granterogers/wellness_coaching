@@ -28,12 +28,12 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 **Heading:** ¿Te reconoces?
 
-- A las 11 de la noche tu cabeza sigue en marcha, y a las 3 te vuelves a despertar.
-- Cansancio durante el día, incluso cuando has dormido.
-- Rigidez de pasar tantas horas en la silla, y menos fuerza que antes.
-- Ya no te sientes tan a gusto en tu cuerpo como antes.
-- El trabajo y la familia van primero, y a tu salud le toca lo que sobra.
-- Empiezas una rutina nueva y desaparece en la primera semana complicada.
+- «Me tumbo y la cabeza me sigue a mil por hora».
+- «Me despierto como seis veces cada noche».
+- «Nueve llamadas antes de las tres. Sin comer».
+- «He probado mil almohadas. Melatonina. Las apps. Nada me dura».
+- «Estirar me duele, así que ya ni lo hago».
+- «Pruebo algo una semana, no noto nada y lo dejo».
 
 ## Pillars
 

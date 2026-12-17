@@ -3,12 +3,12 @@ status: approved
 language: en
 round: 3
 updated: 2026-12-15
-pending_approval: 2026-12-15 website audit changes, revised with Grant's notes the same day (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps; 17 Dec: six Recognition lines, "1-to-1"), on the preview for Grant's yes
+pending_approval: 2026-12-15 website audit changes, revised with Grant's notes the same day (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps; 17 Dec: "1-to-1"; Is this you? lines rewritten in interviewees' own words, supplied by Grant), on the preview for Grant's yes
 ---
 
 <!--
 How to edit: change any words below directly. Keep the ## and ### headings and the bold labels
-(**Headline:** etc.) so the build can find each piece. **Try:** (pacer or bodyscan) turns a pillar's example practice into a link that starts that widget. Text in *asterisks* is set in italic. A fact ending in ↗ links to the publications page (ResearchGate).
+(**Headline:** etc.) so the build can find each piece. The **Try:** lines in the pillars are no longer shown on the site (17 Dec 2026). Text in *asterisks* is set in italic. A fact ending in ↗ links to the publications page (ResearchGate).
 When you're happy, change "status: draft" to "status: approved" at the top.
 -->
 
@@ -28,12 +28,12 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 **Heading:** Is this you?
 
-- Your mind is still running at 11pm, and you're awake again at 3.
-- Tired through the day, even when you've slept.
-- Stiff from sitting, and not as strong as you were.
-- You don't feel as confident in your body as you used to.
-- Work and family come first, and your own health gets what's left.
-- You start a new routine, and it's gone after the first busy week.
+- “I lie down and my brain is still going a million miles an hour.”
+- “I wake up half a dozen times a night.”
+- “Nine calls before three o’clock. No lunch.”
+- “I’ve tried every pillow going. Melatonin. The apps. Nothing lasts.”
+- “Stretching hurts, so I just don’t do it any more.”
+- “I try something for a week, nothing changes, so I stop.”
 
 ## Pillars
 

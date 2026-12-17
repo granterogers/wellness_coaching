@@ -35,6 +35,13 @@ Public file, so confidentiality rules apply: no names, employers, locations, age
 - "lighter in your body"
 - "it's not like a computer or an app"
 - "a little too good to be true"
+- "I lie down and my brain is still going a million miles an hour."
+- "I wake up half a dozen times a night."
+- "Nine calls before three o'clock. No lunch."
+- "I've tried every pillow going. Melatonin. The apps. Nothing lasts."
+- "Stretching hurts, so I just don't do it any more."
+- "I try something for a week, nothing changes, so I stop."
+  (These six, supplied by Grant on 17 Dec 2026, are used as the "Is this you?" lines on the home page.)
 
 ## What they want: destination language
 
