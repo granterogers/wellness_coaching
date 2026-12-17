@@ -23,7 +23,7 @@ Fonts: Inter, Roboto, Open Sans, Lato, Space Grotesk, Poppins. Purple/blue gradi
 - Stop and show Grant only at the stop points in `knowledge/master-prompt.md` (Phase 0, copy, prototype choice, after Phase 3); otherwise continue to the next phase.
 
 ## Logo
-Icon + wordmark in header; full figurative logo only in footer and About (req 7.x).
+Logo + "Grant Rogers Wellness" wordmark in header (Grant, 17 Dec 2026); larger logo in footer and About (req 7.x).
 
 ## Pillars
 From content only; never hard-coded; layout works with 3–8 (req 3.3).

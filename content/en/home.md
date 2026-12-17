@@ -3,7 +3,7 @@ status: approved
 language: en
 round: 3
 updated: 2026-12-15
-pending_approval: 2026-12-15 website audit changes, revised with Grant's notes the same day (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps), on the preview for Grant's yes
+pending_approval: 2026-12-15 website audit changes, revised with Grant's notes the same day (hero, Recognition, How I work, headings, Energy description, About, FAQs, Final CTA steps; 17 Dec: six Recognition lines, "1-to-1"), on the preview for Grant's yes
 ---
 
 <!--
@@ -16,7 +16,7 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 
 **Headline:** You know what to do. *Let's make it stick.*
 
-**Subhead:** Private one-to-one wellness coaching, online, over three to six months, using evidence-based breathwork, movement, meditation and rest.
+**Subhead:** Private 1-to-1 wellness coaching, online, over three to six months, using evidence-based breathwork, movement, meditation and rest.
 
 **Primary button:** Book a conversation
 
@@ -31,6 +31,8 @@ When you're happy, change "status: draft" to "status: approved" at the top.
 - Your mind is still running at 11pm, and you're awake again at 3.
 - Tired through the day, even when you've slept.
 - Stiff from sitting, and not as strong as you were.
+- You don't feel as confident in your body as you used to.
+- Work and family come first, and your own health gets what's left.
 - You start a new routine, and it's gone after the first busy week.
 
 ## Pillars
@@ -85,7 +87,7 @@ We agree what to measure, keep it simple, and adjust as you go.
 
 **Heading:** Three to six months, in four phases
 
-**Intro:** Online and one to one. How often we meet depends on your situation and what you need. Between sessions, we stay in touch through a bespoke app, which keeps you accountable and on track.
+**Intro:** Online and 1-to-1. How often we meet depends on your situation and what you need. Between sessions, we stay in touch through a bespoke app, which keeps you accountable and on track.
 
 ### Phase 01 / Baseline
 Where you are now: your goals, schedule and constraints, sleep, stress, current habits, and anything a doctor should look at first.

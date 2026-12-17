@@ -20,7 +20,7 @@ Page titles and descriptions are what shows in browser tabs and search results.
 
 **Page title:** The programme — Grant Rogers
 
-**Meta description:** Four phases over three to six months, online and one to one: what happens in each, what's included, and what coaching does and doesn't cover.
+**Meta description:** Four phases over three to six months, online and 1-to-1: what happens in each, what's included, and what coaching does and doesn't cover.
 
 **Heading:** How the programme works
 
@@ -48,7 +48,7 @@ Phase lengths depend on you. Some people need longer in Stabilise; some move thr
 
 ## How it works week to week
 
-We meet one to one by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions we stay in touch through a bespoke app, which keeps you accountable and on track. Message me there whenever you need to.
+We meet 1-to-1 by video. How often, and for how long, is set around your situation and what you need, and it changes as the programme moves on. Between sessions we stay in touch through a bespoke app, which keeps you accountable and on track. Message me there whenever you need to.
 
 ## What's included
 
@@ -82,7 +82,7 @@ If something you tell me needs a clinician, I'll say so, and our work will sit a
 
 For more than fifteen years I worked in science, GIS (mapping and spatial data) and technical training. I studied computational physics, then marine biodiversity and biotechnology, both at Heriot-Watt University. I co-authored seven peer-reviewed papers, analysed large-scale human movement from satellite and mobile data at the University of Southampton, and taught technical skills in more than forty workshops for international clients.
 
-Alongside that, I trained as a Kundalini yoga teacher with the i-Sky Institute and as a SOMA Breathwork instructor in Ibiza, and became a CMAS 3-star freediver (deep breath-hold training). I've taught since 2020: private one-to-one sessions, group classes, retreats, festivals and online courses.
+Alongside that, I trained as a Kundalini yoga teacher with the i-Sky Institute and as a SOMA Breathwork instructor in Ibiza, and became a CMAS 3-star freediver (deep breath-hold training). I've taught since 2020: private 1-to-1 sessions, group classes, retreats, festivals and online courses.
 
 I bring both to the coaching. When I suggest a practice, I'll tell you what the research says about it, and we'll keep the plan to something you can fit into your week.
 

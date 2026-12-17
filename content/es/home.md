@@ -16,7 +16,7 @@ labels and the **ID:** lines (they link each pillar to its photo).
 
 **Headline:** Ya sabes qué hacer. *Hagamos que dure.*
 
-**Subhead:** Coaching de bienestar privado y uno a uno, online, durante tres a seis meses, con respiración, movimiento, meditación y descanso basados en la evidencia.
+**Subhead:** Coaching de bienestar privado y 1 a 1, online, durante tres a seis meses, con respiración, movimiento, meditación y descanso basados en la evidencia.
 
 **Primary button:** Reserva una conversación
 
@@ -31,6 +31,8 @@ labels and the **ID:** lines (they link each pillar to its photo).
 - A las 11 de la noche tu cabeza sigue en marcha, y a las 3 te vuelves a despertar.
 - Cansancio durante el día, incluso cuando has dormido.
 - Rigidez de pasar tantas horas en la silla, y menos fuerza que antes.
+- Ya no te sientes tan a gusto en tu cuerpo como antes.
+- El trabajo y la familia van primero, y a tu salud le toca lo que sobra.
 - Empiezas una rutina nueva y desaparece en la primera semana complicada.
 
 ## Pillars
@@ -89,7 +91,7 @@ Acordamos qué medir, lo mantenemos sencillo y ajustamos sobre la marcha.
 
 **Heading:** De tres a seis meses, en cuatro fases
 
-**Intro:** Online y uno a uno. La frecuencia de las sesiones depende de tu situación y de lo que necesites. Entre sesiones, seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo.
+**Intro:** Online y 1 a 1. La frecuencia de las sesiones depende de tu situación y de lo que necesites. Entre sesiones, seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo.
 
 ### Fase 01 / Punto de partida
 Dónde estás ahora: tus objetivos, tu agenda y tus limitaciones, el sueño, el estrés, tus hábitos actuales y cualquier cosa que deba ver antes un médico.

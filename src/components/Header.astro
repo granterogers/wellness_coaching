@@ -1,5 +1,5 @@
 ---
-import { iconSvg, flagUK, flagES } from '../lib/brand';
+import { logoMark, brandName, flagUK, flagES } from '../lib/brand';
 import { siteData, homeCopy } from '../lib/site';
 import { type Lang, t, url } from '../i18n';
 interface Props { lang: Lang; path?: string }
@@ -19,7 +19,7 @@ const themeAttrs = { 'data-l-dark': t(lang, 'theme.toDark'), 'data-l-light': t(l
 <a class="skip" href="#main">{t(lang, 'skip')}</a>
 <header class="site-header" data-header>
   <div class="wrap header-row">
-    <a class="brand" href={home}><Fragment set:html={iconSvg} /><span class="wordmark">{site.name}</span></a>
+    <a class="brand" href={home}><Fragment set:html={logoMark} /><span class="wordmark"><span>{brandName.replace(/ Wellness$/, '')}</span> <span class="wm-sub">Wellness</span></span></a>
     <nav class="nav" aria-label={t(lang, 'nav.main')}>
       {links.map((l) => <a class="draw" href={l.href} aria-current={l.current}>{l.label}</a>)}
     </nav>

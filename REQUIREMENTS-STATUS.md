@@ -2,7 +2,7 @@
 
 Every ID in `knowledge/requirements.md` (122). Status: `todo` / `done` / `partial` / `blocked` / `later`. Updated at the end of every phase (1.6).
 
-Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I work, phone menu, booking steps, Pause on the widgets).
+Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" line removed from the pillars, six Recognition lines, "1-to-1").
 
 | ID | P | Phase | Status | Evidence / notes |
 |---|---|---|---|---|
@@ -73,9 +73,9 @@ Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I w
 | 6.7 | M | 6 | done | Anti-default review in review/phase-4, -5, -6 NOTES.md |
 | 6.8 | M | 6 | done | Searched src/content/dist: no forbidden fonts, phrases, glassmorphism or custom cursors; the only gradients are the underline draw and the warm photo placeholder |
 | 6.9 | M | 2 | done | Light (A) / dark (C) tokens, device default, header toggle, localStorage, applied before paint — `tokens.css`, `Base.astro`, `src/scripts/site.ts`; review/phase-2 |
-| 7.1 | M | 2 | done | Inline icon + Newsreader wordmark; favicon from icon.svg — `Header.astro`, `Base.astro` |
+| 7.1 | M | 2 | done | Logo mark (40px, 34px on phones) + "Grant Rogers Wellness" wordmark (17 Dec); favicon from icon.svg — `Header.astro`, `brand.ts`, `index.astro` (coming soon) |
 | 7.2 | M | 2 | done | `scripts/favicons.mjs` → public/brand (32, 180, 192, 512) + manifest |
-| 7.3 | M | 2 | done | Full logo only in footer (and About page), 96px — `Footer.astro` |
+| 7.3 | M | 2 | done | Full logo in the header (small, 17 Dec), footer and About page, 96px — `Footer.astro`, `Header.astro` |
 | 7.4 | M | 2 | done | `src/lib/brand.ts` is the only place logo files are referenced |
 | 8.1 | M | 3 | done | `content/shared/photos.json` (P01–P18), `src/components/Photo.astro` picks up `src/assets/photos/<file>.*` |
 | 8.2 | M | 3 | done | Warm tonal placeholders with one short line, correct ratio — `Photo.astro` |
@@ -86,7 +86,7 @@ Last updated: 2026-12-15 (website audit: client-first hero, Recognition, How I w
 | 8.7 | S | 6 | done | `about.astro` `.about-science`, slot P20 in `photos.json`; real photo from Grant |
 | 9.1 | M | 4 | done | Pacer 4 s / 6 s, ambient loop with Pause / Resume (15 Dec, WCAG 2.2.2), Listen/Stop, labelled 'Breathing for relaxation' (24 Nov) |
 | 9.2 | M | 4 | done | Listen (or tap) starts the guided minute and becomes Stop; count, completion message, keyboard, aria-live — tested EN/ES |
-| 9.3 | S | 4 | done | Calm and Sleep practices link to the pacer and body scan (**Try:** in content); scroll, start, focus — tested |
+| 9.3 | S | 4 | done | Removed: "Try" line taken out of the pillars (Grant, 17 Dec 2026) |
 | 9.4 | M | 4 | done | Reduced motion: opacity only, no scaling — tested |
 | 9.5 | M | 4 | done | src/scripts/motion.ts: SplitText masked line rise, once per load |
 | 9.6 | M | 4 | done | Entrances by purpose — review/phase-4/NOTES.md |

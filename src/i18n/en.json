@@ -26,7 +26,6 @@
  "pacer.progress": "Breath {n} of 6 · {s} s left",
  "pacer.done": "That's a minute. Notice how you feel.",
  "pacer.stopped": "Stopped.",
- "pillars.try": "Try",
  "pillars.swipe": "Swipe to see all {n} →",
  "pillars.region": "{heading} (scrolls sideways)",
  "programme.included": "Included",

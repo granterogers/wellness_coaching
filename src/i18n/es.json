@@ -26,7 +26,6 @@
  "pacer.progress": "Respiración {n} de 6 · quedan {s} s",
  "pacer.done": "Ya ha pasado un minuto. Fíjate en cómo te sientes.",
  "pacer.stopped": "Parado.",
- "pillars.try": "Prueba",
  "pillars.swipe": "Desliza para ver los {n} →",
  "pillars.region": "{heading} (se desplaza en horizontal)",
  "programme.included": "Incluye",

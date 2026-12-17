@@ -20,7 +20,7 @@ Spanish draft (Spain, "tú"), translated from the approved English. Same rules a
 
 **Page title:** El programa — Grant Rogers
 
-**Meta description:** Cuatro fases durante tres a seis meses, online y uno a uno: qué pasa en cada una, qué incluye y qué cubre el coaching y qué no.
+**Meta description:** Cuatro fases durante tres a seis meses, online y 1 a 1: qué pasa en cada una, qué incluye y qué cubre el coaching y qué no.
 
 **Heading:** Cómo funciona el programa
 
@@ -48,7 +48,7 @@ La duración de cada fase depende de ti. Hay quien necesita más tiempo en Estab
 
 ## Cómo funciona semana a semana
 
-Nos vemos uno a uno por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo. Escríbeme por ahí siempre que lo necesites.
+Nos vemos 1 a 1 por vídeo. Con qué frecuencia y durante cuánto tiempo se ajusta a tu situación y a lo que necesitas, y va cambiando a medida que avanza el programa. Entre sesiones seguimos en contacto a través de una app hecha a medida, que te ayuda a cumplir y a no perder el rumbo. Escríbeme por ahí siempre que lo necesites.
 
 ## Qué incluye
 
@@ -82,7 +82,7 @@ Si algo de lo que me cuentas necesita un profesional sanitario, te lo diré, y n
 
 Durante más de quince años trabajé en ciencia, SIG (cartografía y datos espaciales) y formación técnica. Estudié física computacional y, después, biodiversidad marina y biotecnología, ambas en la Heriot-Watt University. Soy coautor de siete artículos revisados por pares, analicé el movimiento humano a gran escala con datos de satélite y de móviles en la Universidad de Southampton, e impartí más de cuarenta talleres técnicos para clientes internacionales.
 
-Al mismo tiempo, me formé como profesor de Kundalini yoga con el i-Sky Institute y como instructor de SOMA Breathwork en Ibiza, y me convertí en apneísta CMAS 3 estrellas (entrenamiento de apnea profunda). Enseño desde 2020: sesiones privadas uno a uno, clases de grupo, retiros, festivales y cursos online.
+Al mismo tiempo, me formé como profesor de Kundalini yoga con el i-Sky Institute y como instructor de SOMA Breathwork en Ibiza, y me convertí en apneísta CMAS 3 estrellas (entrenamiento de apnea profunda). Enseño desde 2020: sesiones privadas 1 a 1, clases de grupo, retiros, festivales y cursos online.
 
 En el coaching uso las dos cosas. Cuando te proponga una práctica, te diré qué dice la investigación sobre ella, y el plan será algo que puedas encajar en tu semana.
 

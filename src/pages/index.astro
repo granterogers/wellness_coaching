@@ -4,7 +4,7 @@
 import Base from '../layouts/Base.astro';
 import Pacer from '../components/Pacer.astro';
 import { homeCopy, siteData } from '../lib/site';
-import { iconSvg } from '../lib/brand';
+import { logoMark, brandName } from '../lib/brand';
 import { url, t } from '../i18n';
 const site = await siteData();
 const soon = site.flags.comingSoon;
@@ -16,7 +16,7 @@ const hint = soon ? (await homeCopy('en')).hero.pacerHint : '';
   <main id="main">
     <section class="page-head soon" data-hero aria-labelledby="h-soon"><div class="wrap grid">
       <div class="soon-text">
-        <p class="brand soon-brand"><Fragment set:html={iconSvg} /><span class="wordmark">{site.name}</span></p>
+        <p class="brand soon-brand"><Fragment set:html={logoMark} /><span class="wordmark"><span>{brandName.replace(/ Wellness$/, '')}</span> <span class="wm-sub">Wellness</span></span></p>
         <h1 class="display" id="h-soon"><span class="line"><span>{t('en', 'soon.heading')}</span></span> <span class="line" lang="es"><em>{t('es', 'soon.heading')}</em></span></h1>
         <p class="lede">{t('en', 'share.tagline')}</p>
         <p class="lede soon-es" lang="es">{t('es', 'share.tagline')}</p>
