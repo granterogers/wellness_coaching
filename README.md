@@ -27,6 +27,7 @@ knowledge base its words come from.
 | You want to… | Read |
 |---|---|
 | Change words, pillars, photos or switches | `CONTENT-EDITING.md` |
+| The to-do list, short and numbered | `TODO.md` |
 | See what's left before launch, and launch day | `LAUNCH-CHECKLIST.md` |
 | See what's still waiting for Grant on the site | `PLACEHOLDERS.md` |
 | See every requirement and whether it's done | `knowledge/requirements.md`, `REQUIREMENTS-STATUS.md` |
