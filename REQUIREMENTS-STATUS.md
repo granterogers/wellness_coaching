@@ -74,8 +74,8 @@ Last updated: 2026-12-17 (logo and "Grant Rogers Wellness" in the header, "Try" 
 | 6.7 | M | 6 | done | Anti-default review in review/phase-4, -5, -6 NOTES.md |
 | 6.8 | M | 6 | done | Searched src/content/dist: no forbidden fonts, phrases, glassmorphism or custom cursors; the only gradients are the underline draw and the warm photo placeholder |
 | 6.9 | M | 2 | done | Light (A) / dark (C) tokens, device default, header toggle, localStorage, applied before paint — `tokens.css`, `Base.astro`, `src/scripts/site.ts`; review/phase-2 |
-| 7.1 | M | 2 | done | Logo mark (40px, 34px on phones) + "Grant Rogers Wellness" wordmark (17 Dec); favicon from icon.svg — `Header.astro`, `brand.ts`, `index.astro` (coming soon) |
-| 7.2 | M | 2 | done | `scripts/favicons.mjs` → public/brand (32, 180, 192, 512) + manifest |
+| 7.1 | M | 2 | done | Logo mark (40px, 34px on phones) + "Grant Rogers Wellness" wordmark (17 Dec); favicon from the logo (7.2) — `Header.astro`, `brand.ts`, `index.astro` (coming soon) |
+| 7.2 | M | 2 | done | Favicons, Apple touch icon and app icons from the logo (17 Dec) — `scripts/favicons.mjs`, `public/brand/`, `Base.astro` |
 | 7.3 | M | 2 | done | Full logo in the header (small, 17 Dec), footer and About page, 96px — `Footer.astro`, `Header.astro` |
 | 7.4 | M | 2 | done | `src/lib/brand.ts` is the only place logo files are referenced |
 | 8.1 | M | 3 | done | `content/shared/photos.json` (P01–P18), `src/components/Photo.astro` picks up `src/assets/photos/<file>.*` |

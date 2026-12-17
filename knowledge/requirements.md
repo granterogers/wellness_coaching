@@ -108,8 +108,8 @@ Priority: **M** = must have for the preview · **S** = should have for the previ
 
 | ID | Requirement | P |
 |---|---|---|
-| 7.1 | Header: Grant's logo (`logo-currentcolor.svg`, small) + Newsreader wordmark "Grant Rogers Wellness" (on phones, "Wellness" on a second line); the "Coming soon" page matches (Grant, 17 Dec 2026). Favicon still from `assets/brand/icon.svg` | M |
-| 7.2 | Apple touch icon: `assets/brand/icon-180.png`; full favicon set generated from `icon.svg` | M |
+| 7.1 | Header: Grant's logo (`logo-currentcolor.svg`, small) + Newsreader wordmark "Grant Rogers Wellness" (on phones, "Wellness" on a second line); the "Coming soon" page matches (Grant, 17 Dec 2026). Favicon from the logo too (17 Dec 2026) | M |
+| 7.2 | Favicons (16, 32, 48px), Apple touch icon (180px) and app icons (192, 512px) made from Grant's logo on a light tile by `scripts/favicons.mjs` (Grant, 17 Dec 2026) | M |
 | 7.3 | Full figurative logo (`logo-currentcolor.svg`) in the header (7.1), the footer and on the About page (4.3); never in the hero or the home About teaser. Redrawn by Grant, 15 Dec 2026 (audit item 28): same atom orbits, seated figure and snake, with a simple gender-neutral figure | M |
 | 7.4 | Logo files referenced from one place, so a refined logo is a file swap | M |
 

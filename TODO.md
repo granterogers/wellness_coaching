@@ -52,7 +52,7 @@ The short version. `LAUNCH-CHECKLIST.md` has the same items with more detail and
 ### Final checks
 - [ ] 25. Read every page yourself, in both languages, on phone and laptop, in light and dark mode.
 - [ ] 26. Get a one-hour review with a working designer, covering the logo too.
-- [ ] 27. Decide whether the small header icon and the browser-tab icon should be redrawn to match the new logo.
+- [x] 27. Header icon and browser-tab icon now use your logo (17 Dec).
 - [ ] 28. **GitHub topics:** in the repo's About box (gear icon), add: wellness, coaching, website, bilingual, astro, tailwindcss, github-pages, static-site.
 
 ## Launch day (Claude does 29–30 when you say "go live")

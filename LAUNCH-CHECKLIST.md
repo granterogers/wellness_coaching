@@ -53,7 +53,7 @@ The domain shows a "Coming soon" page until launch; the full site is at https://
 - [x] Cross-browser check: GitHub tests the live site in Chrome, Firefox and Safari's engine (desktop, phone size and iPhone) after every publish (`.github/workflows/browsers.yml`; results and screenshots in the Actions tab). A quick look on your own iPhone before launch is still worthwhile.
 - [ ] **Your own read-through:** every page, in English and Spanish, on phone and laptop, light and dark mode. Note anything that feels off.
 - [ ] **Human design review (roadmap step 7):** one hour with a working designer, logo included.
-- [ ] **Header icon:** the new logo is in the footer and About; decide whether the small header icon and favicon should be redrawn to match it.
+- [x] **Header and browser-tab icon:** both use Grant's logo (17 Dec).
 
 ## 2. Launch day
 - [ ] Set `"comingSoon": false` in `content/shared/site.json`: the full site replaces the "Coming soon" page.

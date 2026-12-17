@@ -1,15 +1,24 @@
-// Full favicon set from assets/brand/icon.svg (requirement 7.2). Run: node scripts/favicons.mjs
+// Favicons and app icons from Grant's logo (assets/brand/logo-currentcolor.svg; Grant, 17 Dec 2026; requirement 7.2).
+// Run: node scripts/favicons.mjs
 import sharp from 'sharp';
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 mkdirSync('public/brand', { recursive: true });
-const svg = readFileSync('assets/brand/icon.svg', 'utf8').replace(/<style>[\s\S]*?<\/style>/, '').replaceAll('currentColor', '#3F5F4A');
-const onBg = (size, pad) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 64 64"><rect width="64" height="64" fill="#ECEDE4"/><g transform="translate(${pad} ${pad}) scale(${(64 - 2 * pad) / 64})">${svg.replace(/<svg[^>]*>|<\/svg>/g, '')}</g></svg>`);
-for (const [n, s, pad] of [['favicon-32.png', 32, 4], ['icon-192.png', 192, 8], ['icon-512.png', 512, 8]]) await sharp(onBg(s, pad)).png().toFile(`public/brand/${n}`);
-copyFileSync('assets/brand/icon.svg', 'public/brand/icon.svg');
-copyFileSync('assets/brand/icon-180.png', 'public/brand/icon-180.png');
+const ink = '#3F5F4A', bg = '#ECEDE4';
+const logo = readFileSync('assets/brand/logo-currentcolor.svg', 'utf8').replaceAll('currentColor', ink);
+// The logo on a light tile with rounded corners, so it reads on light and dark browser tabs alike.
+async function tile(size, padPct, radiusPct) {
+  const pad = Math.round(size * padPct), inner = size - 2 * pad;
+  const mark = await sharp(Buffer.from(logo), { density: 600 }).resize(inner, inner, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const r = Math.round(size * radiusPct);
+  const base = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}"><rect width="${size}" height="${size}" rx="${r}" fill="${bg}"/></svg>`);
+  return sharp(base).composite([{ input: mark, left: pad, top: pad }]).png();
+}
+for (const [n, s, pad, rad] of [['favicon-16.png', 16, 0, .15], ['favicon-32.png', 32, .02, .15], ['favicon-48.png', 48, .04, .15],
+  ['icon-180.png', 180, .1, 0], ['icon-192.png', 192, .1, .2], ['icon-512.png', 512, .1, .2]]) await (await tile(s, pad, rad)).toFile(`public/brand/${n}`);
+rmSync('public/brand/icon.svg', { force: true }); // the old simplified mark is no longer the favicon
 writeFileSync('public/manifest.webmanifest', JSON.stringify({
-  name: 'Grant Rogers', short_name: 'Grant Rogers', start_url: '/en/', display: 'browser',
-  background_color: '#ECEDE4', theme_color: '#3F5F4A',
+  name: 'Grant Rogers Wellness', short_name: 'Grant Rogers', start_url: '/en/', display: 'browser',
+  background_color: bg, theme_color: ink,
   icons: [{ src: 'brand/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'brand/icon-512.png', sizes: '512x512', type: 'image/png' }],
 }, null, 1));
 console.log('favicons written to public/brand/');
